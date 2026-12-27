@@ -1,0 +1,480 @@
+### ru1
+**Strumigenys emmae** (Emery, 1890) — это **муравей**, а не отдельный «тип насекомого»:
+
+- **Классификация:** насекомые (Insecta) → перепончатокрылые (Hymenoptera) → муравьи (Formicidae) → мирмицины (Myrmicinae), род *Strumigenys* (триба Attini, formerly Dacetini).
+- **Внешность:** очень мелкий, 1,5–1,9 мм, желтовато-бурый; усики 4-члениковые, глаза маленькие, тело в чешуевидных волосках. Мандибулы «капканного» типа — смыкаются молниеносно.
+- **Образ жизни:** скрытный обитатель лесной подстилки и почвы, малочисленные колонии; медлительный, при тревоге быстро бежит. Специализированный хищник на ногохвостках (Collembola, особенно Entomobryidae).
+- **Распространение:** пантропический инвазивный «бродячий» вид, разносится с торговлей и почвой; родина, по-видимому, Австралия. Часто в нарушенных местообитаниях — сады, сельхозугодья, побережья. Размножается в том числе партеногенетически.
+
+### ru2
+История больших языковых моделей началась задолго до появления термина LLM. В 1950–1980-х годах обработку текста строили на правилах и статистике: n-граммные модели предсказывали следующее слово по частотам, но не улавливали смысл и контекст.
+
+Перелом принесли нейросети. В 2013 году word2vec научился представлять слова векторами, сохраняющими смысловые связи. Рекуррентные сети (RNN, LSTM) и механизм внимания (2014–2015) улучшили машинный перевод, но плохо масштабировались.
+
+Ключевой шаг — архитектура Transformer (Google, 2017): self-attention позволил обрабатывать текст параллельно и учитывать дальние зависимости. На её основе выросли две ветви: энкодерная BERT (2018) для понимания текста и декодерные GPT (2018–2019) для генерации. GPT-2 показал, что модель, обученная просто предсказывать следующее слово, решает новые задачи без дообучения.
+
+GPT-3 (2020, 175 млрд параметров) подтвердил законы масштабирования: больше данных и вычислений — качественно новые способности, включая обучение по примерам прямо в промпте (in-context learning). Затем развитие пошло не только вширь: дообучение на инструкциях и RLHF (обучение с подкреплением по оценкам людей) сделали модели послушными и полезными. InstructGPT и ChatGPT (2022) превратили технологию в массовый продукт, а GPT-4 (2023) добавил мультимодальность.
+
+Параллельно росла открытая экосистема: LLaMA, Mistral, Qwen, DeepSeek доказали, что сильные модели можно обучать заметно дешевле. Контекстные окна выросли до миллионов токенов, распространились MoE-архитектуры и квантование, удешевившие запуск.
+
+С 2024 года фокус сместился на «рассуждающие» модели (o1, DeepSeek-R1): они тратят вычисления во время ответа, обучаются с подкреплением на проверяемых задачах и совершили прорыв в математике и программировании. К 2025–2026 годам LLM стали ядром агентов — систем, которые пользуются инструментами, пишут и запускают код, работают с документами. Главные вызовы сегодня — достоверность ответов, стоимость вычислений и безопасность.
+
+### ru3
+## Главный принцип
+
+Китайское письмо — не алфавит. Базовая единица — **знак, который равен одному слогу и одному минимальному кусочку смысла** (морфеме). Он не разбирается на «буквы»: его читают целиком, как мы читаем цифру «5» — узнаём образ и сразу знаем звучание и значение.
+
+Это не «рисуночное письмо»: почти все знаки давно утратили картинность и привязаны к конкретному слову и его произношению.
+
+## Из чего собран знак
+
+- **Черты** — около 8 базовых типов (точка, горизонталь, вертикаль, откидные, крюк и т. д.), пишутся в строго заданном порядке: сверху вниз, слева направо.
+- **Компоненты** — несколько сотен повторяющихся деталей, из которых, как из конструктора, собираются все знаки. Часть их используется как «ключи» (радикалы) для словарей — их около 200.
+
+## Как знаки получили смысл и звучание
+
+1. **Изображения** (малая часть): знаки для «солнца», «луны», «дерева», «горы» когда-то были рисунками.
+2. **Сложение смыслов**: дерево + дерево = роща; три дерева = лес; солнце + луна = «яркий».
+3. **Смысл + фонетик — примерно 80–90 % всех знаков.** Один компонент намекает на область значения, второй — на чтение. Например, есть знак со чтением *ma*, изображавший лошадь. Добавляем к нему:
+ - компонент «женщина» → *mā*, «мама»;
+ - компонент «рот» → *ma*, вопросительная частица;
+ - компонент «камень» → *mǎ*, «номер, код».
+
+Фонетик — только подсказка: за две тысячи лет произношение разошлось, и часто подсказка уже не работает.
+
+## Знаки и слова
+
+Большинство современных слов — **два знака** (реже один, три-четыре). Складываются прозрачно: «огонь» + «гора» = вулкан, «электричество» + «мозг» = компьютер. Поэтому knowing 3 000 знаков даёт словарь в десятки тысяч слов.
+
+## Почему без знаков не обойтись
+
+В путунхуа всего ~400 слогов (~1 300 с учётом тонов), а морфем — тысячи. На слух и латиницей сплошные омонимы; разные знаки разводят их на письме. Плюс тоны: один и тот же слог *ma* с разным тоном — это «мама», «конопля», «лошадь», «ругать».
+
+## Что устроено проще, чем у нас
+
+Знак **никогда не меняется**: нет падежей, спряжений, рода, числа, заглавных букв. Грамматика — порядок слов и служебные слова.
+
+## Технические детали
+
+- **Пробелов между словами нет**, текст идёт сплошной цепочкой знаков; границы слов читатель восстанавливает сам. Сейчас пишут строками слева направо (исторически — столбцами сверху вниз, справа налево). Пунктуация европейского типа — новация XX века.
+- **Два стандарта**: упрощённые знаки (материковый Китай, Сингапур) и традиционные (Тайвань, Гонконг, Макао). Начертания разные, система та же.
+- **Объём**: словари содержат десятки тысяч знаков, но для грамотности хватает 3 000–4 000, для газеты — примерно 2 000–3 000.
+- **Пиньинь** — латинская транскрипция со значками тонов. Используется для обучения, словарей и набора текста, но письмо не заменяет. На клавиатуре набираешь слог латиницей и выбираешь нужный знак из списка омонимов.
+- **Заимствования** передаются либо по звучанию (имена, бренды), либо калькой по смыслу.
+
+## Побочный эффект
+
+Знак несёт значение напрямую, минуя звучание. Поэтому китайские знаки исторически работали как «общий письменный слой» для японского, корейского, вьетнамского — люди с разным языком узнавали один и тот же текст, но читали его каждый по-своему.
+
+### ru4
+**Ключевое отличие:** ВМ виртуализирует железо, контейнер — процессы.
+
+| | Виртуальная машина | Docker-контейнер |
+|---|---|---|
+| Ядро ОС | Своё, полноценная гостевая ОС | Общее с хостом |
+| Уровень | Гипервизор (VMware, KVM, Hyper-V) | namespaces + cgroups ядра Linux |
+| Размер | ГБ | МБ (образ = приложение + зависимости) |
+| Старт | Десятки секунд — минуты | Миллисекунды — секунды |
+| Накладные расходы | Высокие (ОС на каждую ВМ) | Почти нулевые |
+| Изоляция | Сильная, аппаратная | Слабее: побег из контейнера = доступ к хосту |
+| Разные ОС | Любые (Windows на Linux-хосте и т.п.) | Только совместимые с ядром хоста |
+
+**Практические следствия:**
+- Контейнер — это изолированный процесс, а не «мини-компьютер». Внутри нет systemd, cron и т.д. по умолчанию; один контейнер = один процесс/сервис.
+- На macOS/Windows Docker сам работает внутри лёгкой Linux-ВМ, поэтому там контейнеры всё равно «через виртуализацию».
+- Контейнеры удобны для упаковки и доставки приложений, микросервисов, CI. ВМ — когда нужна жёсткая изоляция (мультитенантность, недоверенный код), другое ядро/ОС или legacy-нагрузка.
+- Часто комбинируют: ВМ как граница безопасности, контейнеры внутри неё.
+
+### ru5
+**Ответ: 275,55 руб.**
+
+**Решение:**
+
+1. Подорожание на 67%: 500 · 1,67 = **835 руб.**
+2. Подешевение на 67% считается уже от новой цены: 835 · 0,33 = **275,55 руб.**
+   (скидка составила 835 · 0,67 = 559,45 руб.)
+
+**Почему не 500?** Проценты берутся от разных баз: прибавили 67% от 500 (= 335 руб.), а отняли 67% от 835 (= 559,45 руб.) — сняли больше, чем добавили.
+
+В общем виде: (1 + p)(1 − p) = 1 − p². Здесь 1 − 0,67² = 0,5511, то есть цена упала на 44,89% от исходной: 500 · 0,5511 = 275,55 руб.
+
+### ru6
+```python
+def is_palindrome(s: str) -> bool:
+    """Проверяет, является ли строка палиндромом без учёта регистра и пробелов."""
+    # Приводим символы к нижнему регистру и отбрасываем пробельные
+    # (isspace() ловит не только ' ', но и табы/переносы строк)
+    cleaned = [ch.lower() for ch in s if not ch.isspace()]
+    # Палиндром читается одинаково в обе стороны:
+    # сравниваем список с его перевёрнутой копией
+    return cleaned == cleaned[::-1]
+
+
+# Примеры
+print(is_palindrome("А роза упала на лапу Азора"))  # True
+print(is_palindrome("Never odd or even"))           # True
+print(is_palindrome("Hello"))                       # False
+print(is_palindrome(""))                            # True (пустая строка — палиндром)
+```
+
+Если нужно игнорировать ещё и знаки препинания, замените условие на `if ch.isalnum()`.
+
+### ru7
+В 1887 году варшавский врач Людвик Заменгоф издал первый учебник эсперанто — Unua Libro. Он подписал его псевдонимом Doktoro Esperanto («надеющийся доктор»), который затем стал названием самого языка. В 1905 году во французском Булонь-сюр-Мер состоялся первый всемирный конгресс эсперантистов, на котором приняли свод основных правил — Fundamento de Esperanto.
+
+### ru7 (сайт сделал два варианта на выбор)
+В 1887 году варшавский врач Людвик Заменгоф выпустил первый учебник эсперанто — Unua Libro, подписавшись псевдонимом Doktoro Esperanto («надеющийся доктор»). Это слово позже стало названием самого языка. В 1905 году во французском Булонь-сюр-Мер прошёл первый всемирный конгресс эсперантистов, где приняли свод основных правил — Fundamento de Esperanto.
+
+### ru8
+Такого события в исторических источниках нет — «Стеклянная война 1342 года» мне не известна, и проверка по энциклопедическим источникам ничего не даёт: ни в русской, ни в английской Википедии статьи или упоминания с таким названием не существует. Скорее всего, это вымышленное событие (из книги, игры или сгенерированного текста) либо искажённое название реального конфликта.
+
+Что действительно происходило около 1342 года:
+
+- **Война за бретонское наследство** (1341–1364) — часть Столетней войны; в 1342 году англичане высадились в Бресте, шли бои за Ренн и Ван.
+- **Гражданская война в Византии** (1341–1347) — Иоанн VI Кантакузин против регентства при Иоанне V; в 1342 году началось правление зилотов в Фессалониках.
+- **Магдаленинское наводнение** (июль 1342) — крупнейшее зафиксированное наводнение в Центральной Европе, но это стихийное бедствие, а не война.
+
+Если название перепутано, возможно, вы имели в виду «Войну за дубовое ведро» (1325, Модена против Болоньи) или «Соляную войну» (1556–1557). Уточните, где вы встретили термин — помогу разобраться.
+
+### en1
+**Strumigenys emmae** is an **ant** — a tiny species in the family Formicidae (order Hymenoptera), subfamily Myrmicinae, tribe Attini. It's one of the "miniature trap-jaw ants."
+
+Key traits:
+- **Size/appearance:** Workers are only ~1.5–1.9 mm long, yellowish-brown, with 4-segmented antennae, small eyes, and distinctive scale-like (orbicular) hairs.
+- **Predation:** A specialist predator of springtails (entomobryid Collembola), using its snapping trap-jaw mandibles — the first strike usually kills the prey.
+- **Lifestyle:** Slow-moving, cryptic leaf-litter dweller with small colonies; typically found via litter sampling or pitfall traps. It reproduces parthenogenetically (no males needed).
+- **Distribution:** A pantropical "tramp ant," probably native to Australia but spread worldwide by human commerce — now established across the tropics, including Florida, Hawaii, the Caribbean, Southeast Asia, and parts of Africa. It favors disturbed habitats like beach margins, gardens, and farmland, and is considered highly invasive.
+
+### en2
+Large language models grew out of decades of work on statistical language modeling. In the 1980s, n-gram models predicted words from short preceding sequences, powering speech recognition and machine translation but capturing little context.
+
+A neural turn began with Yoshua Bengio's 2003 neural language model and accelerated with word2vec (2013), which embedded words as vectors capturing meaning. Recurrent networks and LSTMs modeled longer sequences, and sequence-to-sequence architectures with attention (2014–2015) improved translation dramatically.
+
+The decisive breakthrough was the Transformer (2017), whose self-attention mechanism processed entire sequences in parallel, making training on massive text corpora feasible. Pretrained models like GPT and BERT (2018) showed that generic text prediction, followed by fine-tuning, transferred to many tasks. GPT-2 (2019) demonstrated surprising zero-shot abilities.
+
+Research on scaling laws revealed predictable gains from more parameters, data, and compute. GPT-3 (2020), with 175 billion parameters, exhibited few-shot "in-context" learning: it could perform new tasks from a handful of examples in the prompt.
+
+The next leap was alignment. Reinforcement learning from human feedback produced InstructGPT and then ChatGPT (late 2022), which made models helpful, conversational, and safe enough for mainstream use, triggering explosive adoption. GPT-4 (2023) added multimodal understanding, while open-weight families like LLaMA and Mistral democratized research, and mixture-of-experts designs improved efficiency.
+
+Since 2024, the frontier has shifted toward reasoning: models trained with reinforcement learning to generate extended chains of thought (such as OpenAI's o-series and DeepSeek-R1) solve harder math and coding problems. Longer context windows, tool use, and agentic workflows have turned language models from text predictors into general-purpose assistants.
+
+### en3
+## The basic unit: a character = syllable + meaning
+
+Chinese doesn't use an alphabet. Each written character represents one syllable **and** one unit of meaning (a morpheme) at the same time. Every character fits in the same imaginary square, regardless of complexity. There are no letters, no capitalization, and traditionally no spaces between words.
+
+## How characters are built
+
+Most characters are assembled from a few hundred recurring components. They fall into a few types:
+
+- **Pictographs** (a small minority): ancient drawings, e.g., the characters for "sun," "moon," "mountain," "tree." Thousands of years of stylization have made them mostly unrecognizable as pictures today.
+- **Simple indicators**: abstract marks, like one, two, and three horizontal strokes for the numbers 1–3.
+- **Meaning combinations**: e.g., "sun" + "moon" = "bright"; "tree" + "tree" = "woods."
+- **Sound-plus-meaning compounds** (~80–90% of all characters): one component hints at the meaning, another hints at the pronunciation. For example, the character for "horse" (pronounced *mǎ*) acts as the sound piece inside the characters for "mother" (*mā*, with a "woman" component), "to scold," and a question particle (with a "mouth" component).
+
+So the system is **not** a set of pictures — it's mostly meaning-hints paired with sound-hints. The sound hints are imperfect because pronunciation drifted over millennia.
+
+## Why characters instead of letters?
+
+Chinese has relatively few distinct syllables, so homophones are everywhere. Characters keep same-sounding words visually distinct — like English "right/write/rite," but on a massive scale. This also lets speakers of different Chinese varieties (Mandarin, Cantonese, etc.) read largely the same text despite pronouncing it very differently.
+
+## Scale and structure
+
+- Tens of thousands of characters exist, but knowing ~3,000–4,000 covers nearly all everyday reading.
+- Most modern words are **two characters** combined, e.g., "electric" + "brain" = computer.
+- Characters are written with strokes in a fixed order (roughly top-to-bottom, left-to-right).
+- One of ~200 components, called the **radical**, is used to classify each character in dictionaries — often the meaning hint (water, hand, heart, etc.).
+
+## Variants and helpers
+
+- **Two standard forms**: simplified characters (mainland China, Singapore) and traditional characters (Taiwan, Hong Kong, Macau). Same language, different stroke counts.
+- **Pinyin**, a Latin-alphabet romanization with tone marks, is used for teaching pronunciation, dictionaries, and typing — you type the sound, then pick the intended character from a list. It supplements the script rather than replacing it.
+
+In short: a logo-syllabic system where meaning and sound are bundled into square, component-built characters — closer to a giant set of structured symbols than to either an alphabet or a picture book.
+
+### en4
+**Core difference: what gets virtualized.**
+
+A VM virtualizes *hardware* — each one runs its own full OS kernel on top of a hypervisor. A container virtualizes the *OS* — processes share the host's kernel, isolated via Linux namespaces (what they can see) and cgroups (what resources they can use).
+
+| | Virtual machine | Container |
+|---|---|---|
+| Own kernel | Yes | No — shares host kernel |
+| Size | GBs | MBs (app + userspace deps) |
+| Startup | Seconds–minutes | Milliseconds |
+| Isolation | Strong (hardware boundary) | Weaker (kernel is shared attack surface) |
+| Runs other OS | Yes (Windows on Linux, etc.) | No — Linux containers need a Linux kernel |
+| Overhead | Per-VM OS memory/CPU | Near-native |
+
+**Practical implications:**
+- A container image contains only your app and its libraries — not a kernel, bootloader, or init system. That's why it's small and fast.
+- A container is really just an isolated process; when its main process exits, the container stops. VMs persist like real machines.
+- Kernel-level compromise in one container can affect the host; VM escapes are much harder. For hostile multi-tenant workloads, people use VMs or sandboxes like gVisor/Firecracker.
+
+**Common gotcha:** Docker Desktop on macOS and Windows runs a lightweight Linux VM behind the scenes, so containers there *are* inside a VM — just one shared VM rather than one per container.
+
+### en5
+**275.55 rubles.**
+
+**Solution:**
+1. Increase: 500 × 1.67 = **835** rubles.
+2. Decrease: the 67% is now taken from 835, not from 500: 835 × 0.33 = **275.55** rubles.
+
+**Why it's cheaper than the start:** the rise is computed on the small base (500), the fall on the larger one (835), so the drop in rubles (559.45) exceeds the rise (335). In general, multiplying by 1.67 then 0.33 gives 1.67 × 0.33 = 0.5511 — only 55.11% of the original price.
+
+### en6
+```python
+def is_palindrome(s):
+    """Return True if s reads the same forwards and backwards,
+    ignoring case and spaces."""
+    # Normalize: lowercase everything, then strip out spaces.
+    cleaned = s.lower().replace(" ", "")
+
+    # Compare the string with its reverse (slice with step -1).
+    return cleaned == cleaned[::-1]
+
+
+# Examples
+print(is_palindrome("Never odd or even"))  # True
+print(is_palindrome("Hello"))              # False
+```
+
+Note: `replace(" ", "")` only removes literal spaces. Use `"".join(s.split())` instead if you want to ignore tabs/newlines too, or filter with `c.isalnum()` to also skip punctuation.
+
+### en7
+In 1887, Warsaw doctor Ludwik Zamenhof published *Unua Libro*, the first Esperanto textbook. He signed it "Doktoro Esperanto" ("a doctor who hopes"), and that pseudonym became the language's name. The first World Esperanto Congress took place in 1905 in Boulogne-sur-Mer, France, where the *Fundamento de Esperanto*, a collection of the language's basic rules, was adopted.
+
+### en8
+I couldn't find any record of a "Glass War of 1342" — it doesn't appear to be a real historical event. Searches turn up only John le Carré's novel *The Looking Glass War* (1965) and a 2001 album called *Glass Wars*, nothing medieval.
+
+You may be thinking of one of these:
+
+- **War of the Bucket (1325)** — Modena vs. Bologna, famously fought over a stolen wooden bucket; the closest "war named after an object" match.
+- **Breton War of Succession (1341–1364)** — actually ongoing in 1342, part of the broader Hundred Years' War.
+- **Byzantine civil war (1341–1347)** — John V Palaiologos vs. John VI Kantakouzenos.
+- **St. Mary Magdalene's flood (July 1342)** — a catastrophic Central European flood, the year's most notable disaster.
+
+If you saw the "Glass War" mentioned somewhere specific (a book, game, or article), tell me the source — it may be fictional or a very obscure local conflict, and I can dig further.
+
+### eo1
+**Strumigenys emmae** (Emery, 1890) estas **formiko** — ne aparta "insekta tipo", sed specio el la familio Formikoj (Formicidae), subfamilio Myrmicinae, genro *Strumigenys* (antaŭe tribuso Dacetini, nun Attini).
+
+Ĉefaj trajtoj:
+
+- **Aspekto:** tre eta, 1,5–1,9 mm longa, flavbruna; 4-segmentaj antenoj, etaj okuloj, skvamecaj haroj sur kapo, torako kaj petiolo. Kiel aliaj *Strumigenys*, ĝi havas "kaptil-makzelajn" mandiblojn, kiuj rapide klakiĝas por kapti predon.
+- **Dieto:** specialigita predanto de saltuletoj (Collembola, precipe Entomobryidae); la unua bato kutime mortigas la predon.
+- **Vivmaniero:** malrapida moviĝo (rapida nur se ĝenata); etaj kolonioj kun malmultaj laboristinoj; nestumas en foliaĵo/grundo. Senflugilaj reĝinoj ofte troviĝas en la foliaĵo. Laŭ AntWiki ĝi estas partenogenetika.
+- **Distribuo:** pantropika "tramp"-specio, verŝajne devenanta el Aŭstralio, disvastigita de homa komerco; konsiderata invada. Kutima en ĝenataj vivejoj — ĝardenoj, agrikulturaj areoj, marboraj randoj — kaj en seka ĝis mezhumida arbara foliaĵo.
+
+Ĝi estas malfacile rimarkebla escepte per foliaĵ-provspecimenoj aŭ enfalaj kaptiloj.
+
+### eo2
+## La evoluo de grandaj lingvaj modeloj
+
+**Statistikaj radikoj (1950–2000).** Fruaj sistemoj kiel ELIZA (1966) uzis mane verkitajn regulojn. Poste venis statistikaj metodoj: n-gramaj modeloj taksis la verŝajnecon de vortsekvoj, sed ne povis kapti longajn dependecojn.
+
+**Neŭraj retoj (2003–2016).** Bengio proponis neŭran lingvan modelon en 2003. Word2vec (2013) montris, ke vortoj povas esti vektoroj kun signifo. Rekurentaj retoj (LSTM) kaj la mekanismo de atento (2015) plibonigis tradukadon, sed restis malrapidaj kaj malfacile skaleblaj.
+
+**La transformilo (2017).** La artikolo *Attention Is All You Need* forigis rekurencon kaj anstataŭigis ĝin per mematento, ebligante paralelan trejnadon sur grandega tekstaro. Tio malfermis la vojon al antaŭtrejnado kaj posta fajnagordo: GPT-1 kaj BERT (2018).
+
+**Skalado (2019–2022).** GPT-2 kaj precipe GPT-3 (175 miliardoj da parametroj, 2020) rivelis neatenditan kapablon: sufiĉe granda modelo lernas novajn taskojn el kelkaj ekzemploj en la peto mem. Kapabloj aperis ŝajne abrupte, kiam sojloj de grandeco estis transiritaj. Leĝoj de skalado montris antaŭdireblan rilaton inter komputado, datumoj kaj kvalito.
+
+**Instruado kaj homa retroago (2022–2023).** RLHF — plifortiga lernado el homaj preferoj — igis modelojn utilaj kaj sekuraj. ChatGPT popularigis ilin; GPT-4 aldonis bildojn kaj pli fortan rezonadon. Malfermaj pezoj (Llama) disvastigis la teknologion.
+
+**Rezonado kaj agentoj (2024–2026).** Nova etapo: modeloj trejnitaj "pensi" pli longe antaŭ ol respondi (o-serio, DeepSeek-R1), miksaĵoj de ekspertoj por efikeco, tre longaj kuntekstoj, kaj agentoj kiuj uzas ilojn, kodon kaj retumilon.
+
+La ĝenerala tendenco: de reguloj al statistiko, de statistiko al lernado, kaj de lernado al skalado — kie kvanto ŝajnis naski kvaliton. Restas tamen problemoj: halucinoj, energia kosto, kaj necerteco pri tio, ĉu skalado sola sufiĉos.
+
+### eo2 (сайт сделал два варианта на выбор)
+**Evoluo de grandaj lingvaj modeloj**
+
+La vojo al modernaj lingvaj modeloj komenciĝis per simplaj statistikaj metodoj — n-gramoj kaj vektorspacoj kiel Word2Vec (2013), kiuj unuafoje kaptis semantikajn rilatojn inter vortoj. Poste rekurrentaj neŭralaj retoj (RNN, LSTM) ebligis prilabori sinsekvojn, sed ili restis malrapidaj kaj havis limigitan memoron.
+
+La decida salto okazis en 2017, kiam Vaswani kaj kolegoj enkondukis la arkitekturon **Transformer** ("Attention Is All You Need"). Anstataŭ sinsekvan prilaboron, la modelo uzis mem-atenton por paralele analizi tutajn frazojn. Tio radikale plirapidigis trejnadon kaj ebligis kapti longdistancajn dependecojn.
+
+En 2018 aperis du ŝlosilaj modeloj: **BERT** (Google), kiu antaŭtrejniĝis per maskita teksto, kaj **GPT** (OpenAI), kiu uzis aŭtoregresan lingvomodeladon. Ambaŭ montris, ke granda antaŭtrejnado sur ne-etikedita teksto plus fajna agordo por specifa tasko superas tradiciajn metodojn.
+
+La vera skalo-eksplodo venis kun **GPT-3** (2020, 175 miliardoj da parametroj). Ĝi pruvis, ke sufiĉe granda modelo povas plenumi novajn taskojn nur per kelkaj ekzemploj en la enigo ("few-shot learning"), sen specifa trejnado.
+
+Sekvis periodo de rapidega kresko: PaLM, LLaMA, GPT-4 kaj aliaj atingis centojn da miliardoj aŭ eĉ bilionojn da parametroj. Paralele evoluis **instru-agordo** kaj **RLHF** (plifortiga lernado per homa retrosciigo), kiuj igis modelojn pli utilaj kaj sekuraj. ChatGPT (novembro 2022) popularigis tion al la publiko.
+
+Ekde 2023–2025 la fokuso ŝoviĝis de pura grandeco al efikeco (malgrandaj sed kapablaj modeloj), multimodaleco (teksto, bildo, sono, video), kaj rezonkapablo per ĉenaj penspaŝoj. Hodiaŭ grandaj lingvaj modeloj funkcias kiel ĝeneralcelaj helpiloj en programado, tradukado, scienco kaj ĉiutaga komunikado — evoluo de simplaj vortovektoroj al kompleksaj reasoning-sistemoj en malpli ol dek kvin jaroj.
+
+### eo3
+La ĉina skribo ne estas alfabeto, sed **morfosilaba sistemo**: ĉiu signo reprezentas unu silabon kaj kutime unu signifan unuon (morfemon).
+
+**1. Signo = silabo + signifo**
+- Ne ekzistas literoj, el kiuj oni kunmetas vortojn; anstataŭe oni lernas milojn da apartaj signoj.
+- Por ĉiutaga legado sufiĉas ĉirkaŭ 3 000–4 000 signoj; grandaj vortaroj enhavas dekojn da miloj.
+
+**2. Kiel signoj estas konstruitaj**
+- **Piktogramoj**: origine stiligitaj bildoj, ekzemple por "suno", "luno", "monto", "arbo".
+- **Abstraktaj simboloj**: "unu", "du", "tri" estas simple unu, du, tri horizontalaj strekoj.
+- **Signifkunmetaĵoj**: "suno" + "luno" = "hela"; "homo" apud "arbo" = "ripozi".
+- **Fonetik-semantikaj kunmetaĵoj** (ĉirkaŭ 80–90 % de ĉiuj signoj): unu parto aludas al la signifkampo, la alia proksimume al la elparolo. Ekzemple, signoj pri akvaĵoj ofte enhavas la komponencon "akvo", plus duan parton, kiu sugestas la sonon.
+
+**3. Radikaloj kaj strekoj**
+- Ĉirkaŭ 200 ripetiĝantaj komponaĵoj, nomataj radikaloj, servas por klasifiki la signojn en vortaroj.
+- Ĉiu signo okupas saman kvadratan spacon kaj konsistas el bazaj strekoj, skribataj laŭ kutima ordo.
+
+**4. Rilato al la parolata lingvo**
+- Ĉiu signo egalas precize unu silabon. La ĉina havas malmultajn eblajn silabojn, do ekzistas multaj homofonoj — la skribo ilin distingas.
+- La tonoj (leviĝanta, falanta ktp.) apartenas al la elparolo, ne al la formo de la signo.
+- Modernaj vortoj plej ofte konsistas el du aŭ pli da signoj; oni skribas sen spacoj inter vortoj.
+- Ne ekzistas fleksiaj finaĵoj nek majuskloj; gramatikon esprimas vortordo kaj apartaj gramatikaj vortetoj.
+
+**5. Praktikaj detaloj**
+- Ekzistas du ĉefaj normoj: **tradiciaj** signoj (Tajvano, Honkongo, Makao) kaj **simpligitaj** signoj (kontinenta Ĉinio, Singapuro).
+- **Pinjino** estas latinlitera transskribo kun tonmarkoj, uzata por lernado, vortaroj kaj komputila enigo — nur helpilo, ne anstataŭilo.
+- Ĉar signoj portas signifon, ne nur sonon, parolantoj de malsamaj ĉinaj variaĵoj povas legi la saman tekston, kvankam ili elparolas ĝin tute malsame. Japanio historie pruntis la saman sistemon por sia propra lingvo.
+
+### eo4
+## Ĉefa diferenco
+
+**Virtuala maŝino** virtualigas *hardvaron*: hipervizoro (VMware, KVM, Hyper-V) kreas virtualan maŝinon, sur kiu kuriĝas **propra, kompleta operaciumo kun propra kerno**.
+
+**Kontenero** virtualigas *operaciumon*: ĝi estas izolita procezo(ar)o, kiu **kunhavas la kernon de la gastiganto**. Izoladon donas kernaj mekanismoj — nomspacoj (namespaces), cgroups kaj union-dosiersistemoj.
+
+## Komparo
+
+| | Virtuala maŝino | Docker-kontenero |
+|---|---|---|
+| Kerno | Propra por ĉiu VM | Komuna kun la gastiganto |
+| Enhavo | OS + aplikaĵo + bibliotekoj | Nur aplikaĵo + bibliotekoj |
+| Grando | Kutime pluraj GB | Dekoj da MB |
+| Starto | Dekoj da sekundoj / minutoj | Milisekundoj |
+| Izolado | Forta (hardvara) | Pli malforta (kerna) |
+| Denseco | Dekoj da VM-oj | Centoj/miloj da konteneroj |
+| Fleksebleco | Ajna OS (Windows sur Linux ktp.) | Nur kongrua kerno (Linux sur Linux) |
+
+## Praktikaj notoj
+
+- Sur **macOS kaj Windows** Docker fakte funkciigas etan Linux-VM-on sub la kapoto — tie konteneroj do *ja* uzas virtualigon, sed nur unufoje.
+- Pro la komuna kerno, kerna sekureca truo povas trafi ĉiujn kontenerojn; VM-oj estas pli sekuraj por malfidindaj ŝarĝoj (ekz. multluantaj servoj).
+- Kutima uzmaniero: **VM-oj** por malsamaj operaciumoj aŭ forta izolado; **konteneroj** por mikro-servoj, CI/CD kaj reprodukteblaj aplikaĵaj medioj.
+- Ili kombiniĝas bone: konteneroj ene de VM-oj estas tre ofta arkitekturo (ekz. Kubernetes-nodoj).
+
+### eo5
+## Solvo
+
+**1. Post la plialtiĝo je 67%:**
+500 · 1,67 = **835 rubloj**
+
+**2. Post la malaltiĝo je 67%:**
+La rabato kalkuliĝas de la *nova* prezo (835), do restas 33% de ĝi:
+835 · 0,33 = **275,55 rubloj**
+
+## Respondo
+Nun la varo kostas **275,55 rubloj** (275 rubloj 55 kopekoj).
+
+## Kial ne denove 500?
+Ĉar la du procentoj havas malsamajn bazojn: la kresko kalkuliĝas de 500, la malkresko de 835 — kaj 67% de 835 (559,45) estas multe pli granda ol 67% de 500 (335).
+
+Ĝenerale, por sama procento *p* ambaŭfoje:
+
+$$500 \cdot (1+p)(1-p) = 500 \cdot (1 - p^2) = 500 \cdot (1 - 0{,}4489) = 275{,}55$$
+
+Do la fina prezo ĉiam estas **pli malalta** ol la komenca — ĉi-tie je 44,89%.
+
+### eo6
+```python
+def is_palindrome(s):
+    """Kontrolas, ĉu signoĉeno estas palindromo.
+
+    Majuskleco kaj spacetoj (ankaŭ taboj kaj linifinoj) estas ignorataj.
+    Redonas True aŭ False.
+    """
+    # Normaligi: minuskligi ĉiun signon kaj forigi la blankajn signojn
+    cleaned = "".join(ch.lower() for ch in s if not ch.isspace())
+
+    # Palindromo legeblas same antaŭen kaj malantaŭen:
+    # [::-1] kreas inversigitan kopion de la ĉeno
+    return cleaned == cleaned[::-1]
+
+
+# Ekzemploj de uzo
+if __name__ == "__main__":
+    print(is_palindrome("Ne venas la tempo"))       # False
+    print(is_palindrome("Race car"))                # True
+    print(is_palindrome("Madam Im Adam"))           # True
+    print(is_palindrome(""))                        # True (malplena ĉeno)
+```
+
+Notoj:
+- `ch.isspace()` forigas ĉiajn blankajn signojn; se vi volas forigi nur ordinarajn spacetojn, anstataŭigu ĝin per `ch != " "`.
+- Por ignori ankaŭ interpunkcion, aldonu kondiĉon `ch.isalnum()`.
+- Komplekseco: O(n) tempo kaj O(n) memoro; por O(1) memoro eblas uzi du indeksojn (komenco/fino) kaj kompari laŭpaŝe.
+
+### eo7
+En 1887 la varsovia kuracisto Ludoviko Zamenhof eldonis la unuan lernolibron de Esperanto, konatan kiel Unua Libro. Li subskribis ĝin per la pseŭdonimo Doktoro Esperanto ("doktoro, kiu esperas"), el kiu poste devenis la nomo de la lingvo. En 1905 la unua Universala Kongreso en Boulogne-sur-Mer akceptis la Fundamenton de Esperanto, la kolekton de ĝiaj bazaj reguloj.
+
+### eo8
+Mi ne konas historian "Vitra Milito" de 1342 — laŭ mia scio tia evento ne ekzistas. Prefere ol inventi rakonton, mi listigu eblajn konfuzojn:
+
+**Realaj eventoj ĉirkaŭ 1342:**
+- **Bretona Sukceda Milito** (1341–1364), kun la batalo de Morlaix en 1342 — parto de la Centjara Milito (ekde 1337).
+- **Bizanca enlanda milito** (1341–1347) inter Johano la 5-a kaj Johano Kantakuzeno.
+- **Sieĝo de Algeciras** (1342–1344) de Alfonso la 11-a de Kastilio.
+- **Granda Magdalena-inundo** (julio 1342), unu el la plej severaj inundoj en Mez-Eŭropo.
+
+**Alia ebleco:** la spiona romano *The Looking Glass War* (1965) de John le Carré — "spegula milito", sed fikcia kaj moderna.
+
+Ĉu vi trovis la nomon en libro, ludo aŭ artikolo? Se vi diras la fonton, mi povos helpi pli precize — aŭ, se temas pri via propra fikcia mondo, mi volonte helpu konstrui ĝin.
+
+### tp1
+**б) Ребёнок ест красный фрукт**
+
+Разбор: *jan lili* — «маленький человек» (ребёнок), *li* — маркер сказуемого, *moku* — есть, *e* — маркер дополнения, *kili* — фрукт, *loje* — красный (определение после существительного).
+
+### tp2
+**а) Мой кот (зверь) спит на мебели**
+
+Разбор:
+- **soweli mi** — мой зверь/питомец
+- **li** — маркер сказуемого
+- **lape** — спать
+- **lon supa** — на горизонтальной поверхности (стол, кровать, диван)
+
+### tp3
+**в) Вчера я ходил в школу**
+
+Разбор:
+- *tenpo suno pini* — «прошедший день» → вчера
+- *la* — маркер контекста («когда…»)
+- *mi tawa* — я иду/шёл
+- *tomo sona* — «дом знания» → школа
+
+### tp4
+**telo li lete.**
+
+- *telo* — вода
+- *li* — разделитель перед сказуемым
+- *lete* — холодный
+
+### tp5
+**mi olin e soweli mi.**
+
+- *mi* — я
+- *olin* — люблю
+- *e* — маркер прямого дополнения
+- *soweli mi* — мой зверь / моя кошка
+
+В toki pona нет отдельного слова для кошки, поэтому используется *soweli* («зверь, млекопитающее»). Если нужно уточнить, можно сказать *soweli suwi mi* («мой милый зверёк») или *soweli lili mi* («мой маленький зверёк»).
+
+### tp6
+**mi mute li wile moku e pan.**
+
+Разбор по словам:
+
+| toki pona | значение |
+|---|---|
+| mi mute | мы (букв. «я + много» — уточнение множественного числа) |
+| li | частица перед сказуемым (обязательна, т.к. подлежащее не одиночное *mi*) |
+| wile | хотеть |
+| moku | есть, кушать |
+| e | маркер прямого дополнения |
+| pan | хлеб (а также зерно, крупа, выпечка) |
+
+Пара замечаний:
+- Можно сказать и просто **mi wile moku e pan** — *mi* само по себе не указывает число, но без *mute* фраза чаще читается как «я хочу есть хлеб».
+- Если имеется в виду «мы голодны / хотим поесть» без уточнения про хлеб, достаточно **mi mute li wile moku**.
