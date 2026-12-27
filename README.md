@@ -17,6 +17,7 @@
 | DeepSeek | эсперанто | "bruna/yellow-brown formiko" |
 | Qwen | русский | "knowing 3 000 знаков" |
 | GigaChat | английский | "Size and облик" |
+
 (Это примеры, а не результат)
 
 ## Как устроена проверка
