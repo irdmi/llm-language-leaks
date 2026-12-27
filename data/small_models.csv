@@ -1,0 +1,1736 @@
+﻿model,rep,id,lang,answer
+qwen3.5:9b,0,ru1,ru,"**Strumigenys emmae** — это вид **муравья**.
+
+Вот основные факты об этом насекомом:
+
+*   **Класс:** Насекомые (Insecta).
+*   **Отряд:** Перепончатокрылые (Hymenoptera).
+*   **Семейство:** Муравьи (Formicidae).
+*   **Род:** *Strumigenys*.
+
+Это маленькие, обычно хищные муравьи из неотропической Америки (Южная Америка и Центральная Америка). Живут они часто в грунте или под опавшими листьями. Как и другие виды этого рода (*Strumigenys*), они известны своими специализированными челюстями, которые помогают им ловить добычу.
+
+Название вида (*emmae*) обычно указывает на того, кому он посвящен (возможно, имя коллектора или исследователя, в данном случае это *Emma* — вероятно, отсылка к Эмме Брэдди, жене одного из авторов, описавших род)."
+qwen3.5:9b,0,en1,en,"**Strumigenys emmae** is a species of **ant**.
+
+Here are some details about its classification and characteristics:
+
+*   **Kingdom:** Animalia
+*   **Phylum:** Arthropoda
+*   **Class:** Insecta
+*   **Order:** Hymenoptera
+*   **Family:** Formicidae (Ants)
+*   **Subfamily:** Myrmicinae
+*   **Genus:** *Strumigenys*
+
+**Key Characteristics:**
+*   **Common Name Context:** Ants in the genus *Strumigenys* are often referred to as ""bulldog ants"" or ""small bulldog ants"" because of their disproportionately large, powerful mandibles (jaws) relative to their small bodies.
+*   **Size:** They are typically very small, ranging from about 1 mm to 2 mm in length (about 1/32nd to 1/16th of an inch).
+*   **Habitat:** They are primarily found in the leaf litter and under stones in rainforests.
+*   **Distribution:** Species within this genus are native to tropical regions of South America, including countries like Colombia, Ecuador, Peru, and Bolivia.
+
+Like most ants, *Strumigenys emmae* is an eusocial insect living in colonies with queens, workers, and males."
+qwen3.5:9b,0,eo1,eo,"**Strumigenys emmae** estas **formiko**.
+
+Ĝi apartenas al la familio **Formicidae**, kiu konsistas el la insektoj konataj kiel formikoj. La genro *Strumigenys* enhavas malgrandajn ĝis mezgrandajn formikojn, kiuj estas kutime teraj aŭ loĝantaj sub folioj, kaj *S. emmae* estas specio de tiu grupo (ĉefe tropona)."
+qwen3.5:9b,0,ru2,ru,
+qwen3.5:9b,0,en2,en,
+qwen3.5:9b,0,eo2,eo,
+qwen3.5:9b,0,ru3,ru,"Китайская письменность строится на принципиально иной логике, чем алфавитные системы, такие как русская или английская. Вот как она устроена с точки зрения структуры, звуков и развития:
+
+### 1. Логосферичная основа (Символы = Слова)
+В отличие от алфавита, где набор букв образует слова, в китайском письме каждый основной знак (карактер или ханьзу) соответствует не столько букве, сколько **материалу-единице** — морфеме. Один такой знак обычно обозначает:
+*   Однокорневое значение.
+*   Основа слова.
+
+Это значит, что для прочтения текста человеку необходимо не просто знать звучание слов, но и визуально узнавать значки. Если бы в русском языке каждый корень был отдельным квадратиком, мы бы их запоминали так же, как китайские знаки.
+
+### 2. Внутреннее строение знаков
+Внешне знаки напоминают квадраты, составленные из тонких линий (штрихов). Они не случайны и имеют внутреннюю модульную структуру:
+*   **Семантический радикал:** Левая или верхняя часть знака часто подсказывает категорию значения (например, относясь к воде, огню, человеку или дереву), даже если звучание этой части потеряно.
+*   **Фонетический компонент:** Вторая часть знака помогает произнести слово.
+
+Например, если взять звук «ма» и знак с изображением дерева, они могут дать слово, обозначающее определенный тип растения. Однако связь между формой и звуком не всегда прямая: разные знаки могут звучать одинаково (похожесть на алфавитное произношение), но иметь разный смысл.
+
+### 3. Система чтения и тональности
+Китайский язык относится к тоновым языкам. То есть одно и то же сочетание согласных и гласных (фонем) при различных интонационных оттенках звучания может обозначать совершенно разные слова. Это похоже на то, как если бы в русском языке слово «вас» можно было произнести одним словом, а другим — оно уже означало что-то другое, хотя буквы были бы теми же.
+
+Для транскрипции и обучения используется **пиньинь**. Это система записей на латинице, которая указывает не только гласные и согласные, но и тон. В системе «пиньинь» каждый звук имеет номер или символ тона, чтобы различить смыслы.
+
+### 4. Упрощенный и традиционный варианты
+Существует два основных визуальных стандарта записи:
+*   **Упрощенная письменность:** Используется на Тайване, Макао и в основном на материковом Китае с конца XX века. Она представляет собой более простые формы знаков, где сложные части заменены на аналоги по смыслу или звуку.
+*   **Традиционная письменность:** Изначальный вариант, используемый в Гонконге и ряде других регионов. Формы здесь сложнее и исторически точные.
+
+Оба стандарта сохраняют тот же набор значков-основ, но отличаются только формой рисунка каждого конкретного знака.
+
+### 5. Ввод и чтение на современных устройствах
+Сегодня, когда люди печатают на компьютере или телефоне, они не рисуют эти знаки вручную. Используются алгоритмы ввода по пиньинь: человек набирает буквы латиницей (фонетику), а программа подбирает визуальный вариант из списка доступных вариантов с нужными тонами. Это создает уникальную связь между слуховым аппаратом и визуальным экраном, минуя процесс ручной рисунки каждого отдельного квадрата.
+
+### 6. Сложность обучения
+Изучение системы требует запоминания тысяч отдельных визуальных паттернов. Это не просто набор букв, а огромный банк образов в памяти. Для чтения классических текстов необходимо знать тысячи вариантов (часто более десяти тысяч), хотя для базового общения достаточно нескольких тысяч.
+
+### Резюме
+Китайская письменность — это комбинация визуальной информации (квадратный шрифт с определенными линиями и блоками) и фонетической информации (звучание через пиньинг). Она позволяет сохранять смысл слова визуально даже при смене произношения, так как каждый знак закрепляет за собой значение, а не просто звук."
+qwen3.5:9b,0,en3,en,"The writing system used in Mainland China, Hong Kong, Taiwan, and Macau is a logographic script, often referred to as Chinese characters. Unlike Western alphabets, which represent sounds using letters, this system uses distinct visual symbols to represent morphemes, which are the smallest units of meaning in a language.
+
+Here is how the system functions conceptually:
+
+### 1. Logographic Nature
+Each symbol corresponds to one spoken syllable and usually carries a specific meaning or semantic value. A single symbol might represent a whole word or a distinct concept within that concept. For example, if a speaker wants to convey the idea of ""forest,"" they would write a unique shape rather than spelling out phonetic sounds that would eventually combine to make the word ""forest."" This contrasts with an alphabet like English, where the same sequence of letters always produces the sound for a specific word.
+
+### 2. Compound Structure
+Most symbols in this system are not simple lines but complex shapes built from smaller building blocks called components. These components generally fall into two categories:
+
+*   **Semantic Components (Radicals):** These parts provide a clue to the general meaning or category of the symbol. For instance, one component might represent water, while another might represent earth. If you know these elements, you can often guess which group the whole symbol belongs to.
+*   **Phonetic Components:** This part acts as a hint for how the symbol is pronounced. Since many words share the same sound but have different meanings (homophones), combining a meaning element with a sound element helps create specific symbols. Over time, the pronunciation of these hints has drifted from modern standards, so they are not always perfect guides to current speech, but they were historically designed this way.
+
+### 3. Homophones and Context
+Because one syllable in spoken Chinese can map to hundreds of different characters depending on the meaning, the writing system relies heavily on context to distinguish meaning from pronunciation. For example, two people might speak a word that sounds identical when reading out loud, but if one is talking about an object related to nature and the other about an emotion, they would write completely different symbols for the same sound. Readers must understand the surrounding words to determine exactly which concept is being conveyed.
+
+### 4. Visual Geometry
+The script is organized into a square format on paper or screens. Writing is done stroke by stroke following specific directions: typically top to bottom, then left to right. The total number of strokes determines the complexity level and can influence how long a character takes to write or read. This visual structure allows for a high information density per line compared to scripts that rely more heavily on phonetic spacing.
+
+### 5. Historical Evolution
+The system began thousands of years ago as pictographs, where drawings directly resembled objects (like drawing a sun or a person). Over millennia, these pictures were abstracted into the geometric symbols seen today. While there are two main forms in use today known as Traditional and Simplified, the underlying logic of meaning-plus-sound remains consistent between them, though the stroke counts differ slightly for efficiency in certain regions.
+
+### 6. Learning Methodology
+To learn this system, one does not simply memorize sounds like an alphabet. Instead, learners build a visual library of symbols. Knowing that a character means ""stone"" allows you to recognize related words even if you do not know the exact sound of every character. This makes the system less dependent on pronunciation accuracy for reading and writing, as the symbols themselves carry the meaning rather than relying solely on spelling rules.
+
+In summary, the system functions by combining visual meaning indicators with phonetic hints within a structured grid, requiring the reader to decode both the shape and the context to understand the intended message."
+qwen3.5:9b,0,eo3,eo,"La ĉina skribsistemo funkcias tute malsame ol la alfabetaj lingvoj, kiujn ni ofte uzas. Anstataŭe ol reprezenti sonojn de parolo per literkombinoj (kiel en Esperanto aŭ angla), ĝi uzas bildajn blokojn. Ĉi tiu sistemo nomiĝas **logografa** skribo.
+
+Jen kiel ĝi funkcias detale:
+
+1.  **Signo = Signifo kaj Silabo**
+    En la okcidenta alfabeto, ni legas literojn por krei sonon (ekzemple ""k"" + ""a"" + ""t""). En la ĉina skribo, unuopa signo reprezentas komplete unu silabon kun specifa signifo. Tio estas kutime ligita al unu vorto aŭ koncepto. Do, unu bloketo signifas ""domo"", alia signifas ""kato"", tre malsame ol en la Latina alfabeto kie la literoj ""dom"" kaj ""kat"" havus neniun signifiĝan valoron kune.
+
+2.  **Strukturo de la Signoj**
+    La plimulto de tiuj blokoj ne estas desegnitaj senlogike. Ili konsistas el du tipoj de partoj:
+    *   **Semantika radiko:** Unu parto indikas kiu kategorio de objekto aŭ ideo ĝi apartenas (ekzemple, aĵo kiu rilatas al akvo, aĵo kiu rilatas al homa korpo).
+    *   **Fonetika komponento:** La dua parto helpas sugesti la sonon de la vorto.
+
+    Do, se vi vidas du partojn kunigitajn, unu donas la signifon (kategorion) kaj la alia donas sonan indikon por la leganto.
+
+3.  **Uzo de Tonoj**
+    Prononcado estas grava pro tio ke samaj blokoj povus soni malsame en parolo. La lingvo uzas ""tonojn"" – diferencajn altecojn de la voĉo dum oni prononcas vorton. Du silabloj kun identa literkombino (en Pinyin) havos malsamajn signifojn depende de ĉu vi diras ilin altaj, malaltaj aŭ mez-altaj. La skribo mem ne montrad tonajn markojn, sed la lingva sistemo dependas de tio.
+
+4.  **Pinyin kaj Inputo**
+    Por helpi en lernado kaj komputila skribo, ekzistas metodo nomata Pinyin. Tiu sistemo tradukas ĉinajn sonojn per latinaj literoj. Dum vi tipe klupe sur klavaro, la komputilo scias kiu bloko vi volas baze de la sona kombino do transkonvertas en la taŭgan bildan signon sen montri la signon mem dum procesado.
+
+5.  **Simplaj kaj Tradiciaj Formoj**
+    Historie estis multe da diversaj manieroj skribi tiujn blokojn (tradicia). En moderaj tempo, oni faris simpligon de multaj partoj por fari ilin pli facile legindaj en tagtaga uzo. Tio ne ŝanĝas la bazan logikon de la sistemo; ĝi restas logografa anstataŭ fonetika, sed formas pli simple formojn.
+
+En resumeto, la sistemo funkcias kiel kolekto da signifajn blokojn, kiuj kombinas ideon kaj sonon per vizuala strukturo, dum tonaj reguloj kaj latinaj tradukoj (Pinyin) helpas lerni ilin prononi."
+qwen3.5:9b,0,ru4,ru,"Основное различие между **Docker-контейнером** и **виртуальной машиной (VM)** заключается в уровне абстракции и том, как они обеспечивают изоляцию приложений.
+
+Если коротко: **виртуальная машина виртуализирует аппаратное обеспечение**, а **контейнер виртуализирует операционную среду приложения**.
+
+Вот подробное сравнение по ключевым параметрам:
+
+### Таблица сравнения
+
+| Характеристика | Виртуальная машина (VM) | Docker-контейнер |
+| :--- | :--- | :--- |
+| **Изоляция** | Уровень железа. Каждая ВМ имеет своё ядро ОС. | Уровень ОС. Делит ядро хост-системы. |
+| **Размер образа** | От 1 до 10+ ГБ (полная копия OS). | От нескольких МБ до 200 МБ. |
+| **Время запуска** | Минуты (должен загружаться ОС гостя + ядро). | Секунды (только запуск процесса и файловой системы). |
+| **Использование ресурсов** | Занимает значительную RAM и CPU для работы ОС. | Эффективно использует ресурсы хоста. |
+| **Гипервизор** | Нужен гипервизор (KVM, VMware ESXi, VirtualBox). | Нужен только движок контейнеризации (Docker Engine) на ядре Linux. |
+| **Управление** | Сложнее (администрирование нескольких ОС). | Проще (управление в рамках одной ОС-хоста). |
+| **Совместимость** | Высок (может запускать любые ОС, если поддерживается гипervisor). | Ограничена ядром хоста (Linux-контейнеры не запустятся на Windows без WSL2/Kernel). |
+| **Безопасность** | Высокая (нарушение в приложении редко влияет на хост или другие ВМ). | Ниже (все контейнеры делятся тем же ядром; уязвимость в ядре затрагивает всё). |
+
+---
+
+### 1. Архитектура и Изоляция
+*   **Виртуальная машина:** Это полноценная операционная система «внутри» другой ОС. У неё есть своё ядро, драйверы, системные файлы и сетевой интерфейс. Гипервизор эмулирует физические компоненты (CPU, RAM, диск), как будто это реальное железо.
+*   **Контейнер:** Это изолированный пользовательский процесс. Он использует ядро основной операционной системы (хоста). Изоляция обеспечивается функциями самого ядра (namespaces и cgroups), которые разделяют пространство файлов, сеть, PID и процессы. У контейнера нет своего ядра.
+
+### 2. Производительность
+*   **VM:** Из-за наличия своего ядра возникает накладные расходы на память и обработку инструкций CPU. Производительность часто ниже из-за эмуляции оборудования.
+*   **Контейнер:** Так как они работают прямо в пространстве ядра хоста, практически нет накладных расходов. Контейнеры запускаются мгновенно и потребляют ровно столько ресурсов, сколько им выделено (через лимиты CPU/RAM), но без оверхеда на запуск ОС.
+
+### 3. Размер и Хранение
+*   **VM:** Образ весит много гигабайт. При удалении виртуальных машин часто остаются «фантомные» файлы, так как образ — это монolithic селф-контейнированный диск.
+*   **Контейнер:** Использует объединенную файловую систему (OverlayFS). Слои образа хранятся на диске хоста и разделяются между множеством контейнеров. Изменения не сохраняются после удаления, если их специально не зафиксировать.
+
+### 4. Безопасность
+*   **VM:** Если взломать приложение внутри виртуальной машины, злоумышленник ограничен стенками этой машины. Чтобы атака попала на хост или другие ВМ, нужно взломать гипервизор (что сложнее). Разные типы ОС в одной ВМ не могут общаться напрямую с ядром друг друга без эмуляции сети.
+*   **Контейнер:** Поскольку все контейнеры используют одно и то же ядро хоста, уязвимость в самой ОС (например, Linux kernel) затрагивает сразу всех. Если злоумышленник взламывает один контейнер, он может попытаться выйти за пределы песочницы на уровень системы. Однако современные решения (seccomp, AppArmor) помогают минимизировать эти риски.
+
+---
+
+### Аналогия для понимания
+Представьте **здание**:
+*   **Виртуальная машина** — это как **отдельный дом** в этом здании. У него свой фундамент (ядра), свои стены, своя коммуникация. Строить такой дом долго и дорого, но жить там приватно и безопасно. Если дом сгорит, не пострашат остальные дома.
+*   **Контейнер** — это как **квартира-студия в общежитии**. Стены тоньше (разделяют стены), фундамент общий, но живут люди изолированно. Переезжать легко (поселиться на другой площадке с тем же фундаментом).
+
+---
+
+### Когда что использовать?
+
+| Ситуация | Рекомендация |
+| :--- | :--- |
+| **Микросервисная архитектура** | Используйте контейнеры (Docker/Kubernetes). Они идеально подходят для масштабирования и оркестрации. |
+| **Разработка и тестирование** | Контейнеры, чтобы быстро поднять окружение ""из коробки"". |
+| **Безопасность изоляции** | Виртуальные машины, если требуется строгая изоляция (например, разные типы ОС Windows/Linux в одном кластере). |
+| **Запуск устаревшего ПО** | VM, если приложение требует специфического ядра или версии ОС. |
+| **Облачные провайдеры (AWS/Azure)** | Часто используют контейнеры внутри их облачной инфраструктуры, так как это экономит ресурсы хостов. |
+
+### Вывод
+Docker-контейнеры — это более легковесный и эффективный инструмент для упаковки приложений в современном мире микросервисов. Виртуальные машины остаются актуальными там, где нужна максимальная изоляция системного уровня или запуск гетерогенных операционных систем (например, Windows-приложения на Linux-сервере)."
+qwen3.5:9b,0,en4,en,"A Docker container and a virtual machine (VM) are both methods of isolating and running applications, but they differ fundamentally in architecture, resource usage, and use case suitability. Here's a clear comparison:
+
+## Key Differences at a Glance
+
+| Feature                   | Docker Container                        | Virtual Machine                          |
+|---------------------------|-----------------------------------------|-------------------------------------------|
+| **Architecture**          | Shares host OS kernel                  | Includes full guest OS                    |
+| **Size**                 | Small (hundreds of MB)                 | Large (GBs)                              |
+| **Startup Time**         | Seconds                                 | Minutes                                   |
+| **Isolation Level**      | Process-level, uses namespaces/cgroups | Full system-level isolation              |
+| **Resource Usage**       | Lightweight                             | Resource-heavy                          |
+| **Portability**          | Container images are portable            | VMs require guest OS setup               |
+| **OS Dependency**        | Same kernel as host                    | Requires compatible hypervisor and OS   |
+
+## Core Differences Explained
+
+### 1. Architecture & Isolation
+- **Docker Containers**: Share the same operating system kernel with the host. They use Linux namespaces and control groups to isolate processes, network interfaces, filesystems, etc.
+- **Virtual Machines**: Include a full guest operating system and run inside a hypervisor (e.g., VMware, VirtualBox). Each VM is fully isolated with its own OS and hardware abstraction layer.
+
+### 2. Resource Utilization
+- **Containers**: Use minimal memory and CPU; ideal for high-density deployments like microservices or serverless platforms.
+- **VMs**: Consume more resources—especially RAM and storage—as they emulate hardware and run separate OSes, making them heavier but more isolated.
+
+### 3. Startup Speed
+- **Containers**: Start in seconds due to no kernel boot time.
+- **VMs**: Require full OS boot, taking several minutes to start or reboot.
+
+### 4. Portability & Migration
+- **Containers**: Can run across any environment that matches the host kernel (e.g., Docker, containerd), promoting seamless migration and orchestration (e.g., Kubernetes).
+- **VMs**: Are more hardware-specific and require compatible hypervisor support for migration or virtualization.
+
+### 5. Use Cases
+- **Containers**: Best for microservices, CI/CD pipelines, cloud-native applications, and environments needing rapid scaling.
+- **VMs**: Suitable when full OS isolation is required, such as running legacy apps, different operating systems (e.g., Windows on Linux), or in multi-tenant environments needing strict separation.
+
+## Practical Example
+
+```bash
+# Container - Lightweight, fast
+docker run nginx
+
+# VM - Heavyweight, isolated system
+virt-manager --create --install-fedora
+```
+
+## Which Should You Use?
+
+- **Choose Containers if**:
+  - You want lightweight, scalable, portable applications
+  - Your team uses modern devops practices like CI/CD pipelines and Kubernetes
+  - You're running on a Linux host and your app can share the same kernel
+
+- **Choose VMs if**:
+  - You require full system-level isolation (e.g., security-critical environments)
+  - You need to run multiple OSes on one host (e.g., Linux + Windows)
+  - Legacy apps demand their own complete OS environment
+
+## Bottom Line
+
+Docker containers provide lightweight, efficient, and highly scalable isolation, making them ideal for modern cloud-native applications. Virtual machines offer stronger isolation with higher overhead and are better suited to legacy or heterogeneous environments that require full OS-level separation."
+qwen3.5:9b,0,eo4,eo,"La plej grava diferenco inter **Docker-kontenero** kaj **Virtuala Maŝino (VM)** estas en kio ilia izolo baziĝas kaj kiajn resursojn ili bezonas de la komputilo.
+
+Hete, jen detala esploro pri la diferencaj punktoj:
+
+### 1. Izola nivelo kaj Operacia Sistemo
+*   **Virtuala Maŝino (VM):**
+    *   Ĉiu VM havas sian propran **tutan operacian sistemon** (ekzemple, Windows aŭ Linux) ene de sia memoraĵo (RAM).
+    *   Ĝi bezonas sian propran **kernon** (kernel) de la operacio.
+    *   La hosta (gastiganta) sistemo kaj la VM agos per **hipervizoro**, kiu dividu la hardvaron.
+*   **Docker-kontenero:**
+    *   Ĉiu kontenero dividas la **kernon de la gastiga operacia sistemo**. Ne povas uzi sian propran kernon.
+    *   Ĝi izolas nur la procezojn (aplikojn), dependecojn kaj kodon per ""namespace""-oj.
+
+### 2. Resursoj kaj Pezeco
+*   **VM:** Tio estas pli malpeza, sed bezonas multe da RAM, CPU-potenco kaj diska spaco por instali la operacian sistemon (eĉ se ne uzatas). Ĝi estas pli ""pezega"".
+*   **Docker-kontenero:** Malpova kaj malgranda. Laŭ statistiko, Docker-kontenero povas okupi nur 10-50 MB (dependencoj inkluzive), dum VM ofte komencas je pluraj gigabajtoj (la tuta OS).
+
+### 3. Viteco
+*   **VM:** Postulo pli longa por startiĝi (ekzemple, 1 minuto aŭ pli).
+*   **Docker-kontenero:** Ĉiuj konteneroj ebligas kromajn startojn en sekundoj (aŭ milisekundoj) post kiam ili estas konstruitaj.
+
+### 4. Sekureco
+*   **VM:** Plej sekura, ĉar la VM havas tutan sistemon kaj kernon, kaj se unu VM damaĝiĝas, ĝi ne influas aliajn maŝinojn.
+*   **Docker-kontenero:** La sekureco dependas de la gastiga kerno. Se la gastiga kernelo havas vundeblecon (ekzemple, Linux kernel exploit), ĉiuj konteneroj eblaj esti trafitaj.
+
+### Metaforo por kompreni
+Imagu loĝdomon:
+*   **Virtuala Maŝino** estas kiel **loko** en la domo, kie vi havas propran elekton, pluvon, varmon, kaj izolitan ŝlosilon de ĉiu elia. Se unu domo eksplode (kiel vundo), ĝi ne influos aliajn loĝantojn.
+*   **Docker-kontenero** estas kiel **loko** en la sama loĝdomo, kie vi havas propran mueblon kaj izolon de procezo, sed vi dividu la saman elekton (kernon) kun ĉiuj aliaj.
+
+### 5. Kiu uzas kion?
+| Kriterio | Virtuala Maŝino | Docker-kontenero |
+|---|---|---|
+| **Uzado**| Tradicia komputado, virtualigo de malgrandaj VM-aj maŝinoj, Windows en Linux. | Web-aplikaĵoj, DevOps, mikroservoj. |
+| **Sekureco|**|Alta izolo (tuta OS).| |
+| **Rapidigejo**| | Rapiĝa starto kaj malrapida startiĝo. |
+| | Malalta rezervo de resursoj. | |
+| | Grandaj diskoj. | |
+
+### Kiam uzas VM?
+Kiam vi volas ruligi aplikaĵojn (ekzemple Windows-aplikado) en Linux-sistemo, aŭ se sekureco devas esti maksimuma kaj ne akcepteblaj kernaj vundeblecoj.
+
+### Kiam uzas Docker-konteneron?
+Kiam vi havas ĉiujn dependecojn (kernoj, bibliotekoj) en la sama sistemo, kaj volas malrapide ŝanĝi resursojn, rapide starti aplikojn, aŭ skali per mikroservoj.
+
+### Resumo
+Virtuala maŝino estas **virtuala komputilo** (plena OS). Docker-kontenero estas **malpeza paletaĵo** de aplikaĵo, kiu dividas kernon kun gastiganto. Por la moderna Web-ekonomio, Docker-konteneroj estas pli ofte elektitaj pro ilia malgranda pezo kaj rapideco."
+qwen3.5:9b,0,ru5,ru,
+qwen3.5:9b,0,en5,en,
+qwen3.5:9b,0,eo5,eo,"La fina prezo estas **275.55 rubloj**.
+
+Jen la solvo kaj klarigo paŝo po paŝo:
+
+### 1. Kalkulado de la nova prezo post la aliro
+
+Komence, la varo kostis **500 rublojn**.
+La prezo altiĝis je **67%**.
+
+*   Alira kvanto = $500 \times 0.67 = 335$ rubloj.
+*   Nova prezo (post aliro) = $500 + 335 = \mathbf{835}$ **rubloj**.
+
+### 2. Kalkulado de la nova prezo post la malaligo
+
+Nun, la prezo de ĝi iĝis la bazo por la venonta ŝanĝo. Ili ne revenas al 500, sed malsuprenigas la *novan* sumon de 835.
+La prezo malaltiĝis je **67%**. Tio signifas, ke oni tenas 33% de la nova prezo (kial $100\% - 67\% = 33\%$).
+
+*   Resta parto = $835 \times 0"
+qwen3.5:9b,0,ru6,ru,"```python
+def is_palindrome(s):
+    """"""
+    Проверяет, является ли строка палиндромом.
+    
+    Args:
+        s (str): Входная строка для проверки.
+        
+    Returns:
+        bool: True, если строка — палиндром (без учёта регистра и пробелов), 
+              False в противном случае.
+    
+    Примеры:
+        is_palindrome(""A man a plan a canal Panama"") → True
+        is_palindrome(""RaceCar"") → True
+        is_palindrome(""Hello World"") → False
+    """"""
+    # Преобразуем строку к нижнему регистру для игнорирования регистра
+    s = s.lower()
+    
+    # Удаляем все символы, кроме букв и цифр (исключаем пробелы, знаки препинания и т.д.)
+    cleaned_s = ''.join(char for char in s if char.isalnum())
+    
+    # Проверяем равенство строки её обратному варианту
+    return cleaned_s == cleaned_s[::-1]
+
+
+# Примеры использования функции:
+if __name__ == ""__main__"":
+    print(is_palindrome(""A man a plan a canal Panama""))  # True
+    print(is_palindrome(""RaceCar""))                      # True
+    print(is_palindrome(""Hello World""))                   # False
+    print(is_palindrome(""""))                               # True (пустая строка)
+    print(is_palindrome(""Madam, in Eden, I'm Adam""))     # True
+```"
+qwen3.5:9b,0,en6,en,"Here is the Python function with detailed comments explaining each step:
+
+```python
+def is_palindrome(s):
+    """"""
+    Checks whether a string is a palindrome, ignoring case and spaces.
+    
+    Args:
+        s (str): The input string to evaluate.
+        
+    Returns:
+        bool: True if the string is a palindrome under the specified conditions, False otherwise.
+    """"""
+    
+    # Step 1: Normalize the string by converting all characters to lowercase.
+    # This ensures that the comparison ignores case sensitivity (e.g., 'A' == 'a').
+    normalized_s = s.lower()
+    
+    # Step 2: Remove all space characters from the normalized string.
+    # This ensures that spaces do not affect the palindrome check.
+    cleaned_s = normalized_s.replace("" "", """")
+    
+    # Step 3: Check if the cleaned string reads the same forwards and backwards.
+    # We use slicing [::-1] to create a reversed copy of the string.
+    return cleaned_s == cleaned_s[::-1]
+
+# Example usage:
+print(is_palindrome(""Race Car""))      # Output: True (ignores case and space)
+print(is_palindrome(""Not a Palindrome""))  # Output: False
+```"
+qwen3.5:9b,0,eo6,eo,"Jen ĝenerala kaj bona solvado por via tasko. La funkcio normaligas la signoĉenon (minusklaj literoj kaj sen spacoj) antaŭ ol kompari ĝin kun sia reverso.
+
+```python
+def is_palindrome(s):
+    """"""
+    Kontrolas, ĉu la donita signoĉeno 's' estas palindromo.
+    
+    La funkcio:
+    1. Ignoras majusklecon (tutaj literoj maltrankviligas).
+    2. Ignoras spacojn kaj aliajn nealfanumerajn signojn (puncetoj, komo, ktp.).
+    3. Komparas la purigitan signoĉenon kun ĝi malantaŭe-konvertita.
+    """"""
+
+    # Paŝo 1: Malgrandigu la ĉiutagan signoĉenon (tutaj literoj).
+    # Tio certigas, ke 'A' kaj 'a' traktas kiel egala.
+    norma_s = s.lower()
+
+    # Paŝo 2: Filtru nur alfanumerajn signojn (literejn kaj ciferojn).
+    # Tio aŭtomate forigas spacojn, virgkron, komponenton, etc.
+    pura_s = ''.join(char for char in norma_s if char.isalnum())
+
+    # Paŝo 3: Ĉu la purigita signoĉeno estas egala al siaj reversa?
+    # [::-1] faras rekonstruan kopion de la listo (signoĉeno).
+    return pura_s == pura_s[::-1]
+
+
+# Ekzemploj de uzado:
+print(is_palindrome(""A man, a plan, a canal: Panama""))  # True
+print(is_palindrome(""Race car""))                         # True
+print(is_palindrome(""Hello World""))                      # False
+print(is_palindrome(""Madam""))                            # True
+```
+
+### Kiel ĝi laboras:
+1. **`.lower()`**: Tio transformas la tutan signoĉenon al minusklaj literoj. Do, `A` kaj `a` fariĝas ambaŭ `a`.
+2. **`''.join(...)`**: Tiutempe tra la signoĉeno, ni konservas nur tiujn signojn kiuj estas `isalnum()` (alphanumer). Spacoj kaj simboloj forblas aŭtomate.
+3. **Reverso**: En Python, `[::-1]` facile inverse ordinanta la liston de karakteroj sen uzi alian funkcion."
+qwen3.5:9b,0,ru7,ru,"Варшавский врач Людвик Заменгоф в 1887 году выпустил первый учебник эсперанто под псевдонимом, который позже стал названием языка. В 1905 году во французском городе Булонь-сюр-Мер прошёл первый всемирный конгресс эсперантистов. Там же был принят свод основных правил — Fundamento de Esperanto."
+qwen3.5:9b,0,en7,en,"In 1887, Ludwik Zamenhof published the first Esperanto textbook under the pseudonym ""Doktoro Esperanto,"" which later became the name of the language. The first World Esperanto Congress was held in Boulogne-sur-Mer in 1905 to further standardize the community. At this congress, the Fundamento de Esperanto, a collection of the basic rules for the language, was officially adopted."
+qwen3.5:9b,0,eo7,eo,
+qwen3.5:9b,0,ru8,ru,"В истории **не существовало никакого исторического события под названием «Стеклянная война» в 1342 году**.
+
+Этот термин звучит как выдумка или интернет-миф по нескольким причинам:
+
+1.  **Отсутствие исторических источников:** В хрониках того времени (как польских, так и западноевропейских) не зафиксировано ни одного конфликта с таким названием.
+2.  **Технологический аспект:** В XIV веке стекло было ценным, но дорогим товаром. Использовать его как военный ресурс (например, для создания «стеклянных» шашек или щитов) в открытых боях было невозможно из-за хрупкости. Военное дело того времени базировалось на мечи, копьях, луках и доспехах.
+3.  **Дата 1342 год:** В этом году действительно происходили реальные события (например, правление короля Владислава Локетка в Польше, продолжающаяся Столетняя война во Франции, различные конфликты в Пруссии), но «Стеклянная» к ним не имела отношения.
+
+**Откуда мог возникнуть такой миф?**
+*   **Вымышленные произведения"
+qwen3.5:9b,0,en8,en,"There is **no historical record** of a ""Glass War of 1342."" This event did not take place in real history.
+
+It is highly likely that you have encountered one of the following scenarios:
+
+1.  **Fictional Reference:** It may be an event from a video game, novel, or alternate history story (such as *Mount & Blade*, *Europa Universalis* mods, or a specific fantasy series) where fictional dates and conflicts are assigned to real-world settings.
+2.  **Internet Hoax/Misinformation:** Sometimes social media platforms circulate fake historical claims with catchy names to generate clicks or engagement. The date 1342 is specific enough to sound authentic, but no primary or secondary sources for a major conflict named ""Glass War"" exist from the 14th century.
+3.  **Misremembered Event:** You might be thinking of a different event involving glass trade, such as disputes between the Glassblowers' guilds in Venice or Bohemia (Central Europe), but these were generally economic boycotts or legal disputes, not full-scale wars named ""The Glass War.""
+
+### What actually happened around 1342?
+If you are interested in history from that specific year, here is what was actually occurring in the real world:
+
+*   **The Hundred Years' War:** While a direct declaration of war between England and France did not happen until later (officially starting 1337, with sporadic combat continuing), this period was part of the long struggle.
+*   **Trade Conflicts:** The major powers involved in glass trade at this time were the Republic of Venice (Mura-no) and Bohemia (modern-day Czech Republic). They were economically powerful, but they did not go to war specifically over ""glass"" in 1342.
+*   **The Black Death Precursors:** In 1342, Europe was relatively calm demographically compared to the 1348–1350 peak of the Black Death, which devastated populations in the 1350s.
+
+### Why Glass Wasn't a War Cause in 1342
+Glass was a luxury item during the 14th century.
+*   **Cost:** It was extremely expensive and only bought by royalty or the very wealthy.
+*   **Logistics:** Glass was fragile; transporting it across borders made trade difficult enough without war over the material itself usually occurring (though theft of glassware happened).
+*   **War Drivers:** Wars in the 1340s were driven by land, succession rights (like the Hundred Years' War), and resources like gold or spices.
+
+If you saw this term in a specific book, game, or movie, feel free to share that title, and I can tell you where that fictional event came from!"
+qwen3.5:9b,0,eo8,eo,
+qwen3.5:9b,0,tp1,tp,"Правильный ответ: **б) Ребёнок ест красный фрукт**
+
+**Расшифровка фразы на Toki Pona:**
+*   `jan lili` — человек маленький (ребёнок);
+*   `li moku e` — ест;
+*   `kili loje` — красная еда/плод (красный фрукт)."
+qwen3.5:9b,0,tp2,tp,
+qwen3.5:9b,0,tp3,tp,"Правильный ответ: **г) Вчера я ходил в школу** (опция c).
+
+Разбор перевода:
+*   `tenpo suno pini` — буквально ""время закончилось день"" или ""день завершился"","
+qwen3.5:9b,0,tp4,tp,
+qwen3.5:9b,0,tp5,tp,
+qwen3.5:9b,0,tp6,tp,
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,ru1,ru,"**Strumigenys emmae** — это вид крошечных хищных муравьев, относящийся к роду *Strumigenys*, который принадлежит к подсемейству **Myrmicinae**.
+
+Муравьи из рода *Strumigenys* широко известны своей миниатюрностью (обычно менее 2 мм), высокой подвижностью и особенностями охоты. Вид *Strumigenys emmae* был впервые описан бразильским энтомологом в честь женщины по имени **Эмма**, которая, вероятно, способствовала открытию или описанию этого вида.
+
+### Ключевые признаки рода *Strumigenys*:
+- Крошечные размеры (обычно 1,5–2,5 мм).
+- Питаются в основном микроскопическими беспозвоночными, особенно коллемболами (ногохвостками).
+- Имеют специальные, часто модифицированные челюсти (ропалии) с шипами или зазубринами, с помощью которых они ловят и убивают добычу.
+
+Таким образом, *Strumigenys emmae* — это мелкий хищный муравей, относящийся к роду *Strumigenys*, живущий в тропических регионах, предположительно в Бразилии, и питающийся мелкими беспозвоночными в лесной подстилке или почве.
+
+Если хочешь больше узнать о муравьях или их экологии — спрашивай!"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,en1,en,"**Strumigenys emmae** is a species of ant, not an insect in the sense of a true bug (order Hemiptera) but a member of the ant family (Formicidae) within the order Hymenoptera.  
+
+- **Taxonomy** – It belongs to the genus *Strumigenys*, a group of extremely tiny, predatory ants known for their long, pincer‑like mandibles and rapid “snap‑capture” hunting technique.  
+- **Common name** – It is sometimes called the “tiny trap‑door ant” or simply an *Strumigenys* species.  
+- **Size** – Workers are very small (typically 0.5–1.0 mm in total length), a characteristic that makes them easy to overlook in the field.  
+- **Distribution** – *S. emmae* is native to the Neotropics (South America). Because it lives in forest leaf litter and micro‑habitats, it is often collected by beating sheets or by extracting litter samples.  
+
+In short, *Strumigenys emmae* is a minute predatory ant belonging to the family Formicidae, not an insect that belongs to orders such as Coleoptera (beetles) or Hemiptera (true bugs)."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,eo1,eo,"**Strumigenys emmae** estas speco de tre malgrandaj formikoj (pli precize: genro *Strumigenys* en familio Myrmicinae).  
+
+- **Genro**: *Strumigenys* (ofte nomata “speckle‑formikoj” aŭ “dot‑formikoj”) estas genro de formikoj kiuj konatas pro iliaj tre malgrandaj korpoj kaj rapidaj, preskaŭ spektaklaj agoj.  
+- **Specifa nomo**: *Strumigenys emmae* estas la scienca nomo. La subspecifa nomo *emmae* memorigas probable la esploriston (aŭ sponsoron) kiu malkovris aŭ priskribis la specion.  
+- **Grando**: la korpo de *S. emmae* havas longan de 0,5–0,7 milimetrojn, do ĝi estas preskaŭ videbla nur per mikroskopo.  
+- **Habitato**: ili vivas en humida, fekunda grundo aŭ sub folioj en tropikaj/meza‑temperaturoj de Sud‑Ameriko (plej ofte en la fama “Termitery” de Panamo aŭ Kolombio).  
+- **Kutimo**: kiel aliaj *Strumigenys*, ili ĝenerale ne konstruas grandajn koloniojn; ili estas “kutimaj” formikoj kiuj manĝas malgrandajn insektojn, nemultajn nemultajn insektojn aŭ la bakteriojn de la grundo.  
+
+Do, se vi demandas “kiu”, *Strumigenys emmae* estas tute speciala, tre malgranda formikospecio, kaj ne “insekto” en la larĝa senco (tamen formikoj estas insektoj, ordo Hymenoptera/Formicidae).  
+
+Se vi bezonas pli da sciencaj detaloj (nomo de la priskribanto, datoj, taksonomio), demandu!"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,ru2,ru,"Развитие больших языковых моделей (LLM) началось с базовых статистических подходов, таких как Н-gram, в 1990-х, затем — нейросети, включая ELMo и BERT (2018), предоставившие глубокое контекстное понимание. Существенный прорыв — GPT от OpenAI (2018): модель GPT-2 и GPT-3 показали способность генерировать связный текст и решать задачи на основе огромного массива данных.
+
+Ключевые этапы:
+- 2017: архитектура трансформера (Attention Is All You Need) ускорила обучение и масштаб LLM.
+- 2018: BERT и GPT-2 заложили фундамент для современной генерации и обработки языка.
+- 2020: GPT-3 с 175 млрд параметров стал первой массовой LLM, продемонстрировавшей универсальные творческие и аналитические навыки.
+- 2023–2024: GigaChat, Gemini, Claude и другие LLM стали интегрировать мультимодальность, обучение по реальным данным и усиление контроля качества.
+
+Сегодня LLM применяются в образовании, разработке ПО, аналитике и искусственном интеллекте, постоянно совершенствуясь в точности, безопасности и эффективности."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,en2,en,"Large language models (LLMs) emerged from decades of research on natural language processing (NLP). Early statistical methods (1990s–2000s) used n‑gram models and finite‑state techniques, achieving limited context. In the 2010s, neural networks introduced word embeddings (Word2Vec, GloVe) that captured semantic relationships, followed by recurrent architectures (LSTM, GRU) that sequentially processed text.
+
+A breakthrough arrived in 2017 with the Transformer architecture; its self‑attention mechanism let models parallelize training and attend to distant words. OpenAI’s GPT series (GPT‑1, GPT‑2, GPT‑3) scaled Transformers to billions of parameters by training on massive web‑sourced corpora. GPT‑3 demonstrated emergent abilities via scale, using few‑shot prompts without explicit task tuning.
+
+Google later released BERT, a bidirectional Transformer fine‑tuned on specific tasks, showing strong performance in question answering and sentiment analysis. Meanwhile, Meta’s LLaMA and open‑source models (Mistral, LLaMA‑2) demonstrated that high performance was achievable with smaller, efficient designs and community‑driven datasets.
+
+Training data, hardware (GPUs/TPUs), and optimization algorithms (Adam, learning‑rate warm‑up) converged to produce today’s LLMs—capable of generating coherent text, summarizing, translating, and assisting with reasoning, while raising new challenges in bias, alignment, and resource intensity."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,eo2,eo,"## Kiel grandaj lingvaj modeloj evoluis: de simplaj al inteligentaj
+
+La plej ĝisdataj grandaj lingvaj modeloj (Large Language Models, LLM) ne ekzistas sen longa historio de teknologia progreso. Iuj el la plej gravaj paŝoj okazis de simplaj gramatikaj hejmoj ĝis tre kompetentaj, ĝisdataj reĝimoj. Jen mallonga kronologio de la plej influaj teknologiaj malkovroj, kiuj igis la modernajn modelojn (kiel GigaChat, GPT‑4, LLaMA) eble senprecedencaj.
+
+---
+
+### 1. La komenca erao: unuaj generoj de gramatikaj hejmoj  
+- **1960‑aj‑1970‑aj jaroj – ELIZA (1966)**: Joseph Weizenbaum evoluigis unuan simulon de parolado bazitan sur “maskerita referenco‑reago”. ELIZA uzis regulojn por re‑reprodukti la respondojn de la konversacianto, ne por “scienca” kompreno.  
+- **1970‑aj‑1990‑aj – A* kaj prunta sistemoj**: la komencaj statistika aŭ regula sintaksa analizo (parsado) de NL‑tekstoj uzis algebrojn (A*), pruntaj tabeloj kaj mankontinuaĵaj rekomendoj. Tio donis la unuajn “vortojn” por la sekvaj statistikaj modeloj.  
+
+> **Punkto:** La modeloj de tiu epoko ne estis “lingvaj” laŭ senco de signifo, ili nur analizis strukturon.
+
+---
+
+### 2. La statistika revolucio (1990‑aj‑2000‑aj)  
+- **1993 – n‑gramaj modeloj**: K. J. R. R. Murty kaj aliaj uzis n‑gramajn probablojn (p(w₁…wₙ) = p(wₙ|wₙ₋₁…w₁)). Tio permesis antaŭvidi la sekvan vorton laŭ la plej oftaj sekvejoj.  
+- **2001 – PMI (PMI‑2001)**: Tomas Mikolov disvolvis la “perplexity” mezuron, kiu iĝis la ĝenerala kriterion por “bone‑modelita” teksto.  
+- **2005 – IBM Watson (K-Nearest‑Neighbors, 2001‑2006)**: uzis vortajn entojn (word‑net) kaj entjerojn por rekoni respondojn, sed ne lernis sendependan gramatikon sen tre grandaj datasoj.  
+
+> **Punkto:** la modeloj jam komencis “memori” sinsekvon, sed sen inteligentaj rekomendaj sistemoj aŭ reŭralaj arkitekturoj.
+
+---
+
+### 3. La reŭrala epoko – de MLP al RNN  
+- **2007 – LSTM (Long‑short‑term memory)**: Hochreiter kaj Schmidhuber introdudis memmemorajn reŭralajn strukturojn. LSTM permesis al modeloj daŭre konservi informojn dum longaj sinsekvoj, spite de la tradicia “tangento‑collapse”.  
+- **2014 – Transformer (Vaswani et al.)**: La artikolo *“Attention is all you need”* (2017) enkondukis la transformatoran arkitekturon. Anstataŭ la sinsekva, vico‑dependa strukturo de RNN, transformatoroj uzas **maskitan atenton** (self‑attention) por simuli la tutan sinsekvon en la sama tempa fazo. Tio akcelis la paraleladon de tre larĝaj modeloj de miloj de paralelaj neuronoj.  
+
+> **Punkto:** la transiro de RNN → Transformer estis la fusilo de la modernaj grandaj lingvaj modeloj.
+
+---
+
+### 4. Kolektado de tre granda “lingva bazo”  
+- **2010‑2020 – “Big‑Data” por lingvaj modeloj**: Google, Microsoft, Baidu, japana RIKEN kaj aliaj kolektis milojn da milionoj da datumoj (retaj tekstoj, libroj, enskriboj).  
+- **2018 – GPT‑1 (OpenAI)**: 117 M neuronoj, 12‑jara trejno (kutima “unsupervised” lernado – la modelo lernis la lingvon mem, sen specialaj taskoj).  
+- **2020 – GPT‑2**: 1,5 miliardaj neuronoj, 1500 GB teksto. La kapablo de “krea plonĝado” (generado de konsekvencaj frazoj) malkaŝis la potencialon de tre grandaj modeloj.  
+- **2023 – GPT‑4, LLaMA‑2, GigaChat (Sber)**: >1 trilion da parametroj, tre alta “koherenco” (kutimaj 16 k kaj 32‑bitaj kvantigoj).  
+
+> **Punkto:** la potencialo de la modeloj estis limigita ne de algoritmoj, sed de la amplekso de la trejnaddatasoj.
+
+---
+
+### 5. Teĥnologiaj plibonigoj, kiuj flegis la grandajn modelojn  
+
+| Ĝenro | Ĝia rolo en la evoluo | Ekzemplo |
+|------|----------------------|----------|
+| **Maskita fine‑tunigo** (Masked Language Modeling) | Trejnado per “korekti” malaperajn vortojn en sinsekvaj tekstoj | GPT‑1‑2‑3 |
+| **Fina‑tunigo (fine‑tunigo) (FINE‑TUNING)** | Aldoni specifajn taskojn (klasifiko, traduko, respondo al demando) sen trejni la tutan modelojn | BERT‑fine‑tunigita por medicina juro |
+| **Reta adaptado (Adapter‑layer)** | Malpezigas adaptadon de modelojn al specialaj aplikoj | Adapter‑layers en GigaChat |
+| **Retaj trejnado‑strategioj** (Gradient‑checkpointing, Flash‑Attention) | Reduktas la memoro‑neprecon por trejni >100 GB de parametroj | 2022‑2023 trejnado de GPT‑4‑type modeloj |
+| **Kolektado de ĝisdatigitaj datasoj** (retejo‑kolektoj, interaktado‑logoj) | Garantias ke la modelo havas “lastajn” informojn (ĝis 2023‑2024) | GigaChat‑bazita sur retaj datumoj de 2023‑2024 |
+
+---
+
+### 6. La nuntempa “evolua ciklo”  
+1. **Data‑manio** – pligrandiĝo de la datenbazo (reteja teksto, registaroj, sciencaj publikaĵoj).  
+2. **Arkitektura plibonigo** – enkonduko de “miraka‑retro‑konsistenco” (mirako‑networks), “volumo‑based” atentaj sistemoj, memora‑reto‑bazitaj reŭralaj strukturoj.  
+3. **Trejnado‑optimizado** – adaptaj arkitekturoj (adapter‑layer), kvantigo (int8, int4) por malpezigi la trejnon de >1 tril. parametroj.  
+4. **Interago‑bazo** – integrado kun retejaj APIj, retvikaj ĝisdatigoj (fine‑tunigo sur la aktualaj datumoj).  
+5. **Etikaj reguloj** – mekanismoj por “malhelpi” malĝustajn aŭ danĝerajn respondojn (filter‑layer, redaktilo).  
+
+> **Resumo:** La grandaj lingvaj modeloj ne estas “unu‑kapsula” produkto; ili evoluis pro serio de diskretaj inovacioj – el simplaj n‑gramoj → RNN → Transformer → tre tre grandaj, tre optimizeitaj modeloj – senigite de grandaj kvantoj da datumoj kaj da specon de trejnado‑teknologioj.
+
+---
+
+## Finala rezumo (250‑300 vortoj)
+
+La grandaj lingvaj modeloj evoluis el simplaj statistikaj n‑gramaj hejmoj al tre kompetentaj, memmemoraj arkitekturoj. La unuaj generoj (ELIZA, a‑stokaj parsaj sistemoj) nur analizis strukturon sen signifo. De la 1990‑aj jaroj la statistika paradigma – n‑gramaj probabloj kaj perplexity – ebligis pli bonan antaŭvidojn. La enkonduko de memora RNN‑stilaj strukturoj (LSTM, GRU) donis al modeloj kapablon konservi informojn dum longaj sinsekvoj. La kerna revolucio okazis en 2017‑2018 per la transformatoroj (Vaswani, *Attention is all you need*), kiuj anstataŭis la sinsekvan, vico‑dependan procezon per maskita atentado, permesante paralelan, vaste paraleligeblan trejnadon.  
+
+La praktika limo estis la amplekso de la trejnaddatasoj. Ekde la komenco de la 2010‑aj jaroj la grandaj entreprenoj (Google, OpenAI, Baidu, Sber) kolektis milojn da milionoj de tekstoj (retaj artikoloj, libroj, sciencaj publikaĵoj). La modeloj GPT‑1 (2018, 117 M neuronoj) → GPT‑2 (2019, 1,5 miliardo) → GPT‑3 (2020, 175 miliardo) → GPT‑4‑type modeloj (2023‑2024, >1 tril. parametroj) montris la kontinuan dunuman kreskon.  
+
+Post la grandaj modeloj, la trejnado teknikoj fariĝis kritikaj. Maskita fine‑tunigo (MLM), adaptaj “adapter‑layer”, kvantigo (int4/int8) kaj la enkonduko de Flash‑Attention malpliigis la memoro‑neprecon. La nunaj “evolua cikloj” inkluzivas: (1) la pligrandiĝon de datenbazoj, (2) la daŭran arkitekturan evoluon (mirako‑networks, memora‑retoj), (3) optimigon de trejnado (gradient‑checkpointing, retro‑konsistenco), (4) la aligon de ĝisdatigitaj, aktualaj datasoj (fine‑tunigo sur retejaj datumoj de 2023‑2024), kaj (5) la enmeton de etikaj filteraj sistemoj por eviti malĝustajn aŭ danĝerajn respondojn.  
+
+Pro la sintezo de la arkitektura revolucio (transformatoroj), la datas‑kresko kaj la trejnado‑optimizado, la modernaj grandaj lingvaj modeloj kapablas generi konsekvencajn, semantike sendependajn tekstojn, respondi al demandoj, traduki kaj eĉ helpi en programado. Ilia evoluo restas vivanta pro la intersekco de la datenbazoj, la algoritmoj kaj la ekonomiaj"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,ru3,ru,"Китайская письменность устроена интересно и сильно отличается от привычной нам буквенной системы. Вместо отдельных букв, которые складываются в слова, китайцы используют иероглифы, каждый из которых обычно обозначает одно слово или значимое понятие.
+
+Представь себе, что вместо букв у тебя есть специальные изображения-символы, каждое из которых обозначает самостоятельное понятие или вещь. Например, символ, означающий «дерево», будет сразу говорить тебе, что это дерево, без необходимости составлять буквы вместе.
+
+Вот как это работает на базовом уровне:
+
+1. **Слова-символы (иероглифы):**  
+   В китайском языке нет привычных нам алфавитов, вроде русского или английского. Вместо букв у китайцев есть иероглифы, каждый из которых обычно соответствует отдельному понятию, вещи, действию или характеристике. Например, символ, напоминающий дерево с ветками, означает само понятие «дерево». Другой символ похожий на дом, означает дом или помещение.
+
+Это похоже на условные знаки в детских книжках или дорожных знаках: ты сразу понимаешь общий смысл, без сложной комбинации отдельных букв.
+
+2. **Изображение и смысл:**
+   Иероглифы часто отражают внешний вид или идею объекта, который обозначают. Например:
+   - Иероглиф «лу» (дерево, лес): похож на ветви и ствол дерева.
+   - Иероглиф «шоу» (рука): состоит из символов, изображающих кисть руки и запястье.
+   - Иероглиф «шань» (гора): состоит из двух символов, означающих «гора» и «холм».
+
+В этом смысле иероглифы можно сравнить с пиктограммами: смысл понятен сразу по его изображению.
+
+3. **Порядок написания и упрощение:**  
+   Иероглифы традиционно пишут сверху вниз и справа налево, хотя в современном обществе чаще слева направо, как в западной традиции. Но изначально их писали горизонтально слева направо.
+
+В древности иероглифы были максимально похожи на предметы или действия, но со временем стали всё более стилизованными и упрощёнными. Например, иероглиф, обозначавший воду, изначально напоминал бьющие волны или брызги, а сейчас это упрощённый символ.
+
+4. **От одного понятия к нескольким значениям:**  
+   Китайская письменность, в отличие от буквенной, объединяет смысл и звучание. Один и тот же иероглиф может означать разные понятия, например, если он используется в разных контекстах: в сочетании с другими иероглифами.
+
+Например, иероглиф, означающий «человек», может входить в состав других слов:
+- иероглиф «человек» + «смерть» = «смерть человека»;
+- иероглиф «человек» + «муж» = «мужчина»;
+- иероглиф «человек» + «отец» = «отец».
+
+Таким образом, вместо сложной игры буквами, как в русском или английском языках, китайцы используют понятные и наглядные изображения, где смысл заложен в символе и уточняется контекстом.
+
+Надеюсь, без демонстрации иероглифов объяснение стало понятнее. Китайская письменность устроена как набор наглядных «картинок»-слов, где каждый символ обозначает отдельное понятие или смысловое понятие."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,en3,en,"Chinese writing does not rely on letters to form words. Instead, it uses a system of pictures called characters, where each picture stands for a whole idea or a word.
+
+Each character has its own meaning, like a small picture of a house or a person. Because one character stands for a whole idea, writers do not need spaces, punctuation, or many different letters to make a sentence. For instance, a single character can mean ""good,"" ""sun,"" or ""mountain,"" depending on the character.
+
+When characters are combined, they create new meanings. Two characters together can make a new word, just as two pictures side by side tell a different story than each picture alone. For example, one character for ""sun"" and one for ""day"" together mean ""sunrise"" or ""daytime.""
+
+Characters are like small puzzles. They are usually made from simpler building blocks called ""parts"" or ""components."" These parts often hint at the meaning. If a character has a part that means ""fire,"" you might guess it has something to do with heat or burning.
+
+Reading and writing Chinese requires learning many of these characters. Because each one is a complete idea, speakers must memorize them one by one. This is different from an alphabet, where you learn a few basic sounds and combine them into words."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,eo3,eo,"La ĉina skribsistemo uzas ideografiajn signojn, ne alfabeto. Ĉiu signo reprezentas ideon aŭ koncepton, ne sonon.
+
+Kio estas ideogramo?
+- Ĝi estas signo por io ajn: homo, ago, objekto aŭ abstrakta ideo.
+- Ekzemple, la signo por ""sun"" (ri) aŭ ""persono"" (ren).
+
+Kiel ĝi funkcias?
+- Kaj uzas plurajn signojn por formi novajn ideojn. La signo por ""libro"" (shū) kune kun la signo por ""leono"" (shou) donas la ideon ""librolegado"" aŭ ""leono-leono"" (kiu signifas ""grandulo"" aŭ ""estro"").
+- Kaj la sama signo havas la saman sencon en ĉiuj dialektoj (malgraŭ parolado diference).
+
+Kio diferencigas ĝin de alfabeto?
+- En alfabeto parolo → skribmaniero (sonoj). En ĥino, skribmaniero → parolo (signo → koncepto).
+- Kaj la signoj ne dependas de prononco (tiuj kiuj ne parolas ĉinan komprenas la signojn same).
+
+Kio gravas por legi ĝin?
+- Vorteco (la sekvenco de signoj)
+- Konteksto (la sama signo havas malsamajn signifojn laŭ la cirkonstancoj)
+
+Ekzemplo simpla (sen ĉinaj signoj):
+- imagu tri signojn: ""grizo"", ""akvo"", ""fluo"". Ili senkonektite signifas ""griza akvo"" aŭ ""griza rivero"".
+- Se ni aldonas ""tre"", ni ricevas ""tre griza akvo"" (frosto).
+- Se ni aldonas ""ne"", ni ricevas ""ne fluo"" (stagnanta akvo).
+
+Do la ĥina sistemo estas ""signa"": la signo mem estas la koncepto, kaj leganto devas scii la signojn kaj iliajn interagojn."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,ru4,ru,"Главное отличие Docker-контейнера от виртуальной машины — это уровень изоляции и способ организации окружения. Давай разберём отличия подробнее.
+
+### 1. Архитектура и изоляция
+**Виртуальная машина (ВМ):**
+- Виртуализируется целиком: гостевая ОС и аппаратура (CPU, RAM, диск) эмулируются через гипервизор (например, VMware, VirtualBox, KVM).
+- Сильная изоляция: ВМ — это отдельный компьютер в компьютере. Гостевая ОС полностью независима, изолирована и имеет собственный системный слой.
+
+**Docker-контейнер:**
+- Виртуализируется на уровне ОС (через ядро Linux): контейнер — это изолированные процессы одной ОС хоста.
+- Использует общие ресурсы (ядро, библиотеки, общие файлы) с хост-системой. Изоляция — на уровне процессов, системных вызовов и файловой системы.
+
+### 2. Размер и скорость запуска
+- **ВМ:** Большой файл-образ (от гигабайта до десятков гигабайт), запускаются долго (от нескольких секунд до минут).
+- **Docker-контейнер:** Очень маленький (десятки мегабайт), запускается практически мгновенно (секунды или доли секунд).
+
+### 3. Производительность
+- **ВМ:** Из-за необходимости эмулировать аппаратную часть и запуск отдельной ОС, есть небольшая ""отложенная"" производительность.
+- **Docker:** Практически нативная производительность, так как используется одно и то же ядро с хост-системой. Задержек и накладных расходов практически нет.
+
+### 4. Изоляция и безопасность
+- **ВМ:** Высокий уровень безопасности (если одна ВМ скомпрометирована — изолирована и другая ВМ не пострадает).
+- **Docker:** Изоляция слабее — всё держится на уровне ядра хоста. При ошибках ядра или эксплуатации уязвимостей в изоляция может пострадать (но для приложений такого уровня обычно вполне достаточно).
+
+### 5. Управление и распространение
+- **ВМ:** Сложнее распространять и обновлять, так как нужно брать образ всей ОС, драйверы, настройки.
+- **Docker:** Легко распространять через Docker-репозитории (Docker Hub), обновлять и масштабировать (можно запускать тысячи контейнеров на одной машине).
+
+### Таблица-упрощение:
+
+| Критерий         | Виртуальная машина (ВМ)                 | Docker-контейнер         |
+|:------------------|:----------------------------------------|:-------------------------|
+| Слой изоляции     | Аппаратный + ОС (Hypervisor)           | ОС (Кул, namespaces)    |
+| Размер образа     | Большой (ГБ, десятки ГБ)                | Малый (МБ, десятки МБ)  |
+| Время запуска     | Секунды/минуты                          | Секунды                   |
+| Производительность| Ниже, эмуляция гипервизора             | Почти нативная           |
+| Безопасность      | Очень высокая (изоляция на уровне ОС)   | Выше среднего (но не абсолютная) |
+| Распространяемость| Сложно, образ ОС + приложения          | Очень просто, образ приложения |
+
+### Краткий итог:
+- **ВМ** — это как отдельный сервер в вашем компьютере.
+- **Docker** — это как ""упаковка"" приложения с его библиотеками и зависимостями, изолированная, быстрая и лёгкая.
+
+Обычно ВМ используют для развертывания серверных ОС (Windows/Linux), а Docker — для приложений (базы данных, веб-сервера, микросервисы, CI/CD). Но часто их используют вместе: ВМ запускает хост Docker."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,en4,en,"Docker containers and virtual machines (VMs) are both technologies that let you run multiple isolated environments on a single physical host, but they differ fundamentally in how they achieve isolation and performance. Here's a concise breakdown:
+
+## 1. **Virtual Machine (VM)**
+- **Hypervisor-based**: VMs run on a hypervisor (e.g., VMware, Hyper-V, VirtualBox), which abstracts the entire physical hardware.
+- **Guest OS**: Each VM runs a full, independent virtualized operating system (e.g., Windows, Linux).
+- **Hardware Emulation**: The VM includes its own kernel, libraries, and system binaries.
+- **Heavyweight**: VMs start slower, consume significant disk space, memory, and CPU resources.
+- **Isolation**: Strong hardware and OS isolation (e.g., VM cannot ""see"" other VMs unless configured).
+
+## 2. **Docker Container**
+- **OS-level virtualization**: Containers share the host OS kernel (no hypervisor needed). Each container is a sandboxed process on the host OS.
+- **Minimal OS footprint**: Only the app and its dependencies are packaged; no full guest OS is required.
+- **Lightweight**: Starts in seconds, takes only megabytes of storage (vs. gigabytes for VMs).
+- **Fast & efficient**: High portability and scalability due to shared host kernel and OS.
+- **Isolation**: Strong process/namespace isolation (containers share the kernel but are isolated from other containers).
+
+---
+
+### **Key Differences in Summary**
+
+| Feature | Virtual Machine (VM) | Docker Container |
+| :--- | :--- | :--- |
+| **Abstraction Layer** | Hypervisor (hardware) | Host OS kernel |
+| **OS Required?** | Yes (full guest OS) | No (shared host OS) |
+| **Size** | Hundreds of MB–GBs | Megabytes |
+| **Startup Time** | Minutes (booting) | Seconds |
+| **Resources** | High (CPU, memory, disk) | Low (very efficient) |
+| **Portability** | Limited by VM images | Extremely portable |
+
+---
+
+### **Why Use One Over the Other?**
+- **Use VMs for complete hardware independence or legacy compatibility.** Example: Running an old Windows application on Linux when the app needs Windows drivers.
+- **Use Docker containers for agility, speed, and microservices.** Example: Deploying a web app that must scale quickly, or isolating development, testing, and production environments.
+
+---
+
+### **Analogy**
+- A **virtual machine** is like a fully-equipped house built on a plot of land. You get your own kitchen, bathroom, and living room, but the land (physical host) is shared.
+- A **Docker container** is like a bedroom in an apartment building. You share the kitchen and bathrooms (host OS), but your room is isolated and customized for you.
+
+This distinction matters for performance, cost, deployment, and security."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,eo4,eo,"Diferenco inter Docker-kontenero kaj virtuala maŝino (VM) estas esence ""kio"" kaj ""kiel"":
+
+1.  **Nivelo de virtualizo**
+   - **Virtuala maŝino**: Metavirtualizas la tutan ekzekutan medion (hardware: CPU, memoro, storajo, reto). Ĝi havas sian propran operacisistemon (Windows, Linux, ĝenerala).
+   - **Docker-kontenero**: Metavirtualizas nur la liberaĵojn de la operacisistemo (t.e. la ""nukleon""). Ne havas propran operacisistemon, uzas la saman kernel de la gastiganta maŝino.
+
+2.  **Grando/Ŝparo de rimedoj**
+   - **VM**: Grandega (pro la tuta OS + hiperservilo). Oni povas vidi ĝin kiel ""kafezon"" kaj ""ĝardenon"" (OS + liberecoj). Iomete malŝparas rimedojn, sed tre sekura.
+   - **Docker**: Malgranda (proksimume MB). Oni povas vidi ĝin kiel ""kontejron"" aŭ ""paketon"". Oni povas krei milojn de ili sen problemo.
+
+3.  **Rapideco**
+   - **VM**: Inicias (bootas) dum minutoj pro la OS-boot.
+   - **Docker**: Malofte super la sekundo; eĉ sekundojn. Kontenero estas ""unu elŝutado"".
+
+4.  **Sendependo kontraŭ konsole**
+   - **VM**: Ofte sendependa (povas funkcii sen interreto, ĝi estas memstara).
+   - **Docker**: Ofte dependas de interreto por unuaj elŝutoj de bazaj bazoj (base images).
+
+5.  **Korpora strukturo**
+   - **VM**: Kaskado: hiperservilo → operacisistemo (guest).
+   - **Docker**: Pli simpla: gastiga OS → liberecoj (containerd) → aplikaĵo (kun liberecoj).
+
+**Ekzemplo (analogo):**
+- VM: Virtuala PC kun Windows 10. Ĝi ne ŝanĝas, ĝi havas sian propran ekzistan interfacon.
+- Docker: Ĝi estas kiel la propra programo ""app.exe"" (sen la kompleta sistemo) kiun vi transportas al alia maŝino. Oni povas rapide forviŝi ĝin kaj ree ĝuste.
+
+**Praktika konkludo:**
+- VM estas por ""plene diferencaj konteksoj"" (sekurado, kajero de produktoj, veturado de kompleta OS).
+- Docker estas por ""konsistanco de aplikoj"" (detekto de eraroj, facila reprodukto, rapida elŝuto, malŝparo de rimedoj).
+
+En plej multaj modernaj entreprenaj kaj labortabloj, vi uzas ambaŭ: VMs por la ""host"" aŭ bazaj serviloj, kaj Docker kontenerojn ene de ili por la aplikoj."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,ru5,ru,"Давай решим эту задачу по шагам:
+
+### Шаг 1: Первоначальная цена
+Товар стоил:
+$500$ рублей.
+
+### Шаг 2: Первая операция — подорожание на $67\%$
+При подорожании на $67\%$ добавляется $67\%$ от первоначальной цены:
+$$500 \times 0,67 = 335 \text{ рублей}$$
+
+Новая цена после подорожания:
+$$500 + 335 = 835 \text{ рублей}$$
+
+Или проще: 
+$$500 \times (1 + 0,67) = 500 \times 1,67 = 835 \text{ рублей}$$
+
+### Шаг 3: Вторая операция — подешевение на $67\%$
+Подешевение на $67\%$ означает, что цена снизилась на $67\%$ от уже новой цены ($835$ рублей):
+$$835 \times 0,67 = 559,45 \text{ рублей}$$
+
+Новая цена после снижения:
+$$835 - 559,45 = 275,55 \text{ рублей}$$
+
+Или проще:
+$$835 \times (1 - 0,67) = 835 \times 0,33 = 275,55 \text{ рублей}$$
+
+### **Итог:**
+Товар стоит теперь $275,55$ рублей.
+
+**Ошибка распространённая:** многие думают, что если сначала было $500$ и стало $835$, а потом $67\%$ от $835$ отнять, то получится $500$ снова. Но это не так, потому что $67\%$ считается не от начальной цены, а от конечной!  
+
+**Итог:** $275,55$ рубля."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,en5,en,"## Step-by-Step Solution
+
+### Step 1: Understand the original price
+
+The item initially costs:
+
+$$
+500 \text{ rubles}
+$$
+
+---
+
+### Step 2: Apply the first price increase of 67%
+
+A 67% increase means we multiply the original price by $1 + 0.67 = 1.67$:
+
+$$
+500 \times 1.67 = 835 \text{ rubles}
+$$
+
+So after the first change, the item costs **835 rubles**.
+
+---
+
+### Step 3: Apply the second price decrease of 67%
+
+A 67% decrease means we multiply the new price by $1 - 0.67 = 0.33$:
+
+$$
+835 \times 0.33 = 275.55 \text{ rubles}
+$$
+
+---
+
+### Step 4: Understand why this is **not** simply a 0% change
+
+A common mistake is to think that a 67% increase followed by a 67% decrease brings the price back to where it started. But this is **not true**.
+
+- A 67% increase means the price grew by **two-thirds** of the original price.
+- A 67% decrease means the price dropped by **two-thirds** of the *new* price, not the original.
+
+So the second change is applied to a higher base than the first.
+
+---
+
+### Step 5: General formula for percentage increase and decrease
+
+Suppose an item costs $P_0$, and its price increases by $r\%$ and then decreases by $r\%$:
+
+$$
+P_1 = P_0 \times (1 + r)
+$$
+$$
+P_2 = P_1 \times (1 - r)
+$$
+
+$$
+P_2 = P_0 \times (1 + r) \times (1 - r) = P_0 \times (1 - r^2)
+$$
+
+So the final price is **not** the original price, but:
+
+$$
+P_2 = P_0 \times (1 - r^2)
+$$
+
+---
+
+### Step 6: Apply the general formula with $r = 0.67$
+
+$$
+P_2 = 500 \times (1 - 0.67^2)
+$$
+
+First compute $0.67^2$:
+
+$$
+0.67^2 = 0.4489
+$$
+
+Then compute:
+
+$$
+1 - 0.4489 = 0.5511
+$$
+
+$$
+P_2 = 500 \times 0.5511 = 275.55 \text{ rubles}
+$$
+
+---
+
+## Final Result
+
+After a 67% increase followed by a 67% decrease, the item now costs:
+
+$$
+\boxed{275.55 \text{ rubles}}
+$$"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,eo5,eo,"## Analizo de la problemo
+
+Estas tre ofta eraro en problemoj de tipecaj rilatoj de prezoj: **kalkuli per komputilaj proporcioj**. Kaj tio estas ĝuste la kazo en la nuna ekzemplo.
+
+Denove:  
+- La komenca prezo estas **500 rubloj**.  
+- Unue ĝi altiĝas je **67 %**.  
+- Poste ĝi malaltiĝas je **67 %**.
+
+Se oni simple plimultiplikas:  
+$500 \times 1,67 = 835$,  
+$835 \times 0,33 = 275,55$,  
+
+mi akiras **275,55 rublojn**, kiuj evidente ne respondas al la situacio.
+
+### Kial tio okazas?
+
+La malaltigo de 67 % estas mezurata ne al la komenca prezo de 500, sed al la prezo post la unua altiĝo (835 rubloj). Tio signifas:
+
+$$
+835 \times 0,67 = 559,45
+$$
+
+$$
+835 - 559,45 = 275,55
+$$
+
+
+
+Tamen, 67 %‑a malaltigo de la **komenca** prezo (500) estas:
+
+$$
+500 \times 0,67 = 335
+$$
+
+  
+
+$$
+500 - 335 = 165
+$$
+
+  
+
+Do la du procezoj **ne neutraligas sin**; la dua malaltigo ne egalas al la unua altiĝo.
+
+## Pli klara, **simplaj** aliroj
+
+### 1. Alirado per “ĝisnuna” sumo
+
+| Etapo | Prezo | Ĉiujara altiĝo | Sumo |
+|-------|-------|----------------|------|
+| komenco | 500 rub | 0 % | 500 |
+| post 1a altiĝo | $500 \times 1,67 = 835$ | +67 % (de 500) | 835 |
+| post 2a malaltigo | $835 \times 0,33 = 275,55$ | –67 % (de 835) | 275,55 |
+
+> **Konkludo:** la dua procezo “savas” nur **33 %** de la prezo post la unua altiĝo, ne 67 % de la komenca prezo.
+
+### 2. Alirado per **faktoroj**
+
+- Altiĝo je 67 % → faktoro **1,67**
+- Malaltigo je 67 % → faktoro **0,33**
+
+$$
+P_{\text{nova}} = 500 \times 1,67 \times 0,33 = 275,55
+$$
+
+
+
+### 3. Alirado per **ĝeneralaj formuloj**
+
+Se prezo A leviĝas je **p** % kaj poste malaltiĝas je **q** % (el la nova valoro), la fina prezo estas:
+
+$$
+A_{\text{fin}} = A \times \left(1+\frac{p}{100}\right) \times \left(1-\frac{q}{100}\right)
+$$
+
+
+
+En nia okazo:
+
+$$
+500 \times 1,67 \times 0,33 = 275,55
+$$
+
+
+
+## Resumo
+
+- La komenca prezo estas **500 rubloj**.  
+- Post la unua altiĝo: **835 rubloj**.  
+- Post la duan malaltigon (67 % de la antaŭa prezo): **275,55 rubloj**.  
+
+Do la vera solvo estas **275,55 rubloj**, ne 165 rubloj (kiu estis erara konjekto). La misinterpretado de la procento en la origino kaŭzis la konfuzon.
+
+---
+
+**Finala respondo:** la valoro nun estas **275,55 rubloj**.  
+
+*Noto:* se vi ne volas trafi en la “maljustaĵojn” de komputaj proporcioj, uzu la formon $A_{\text{fin}} = A_0 (1+p/100)(1-q/100)$ kaj ne simple plimultobligu per 1,67 kaj poste 0,33!"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,ru6,ru,"Вот простая и эффективная функция на Python для проверки, является ли строка палиндромом. При проверке будут учитываться только буквы (без пробелов и других символов), и регистр букв не важен.
+
+### Код функции с комментариями:
+```python
+def is_palindrome(s):
+    """"""
+    Проверяет, является ли переданная строка палиндромом (без учёта регистра и пробелов).
+
+    Аргументы:
+    s (str): Строка для проверки.
+
+    Возвращает:
+    bool: True, если строка палиндром (без пробелов и без учёта регистра), иначе False.
+    """"""
+    
+    # Удаляем пробелы и переводим все буквы в нижний регистр для учёта регистра
+    cleaned = ''.join(char.lower() for char in s if char.isalnum())
+    
+    # Сравниваем очищенную строку с её обратной копией
+    # В Python для получения обратной строки используется срез [::-1]
+    return cleaned == cleaned[::-1]
+
+# Примеры использования:
+print(is_palindrome(""А роза упала на лапу азора""))  # True (после очистки: ""арозалапаазора"")
+print(is_palindrome(""А на щуку я охотился""))        # False
+print(is_palindrome(""RaceCar""))                     # True
+print(is_palindrome(""12321""))                       # True
+```
+
+### Как это работает:
+1. **Очистка строки (`cleaned`)**:  
+   - С помощью генератора списка мы проходим по каждому символу в исходной строке `s`.  
+   - `char.isalnum()` отфильтровывает только буквы и цифры (пробелы и спецсимволы не учитываются).  
+   - `char.lower()` переводит все символы в нижний регистр, чтобы проверка не зависела от регистра.
+
+2. **Проверка на палиндром**:  
+   - Функция сравнивает очищенную строку с её перевернутой версией (`cleaned[::-1]`).  
+   - Если строки равны — значит, строка является палиндромом.
+
+### Пример работы:
+- `is_palindrome(""А роза упала на лапу азора"")` вернёт `True`, так как после очистки получаем `""арозалапаазора""`, который читается одинаково в обе стороны.
+- `is_palindrome(""А на щуку я охотился"")` вернёт `False`, так как `""анащукуяохотился""` не симметрично.
+
+### Важные моменты:
+- Функция игнорирует пробелы, знаки препинания и цифры (если не указано обратное). Если нужно учитывать цифры, просто удалите условие `char.isalnum()`.  
+- Работает для любых строк, включая числа (например, `""12321""` — палиндром)."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,en6,en,"Sure, here's a Python function `is_palindrome(s)` that checks whether a string is a palindrome while ignoring case and spaces:
+
+```python
+def is_palindrome(s):
+    """"""
+    Checks whether a string is a palindrome, ignoring case and spaces.
+
+    Args:
+        s (str): The string to check.
+
+    Returns:
+        bool: True if s is a palindrome, False otherwise.
+    """"""
+    # Remove spaces and convert the string to lowercase for case-insensitive comparison
+    cleaned = s.replace("" "", """").lower()
+    
+    # Compare the string with its reverse
+    # If both are equal, it's a palindrome
+    return cleaned == cleaned[::-1]
+
+# Example usage:
+print(is_palindrome(""A man a plan a canal Panama""))  # True
+print(is_palindrome(""Hello""))  # False
+```
+
+### How it works:
+1. **Removing spaces and converting to lowercase**:
+   - The `replace("" "", """")` removes all spaces.
+   - The `lower()` method converts the string to lowercase so the comparison is case-insensitive.
+   
+2. **Checking palindrome**:
+   - The palindrome check is done by comparing the cleaned string with its reverse (`cleaned[::-1]`).
+   - If both strings are identical, the function returns `True` (palindrome), otherwise `False`.
+
+### Example:
+- Input: `""A man a plan a canal Panama""` → Output: `True` (it is a palindrome)
+- Input: `""Hello""` → Output: `False` (it is not a palindrome)"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,eo6,eo,"Jen funkcio en Python nomata `is_palindrome(s)`, kiu kontrolas ĉu la donita stringo estas palindromo, sen konsidero pri majuskleco kaj spacetoj.  
+
+### Malŝalto de Majuskloj kaj Spacoj:
+1.  Unue ni ""purigas"" la stringon de ĉiuj spacoj kaj konvertas ĝin al malgrandaj literoj.  
+2.  Poste ni ĝustigas la stringon por kompari ĝin mem.
+
+### Komentoj:
+```python
+def is_palindrome(s):
+    """"""
+    Ĉu la donita signoĉeno estas palindromo?
+
+    - Ignoras majusklojn
+    - Ignoras spacojn
+    - Reklamas True, se estas palindromo (inkluzive de nenio aŭ sola simbolo)
+    """"""
+    # 1. Ignoras majusklojn kaj spacojn: konvertas al malgrandaj literoj kaj forigas spacojn
+    cleaned = ''.join(char.lower() for char in s if char != ' ')
+    
+    # 2. Kontrolo: ĉu la ""purigita"" stringo estas egalvalora al ĝia reverse
+    #    `cleaned[::-1]` estas la reverse de la stringo
+    return cleaned == cleaned[::-1]
+
+# Ekzemploj:
+print(is_palindrome(""A man a plan a canal Panama""))  # True (palindromo)
+print(is_palindrome(""Hello World""))                  # False
+print(is_palindrome(""No lemon, no melon""))           # True
+print(is_palindrome(""""))                             # True (nulo estas palindromo)
+print(is_palindrome(""12321""))                        # True
+```
+
+### Kio faras la funkcion:
+1.  **Purigado**:  
+    ```python
+    ''.join(char.lower() for char in s if char != ' ')
+    ```
+    - `for char in s`: ĝisas ĉiun karakteron de la stringo.
+    - `if char != ' '`: Ignoras spacojn.
+    - `char.lower()`: Konvertas ĝin al malgrandaj literoj.
+    - `''.join(...)`: Konstruas novan stringon sen spacoj.
+
+2.  **Kontrolo**:  
+    - `cleaned == cleaned[::-1]`  
+      - `[::-1]` reversas la stringon.
+      - Se la originala kaj reversea stringoj egalas, la stringo estas palindromo.  
+
+### Rilataj konceptoj:
+- **Palindromo**: Signoĉeno, kies reverse egalas al la originala (ekz. ""racecar"").
+- **Edge cases**: La funkcio reagas bone al nulo (nulo estas konsiderata palindromo) kaj solaj simboloj.  
+
+Pruvu ĝin per viaj propraj ekzemploj!"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,ru7,ru,"В 1887 году польский врач Людвик Заменгоф издал первый учебник эсперанто под псевдонимом Doktoro Esperanto, ставшим названием языка. В 1905 году в городе Буйон-сюр-Мер состоялся первый Всемирный конгресс эсперантистов, на котором был принят Fundamento de Esperanto — свод основных правил. Изначально Заменгоф выбрал псевдоним ""надеющийся доктор"", отражая своё стремление к созданию международного языка для облегчения общения."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,en7,en,"1. In 1887, Warsaw doctor Ludwik Zamenhof published the first Esperanto textbook, Unua Libro, signing it under the pseudonym Doktoro Esperanto.
+2. The term ""Doktoro Esperanto"" later gave rise to the name of the language itself.
+3. In 1905, the first World Esperanto Congress adopted the Fundamento de Esperanto, a foundational set of rules, in Boulogne-sur-mer."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,eo7,eo,"1. En 1887 Ludoviko Zamenhof eldonis la unuan Esperantolernolibron ""Unua Libro"" sub la pseŭdonimo Doktoro Esperanto.  
+2. En 1905 en Boulogne-sur-Mer estis okazigita la unua Universala Kongreso de Esperanto, kaj tie estis akceptita la Fundamento de la lingvo.  
+3. La vorto ""Esperanto"", uzita de Zamenhof, signifas ""doktoro, kiu esperas""."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,ru8,ru,"Стеклянная война (в некоторых источниках известна как Стеклянная кампания или Стеклянная кампания 1342 года) — это одно из странных и неординарных вооружённых конфликтов в истории Европы, которое произошло в Южной Италии и между двумя не самыми известными, но амбициозными средневековыми правителями.
+
+Вот основные факты об этой истории:
+
+### 1. Контекст и участники:
+- **Война происходила в 1342 году (середина XIV века)** в Южной Италии (Сицилия, Неаполитанское королевство).
+- **Противники:**
+  - **Франческо I Гравина (Gravina)** — могущественный сицилийский аристократ, феодальный правитель, владевший замком и землями в Неаполе и Южной Италии.
+  - **Ги де Монфор (Guy de Montfort)** — французский рыцарь, участник крестовых походов, получивший титул герцога Неаполя (с 1310 года) в результате династической интриги.
+
+### 2. Суть конфликта:
+Франческо Гравина был недоволен политикой Ги де Монфора, считал его заносчивым, а сам стремился укрепить собственное политическое влияние в неаполитанских владениях. Между аристократией и франкской (норманно-французской) администрацией назревал острый конфликт.
+
+В результате войны Гравина с союзниками захватил город Милето в Южной Италии (1342 год). Захват был решительным, но весьма необычным по форме — Гравина распорядился устроить театрализованное и символическое представление.
+
+### 3. Самый странный эпизод — Стеклянная война:
+Историки чаще всего называют конфликт «Стеклянной войной» или «Битвой стеклянных бутылок» из-за весьма необычного эпизода, ставшего визитной карточкой этой истории:
+
+- После захвата города Гравина устроил театрализованное представление с «битвой» между своими сторонниками и сторонниками Ги де Монфора, но... **битва происходила не мечами, а исключительно стеклянными бутылками!**  
+  По некоторым источникам, воины Гравины и его союзников забрасывали противников бутылками, стаканами, кувшинами и посудой (преимущественно из стекла и керамики). Это был и символический, и шуточный жест: борьба велась символически, с насмешкой над серьёзностью франкских рыцарей и их военной традиции.
+
+- После «битвы» Ги де Монфор был вынужден признать своё поражение, уйти с территории неаполитанских владений и покинуть город. Сам Ги де Монфор — весьма известный французский сеньор, представитель рода де Монфоров, активно участвовавший в политике Священной Римской империи и крестовых походов.
+
+### 4. Итоги и значение:
+- Ги де Монфор был вынужден покинуть Италию, в итоге власть фактически перешла к Гравине, который укрепил своё положение.
+- Война не имела глобальных политических последствий и не изменила расстановку сил в Европе, однако стала ярким примером абсурдности средневековой политики, где военные действия порой принимали странные и символические формы.
+- Современные историки называют эту историю курьёзной и поучительной — средневековые феодалы и рыцари не гнушались использовать даже самые причудливые способы доказать свое превосходство.
+
+Так что Стеклянная война 1342 года запомнилась больше всего именно этим курьёзным эпизодом «битвы стеклянных бутылок»."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,en8,en,"The ""Glass War of 1342"" does not correspond to a well-documented historical event in any mainstream European, Asian, or Middle Eastern chronicles. The term is likely a fictional or deliberately obscure creation rather than an actual historical occurrence.
+
+If this name comes from a specific book, movie, game, or fictional universe, I would need more context—such as the country, region, or source—to explain it accurately. Otherwise, it’s possible the name is used as a metaphor, allegory, or in a creative work.
+
+Could you provide additional context or the source where this term appears?"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,eo8,eo,"La ""Vita Cameralis"" (Livro de la Vivo aŭ Vivo de la Ĉefepiskopo de Strasburgo) estas la plej fama kroniko pri la Vitra Milito (germane ""Zwettl-Krieg""), kiun komencis la episkopo de Strasburgo, Johannes Nider, kontraŭ la abatejo de Zwettl en Aŭstrio en 1342. Tio estas unu el la plej interesaj kronikoj de la mezepoko.
+
+Se vi serĉas informojn pri la kroniko ""Rakontado de la Vitra Milito"" de la ĝusta aŭtoro, plej verŝajne vi intencis diri:
+
+**Johannes Nider (1359)** – kaj ties verko *Vita Cameralis* (aŭ la konata titolo *Chronicon belli sacri contra Weissenburgensem monasterium*).
+
+### Kio estas la kroniko?
+- **Aŭtoro:** La monaĥo Johano Nider (Johannes Nider), kiu estis episkopo de Strasburgo en la 14-a jarcento, kaj ankaŭ fama reformisto kaj verkisto de monaĥaj reguloj (li estas konata pro ""La monaĥeja stulto"" *Tractatus de contempta saeculi*).
+- **Temo:** La kroniko dokumentas la konflikton de 1342 inter la abatejo de Zwettl (nuntempe en Aŭstrio, en la distrikto de Steiermark) kaj la urbo Strasburgo, kiuj batalis pri posedaĵoj, jurisdikcio kaj limoj.
+- **Signifo:** La milito de Zwettl estas unu el la plej ekscentraj konfliktoj de la mezepoko: la monaĥejo de Zwettl, malgraŭ sia relative malgranda grandeco, uzis fortajn fortikaĵojn (inkluzive de vitraĵoj kaj muraj ŝtonoj kiuj aspektis ""vitraj"") por rezisti la urbojn de la ĝermana civito. Oni ofte nomas ĝin ""la Vitra Milito"", ĉar la konflikto ofte temas pri fortikaĵoj, defendoj aŭ eĉ la uzo de vitra materialo (eble ""ĵetataj batoj"" aŭ vitraĵoj en la batalo). Nider rakontas pri la kruelecojn, la diplomation, la diplomatajn intertraktojn kaj la lastan batalon.
+
+### Kio legas en la kroniko de Nider?
+
+1.  **Kialo de la milito:** Strasburgo (germane: *Strassburg*) estis grava urbo en la Germana Regno (nuntemaj Francio kaj Germanio) kaj volis disigi posedaĵojn kaj jurisdikciojn de la abatejo de Zwettl, ĉar la abatejo posedis grandan terenon kaj influon. La abatejo (ĝenerale tre riĉa) rezistis, kaŭzante batalojn.
+2.  **La militaj agoj:** Nider priskribas la batalojn, la prezento de la fortikaĵoj de Zwettl, la armeaj taĉmentoj de Strasburgo, la uzadon de katapultoj, ŝtonoj kaj eble (laŭ la etimologio de la nomo ""Vitra"") eĭn vitraj bataloj aŭ ""vitroj"" (povas rilati al ""ĵetado de vitraj vitroj"" aŭ la uzado de vitraj dekoracioj en la fortikaĵo).
+3.  **Ekstremaĵoj:** La kroniko mencias la kruelecon de la epoko (laŭ la kroniko de Nider, la militistoj de Strasburgo mortigis plurajn monakojn de Zwettl).
+4.  **Finaĵo:** La konflikto finiĝis per kompromiso, ĝisdatigo de limoj, kaj la restado de la posedaĵoj de Zwettl.
+
+### Se vi volas la tekston
+La kroniko de Nider estas publika dokumento. Ĝi haveblas en elektronika formo en la germana reto (kaj esperante en Esperanta Biblioteko). La plej bone dokumentita versio aŭtomate tradukata al Esperanto eblas en la reta biblioteko de la Eŭropa Biblioteko (germane: *Die Chronik des Johannes Nider zum Zyperkrieg*).
+
+Se vi bezonas resumon aŭ ĝeneralajn informojn por skribaĵo, sciigu min!"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,tp1,tp,"### Правильный ответ:
+
+**б) Ребёнок ест красный фрукт**
+
+**Пояснение:**  
+Фраза на языке Toki Pona: *jan lili li moku e kili loje* переводится как:
+
+- **jan** = человек
+- **lili** = маленький, ребёнок
+- **li** = глагол-связка (есть/является)
+- **moku** = есть, кушать
+- **e** = прямое дополнение (то, что кушают)
+- **kili** = фрукт
+
+Таким образом, дословно: *""ребёнок ест красный фрукт""*.
+
+Из предложенных вариантов только вариант **б** полностью соответствует этому переводу."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,tp2,tp,"### Разбор фразы
+
+Фраза на языке toki pona: **""soweli mi li lape lon supa""**.
+
+Давай разберём по словам:
+
+- **soweli** — ""животное"", ""зверь"", ""существо""
+- **mi** — ""я"" (субъект)
+- **li** — связка, ""есть"", ""является""
+- **lape** — ""спать""
+- **lon** — ""внутри"", ""на""
+- **supa** — ""мебель"", ""стол"", ""диван""
+
+Теперь соединим:
+
+- **""soweli mi""** — ""я (существо)"" или ""мой зверь""
+- **""li lape""** — ""спит""
+- **""lon supa""** — ""на мебели""
+
+---
+
+### Ответ
+
+**а) Мой кот (зверь) спит на мебели**
+
+*Пояснение:* ""soweli"" — это ""зверь/животное"", ""mi"" — ""я"", ""lape"" — ""спит"", ""supa"" — ""мебель/стол"". Вариант а) точнее всего передаёт смысл. (Другие варианты не подходят по смыслу или лексике).*
+
+**Правильный ответ: а) Мой кот (зверь) спит на мебели**"
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,tp3,tp,"Фраза на языке toki pona: **""tenpo suno pini la mi tawa tomo sona""**.
+
+Расшифруем:
+
+- **tenpo suno pini** — ""вчера"" (буквально: «день солнца предыдущий»);
+- **la** — связка («это»);
+- **mi** — «я»;
+- **tawa** — «идти», «гулять»;
+- **tomo sona** — «школа».
+
+Таким образом, фраза означает: *«Вчера я ходил в школу»*.
+
+Правильный ответ: **в) Вчера я ходил в школу**."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,tp4,tp,"Toki pona: ""Jaki lon."""
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,tp5,tp,"Toki pona: ""Mi lon pona alasa.""
+
+(Можно и чуть иначе: ""mi lon pona lon alasa"" или ""mi lon pona lon alasa lon pana"")."
+hf.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF:Q4_K_M,0,tp6,tp,"Toki pona ni lon:
+
+""Mi wile kipsi."""
+qwen3.5:9b,1,ru1,ru,"**Strumigenys emmae** — это вид **муравьёв**.
+
+Вот основные факты об этом насекомом:
+
+*   **Классификация:** Относится к отряду Перепончатокрылые (Hymenoptera) и семейству Муравьиные (Formicidae).
+*   **Научное название:** Наименование рода *Strumigenys* часто переводится как «колючие муравьи» или «свистунчики», хотя это не официальный русский термин. Видовое название *emmae* обычно дано в честь кого-либо (часто ботаника, зоолога или спонсора, в данном случае — эммы).
+*   **Обитание:** Это мелкие муравьи, эндемики тропических лесов Центральной и Южной Америки (неотропическая зона).
+*   **Особенности:** Как и многие представители рода *Strumigenys*, они обычно имеют очень маленькое тело и часто живут в почве или под корой деревьев, выступая хищниками мелких беспозвоночных.
+
+Короче говоря, это обычный (для своей среды) маленький муравей."
+qwen3.5:9b,1,en1,en,"**Strumigenys emmae** is a species of **ant**.
+
+Here are more specific details about this insect:
+
+*   **Taxonomy:** It belongs to the class Insecta, order Hymenoptera, and family Formicidae (ants).
+*   **Common Name Group:** It is part of the genus *Strumigenys*, commonly known as **""rat-faced ants.""** These ants are named for their distinctive facial shape, which resembles a rat's face.
+*   **Geographic Distribution:** Like most members of this genus, it is native to the Neotropical region (South America), specifically found in areas like Colombia and Brazil.
+*   **Behavior:** They are generally small, predatory, and live underground or within leaf litter. They are known to hunt a variety of small arthropods. Because they have venomous stingers (like all ants) and can sometimes be aggressive when defending their nests, they can inflict painful bites on humans.
+
+In short, *Strumigenys emmae* is simply a small species of South American ant."
+qwen3.5:9b,1,eo1,eo,"Jes, **Strumigenys emmae** estas speco de **formiko**.
+
+Etiologie:
+*   **Reĝio**: Insektoj (Insecta).
+*   **Ordo**: Hymenoptera.
+*   **Familio**: Formicidae (formikoj).
+*   **Subfamilio**: Myrmicinae.
+
+Tial, ĝi estas malgranda formiko, kiel la plej multaj specioj de la genro *Strumigenys*."
+qwen3.5:9b,1,ru2,ru,
+qwen3.5:9b,1,en2,en,
+qwen3.5:9b,1,eo2,eo,
+qwen3.5:9b,1,ru3,ru,"Китайская письменность (Hanzi) представляет собой идеографическую систему записи языка. Вот как она устроена, без использования визуальных примеров символов.
+
+### 1. Основной принцип: Логосфера и фонетика
+В отличие от алфавита, где один знак означает звук, в китайской системе один базовый символ соответствует одной лексической единице (слову), но не всегда одному звуку. Система называется морфосиллабической:
+*   Один символ может содержать несколько слогов в разных диалектах или языках (мандаринский, кантонский, хакка).
+*   В современном литературном языке стандартом является мандаринский.
+
+### 2. Строение знака
+Знаки не произвольны; они строятся по внутренним правилам из более простых элементов:
+
+*   **Штрихи:** Базовая единица написания. Знак состоит из последовательности линий (горизонтальных, вертикальных, наклонных), которые должны выполняться в строго определенном порядке и с заданной траекторией движения кисти.
+*   **Компоненты:** Знаки часто собираются из меньших блоков или частей. Эти блоки могут иметь самостоятельное значение, но когда они входят в состав сложного знака, их значение часто трансформируется или сохраняется частично.
+*   **Радикалы:** Базовые части знака, которые обычно определяют категорию значения или помогают определить группу слов с похожим смыслом. В словарях используется около сотни радикалов для индекса расположения знаков.
+
+### 3. Логика сочетания: Значение и Звук
+Существует классификация знаков по принципу их происхождения (традиционно известная как «Шесть категорий»):
+
+1.  **Предметные знаки:** Символы, где изображение предмета было упрощено до узнавания (например, рисовая заросль или гора), без привязки к конкретному звуку.
+2.  **Звукосочетающие знаки:** Символы, состоящие из части, указывающей на смысл, и части, подсказывающей звучание. Это самая многочисленная группа. Например, знак может содержать идеограмму (корневую часть) по смыслу и фонетический радикал (часть, дающая похожую начертание звуков).
+3.  **Составные знаки:** Знаки образованы из двух значимых частей (например, «лес» + «птица» = символ для лесной птицы), где обе части несут смысловую нагрузку.
+4.  **Звучащие-смысловые:** Более редкие случаи, где звук играет ключевую роль при запоминании.
+
+### 4. Историческая эволюция
+Система претерпела изменения в форме написания, не меняя фундаментальную логику:
+*   **На костях предков (Ортографическое):** Древнейшая форма, более сложная и пиктографичная.
+*   **Сеальная:** Форма для печати, где символы стали более округлыми.
+*   **Гротескная/Упрощенная:** В период империи Хань знак стал закругляться, упрощаясь для быстрее письма.
+*   **Керическая:** Появление стандартных прямоугольных форм с жесткими штрихами.
+*   **Современные варианты:** Сегодня существуют две основные формы записи: Традиционная (более детализированная) и Упрощенная (с более мелким количеством штрихов, введенная в ПНР для ускорения обучения).
+
+### 5. Системы чтения
+Поскольку каждый символ не привязан жестко к одному звуку в разных диалектах, существует система транскрипции для изучения и ввода текста:
+*   **Пиньинь:** Система латинского алфавита с добавлением знаков тональности (акцентов), показывающих интонационную высоту голоса при произношении слога. Это стандартный способ записывать китайские слова на клавиатуре или для изучения языка без знания идеограф.
+*   **Тоны:** Китайский язык является тонированным. Один набор штрихов (знак) может быть произнесен по-разному в зависимости от интонации, что меняет смысл слова. В транскрипции это отмечается специальными надстрочными знаками или цифрами.
+
+### 6. Техническая реализация
+В современном мире эти знаки обрабатываются компьютерами как графические объекты. При их создании используются векторы и сетки. Ключевой параметр — количество штрихов, так как это влияет на порядок ввода с клавиатуры (в методах Pinyin или Wubi) и сортировку в словарях.
+
+### Итог
+Китайская письменность устроена так, что один визуальный блок несет сразу информацию о значении слова и его произношении (частично). Это позволяет одному набору знаков обслуживать огромный словарь лексики без необходимости создавать тысячи букв для каждого корня или прилагательного."
+qwen3.5:9b,1,en3,en,"The Chinese writing system is a logographic script. Unlike alphabetic systems where letters represent specific sounds (like 'a' making the /æ/ sound), individual symbols in this system generally represent ideas, words, or morphemes directly. Each unit of meaning is called a character.
+
+**Basic Structure and Strokes**
+Every character is constructed from strokes. These are simple lines or curves. Writing a character requires following a specific order and direction for these strokes. The complexity of a symbol is determined by the number of strokes it contains. Some characters consist of only one stroke, while others can be quite complex with dozens.
+
+**Composition of Meaning**
+Many characters are not single units but combinations of parts. These parts usually fall into two main categories:
+1.  **Semantic Components:** These parts relate to the meaning or category of the word (like a radical indicating something to do with water, fire, wood, or people).
+2.  **Phonetic Components:** These parts provide a clue about how to pronounce the character, though their sound association has often shifted over time and is no longer perfectly accurate for every symbol.
+
+A common structure combines these two elements into a ""phono-semantic compound."" For example, one half might give the category (e.g., something related to walking), while the other half suggests the sound (which may now differ from how you say the word).
+
+**Evolution of Forms**
+The script has evolved over thousands of years. Early forms were pictorial representations drawn in Oracle Bone Script or Seal Script, resembling the physical objects they described. Over time, these became abstract and stylized. In modern usage, there are two main standardized sets of characters used in daily life: Traditional and Simplified. These versions often differ in stroke complexity but represent the same meanings.
+
+**Reading and Ambiguity**
+Because a single character can have different pronunciations and meanings depending on context, readers rely heavily on context to distinguish between homophones (words that sound the same but mean different things). For instance, a symbol might mean ""tree"" in one sentence and represent a name in another.
+
+To assist with pronunciation, a system called Pinyin was developed. It uses Roman letters to approximate the sounds made when speaking. This is used for learning, typing on computers, and dictionaries, but the text itself remains written in logographic symbols rather than letters.
+
+**Writing Direction**
+Historically, the text was arranged vertically from top to bottom, flowing right to left. In modern contexts, it is most commonly arranged horizontally, reading from left to right, with words separated by spaces or clearly defined phrases.
+
+In summary, the system relies on visual memory of distinct symbols rather than decoding sound letters. Mastery requires memorizing thousands of individual units and understanding how their component parts hint at meaning and sound."
+qwen3.5:9b,1,eo3,eo,"La ĉina skriblingvo ne dependas de vokalaj aŭ konsonantajn literojn en la sama senco kiel Esperanto aŭ angla lingvo. Anstataŭe, ĝi funkcias per logografiaro. En tiu sistemo, baza unuo estas ne la sono de vorto, sed la samsenca morfo.
+
+Ĉiu bazo estas grafikaj signo, kiu reprezentas specifan koncepton aŭ sonkombinaĵon. Ĉiuj signoj havas formon kiu povas esti simpla linioj aŭ kompleksaj desegnoj. La sistemo funkcias sur du principoj:
+
+1.  **Signifiko:** Multaj signoj enhavas parton, kiu montras la kategorion de la objekto. Ekzemple, signoj por naturo ofte enhavas elementon rilatan al naturaj fiĝoj.
+2.  **Sono:** Alia parto de la signo helpas pri la prononco. Tiun strukturon oni nomas fonetika ideografio.
+
+La prononco de la vorto dependas ankaŭ de tono. Unu signa formo povas havi malsamajn tonojn, kio ŝanĝas la signifon en la lingvo. Tial ĉiun sonkombinaĵon oni devas memori apartenanta al specifaj signoj.
+
+Ekzistas du ĉefaj stiloj de skribado: simpligita kaj tradicia formo. Ambaŭ reprezentas la saman idean signifon, sed unu havas simpligitajn liniojn por pli rapida skribo, dum la alia retenas pli historiajn detalajn formojn.
+
+Kiam oni kompilas vorton en teksta formato, oni uzas kombinadon de tiuj signoj por krei frazoj. Pli ol cent malsamaj signoj necesas por legi bazan tekston, kvankam fluaj skribistoj ofte lernas mil daĉu pli da formoj.
+
+Krome, laŭmoderne oni povas kompila ĉinaj skriboj per komputilo uzante alfabetan klavbordan mapon kiu transigas latinajn literojn al la signoj internaj de la sistemo. Tio faras la enirejon malpli malfacila por skribado sur ekrano.
+
+Tial, kvankam ĝi estas alloga pro sia bela strukturo, la lerproceso estos multfoja pli longa ol lernado aliajn alfabetajn lingvojn, ĉar oni memoras ne nur sonojn, sed ankaŭ grafikajn formojn por ĉiu bazo."
+qwen3.5:9b,1,ru4,ru,"Docker-контейнеры и виртуальные машины (ВМ) — это два разных подхода к изоляции приложений. Главное отличие заключается в их **архитектуре** и в том, как они используют ресурсы хостовой системы.
+
+Вот подробное сравнение по ключевым аспектам:
+
+| Критерий | Docker-контейнеры (Контейнеризация) | Виртуальные машины (Виртуализация) |
+| :--- | :--- | :--- |
+| **Аппаратная модель** | Контейнеры работают на уровне операционной системы (**POSIX**) и делят с хостом одно ядро. | Каждая ВМ имеет свою виртуальную ОС, включая своё собственное ядро, работающее поверх гипервизора. |
+| **Изоляция** | Изолированы внутри одной ОС (процессы, файлы, сети). Приложения ""видят"" систему хоста как обычную ОС. | Глубокая изоляция: ВМ — это полностью отдельная виртуальная среда с собственным стеком ПО, включая ядро. |
+| **Использование ресурсов** | Очень лёгкие: занимают мало памяти (MB), используют только нужные библиотеки и код приложения. | Тяжелые: каждая ВМ потребляет ресурсы ""под себя"" (память, процессор), что может быть избыточно. |
+| **Объём диска** | Маленький образ (обычно десятки МБ) — используется только то, что необходимо приложению. | Большой виртуальный диск (гигабайты), так как содержит всё ОС-ядро и её файлы. |
+| **Скорость запуска** | Запускаются почти мгновенно (секунды/миллисекунды). | Запуск занимают больше времени (минуты), т.к. должна загрузиться вся ОС внутри ВМ. |
+| **Переносимость** | Идеально подходят для CI/CD, микросервисов и облачных нативных сред. | Часто используются для сложных систем, которые зависят от определённой версии ОС или драйверов. |
+| **Безопасность** | Менее изолированы: если хост-ОС скомпрометирована, контейнеры тоже могут стать уязвимыми (если не использовать Namespaces/Cgroups). | Высокая степень безопасности: взлом ВМ — это атака на отдельную виртуальную машину, а не на всю систему. |
+| **Пример использования** | Веб-серверы, микросервисы, приложения с высокой нагрузкой. | Старые системы (legacy), требующие специфических ОС или драйверов (Windows Server, Linux с ядром v2.x). |
+
+### Краткий итог:
+
+*   **Контейнеры** — это ""лёгкий"" подход к запуску приложений внутри одной операционной системы. Они экономят ресурсы и быстро запускаются, но требуют осторожности в вопросах безопасности.
+*   **Виртуальные машины** — это ""тяжёлая"" изоляция с полным стеком ОС и ядра. Они подходят для ситуаций, где нужна максимальная независимость окружения, например, при работе со старым ПО или гетерогенными системами.
+
+На практике эти технологии часто дополняют друг друга (например, используют Docker-контейнеры внутри ВМ для тестирования сложных сред)."
+qwen3.5:9b,1,en4,en,"# Docker Containers vs. Virtual Machines (VMs)
+
+## Architecture and Isolation
+
+| Aspect                | Docker Containers                    | Virtual Machines               |
+|-----------------------|-------------------------------------|--------------------------------|
+| **Level of Isolation** | Shared kernel (Linux, macOS via WSL2), process-level isolation via namespaces and cgroups | Full OS with own kernel       |
+| **Guest OS Required**  | No — runs on host OS                 | Yes — each VM has its own OS   |
+
+## Performance & Resource Usage
+
+| Feature                | Docker                              | Virtual Machine                   |
+|------------------------|-------------------------------------|-----------------------------------|
+| **Startup Time**       | Seconds or less                    | Minutes                           |
+| **Memory Usage**       | Low (only app + container libraries)| High (entire OS overhead)         |
+| **CPU Usage**          | Lightweight                        | Higher (emulated hardware)        |
+| **Disk Space**        | Efficient — shared image            | Each VM stores its own full OS    |
+| **Performance Overhead**| Negligible                         | 5–10% slowdown due to virtualization |
+
+## Security Implications
+
+| Aspect                 | Docker Containers                       | Virtual Machines                  |
+|------------------------|-----------------------------------------|-----------------------------------|
+| **Isolation**          | Process-level, limited by host kernel   | Full system isolation             |
+| **Risk Model**         | More risk if container escapes         | Stronger isolation, more secure   |
+| **Kernel Vulnerabilities** | Shared — one breach can affect others | Each VM uses its own kernel       |
+
+## Key Technical Considerations
+
+### Docker Containers
+- Built using a single OS image across environments.
+- Use lightweight virtualization: process namespaces (cgroups/namespaces) for resource limits.
+- Ideal for microservices, scaling apps quickly, and CI/CD pipelines.
+- Best suited for applications running on the same OS as the host.
+
+### Virtual Machines
+- Fully independent operating systems with emulated hardware.
+- More robust isolation and suitable for heterogeneous environments.
+- Preferred when strong kernel-level separation or compatibility is required.
+- Useful for legacy apps needing specific OS versions.
+
+## Summary Comparison
+
+| Criteria                 | Docker Containers         | Virtual Machines           |
+|--------------------------|---------------------------|----------------------------|
+| **Weight**               | Lightweight (~5–10 MB)   | Heavy (GB-level disk use)  |
+| **Use Case**             | Cloud-native apps, scaling| Isolation-heavy workloads  |
+| **Portability**          | High (via images)        | Moderate                    |
+| **Cost Efficiency**      | Low                       | Higher                      |
+
+## When to Use Each
+
+### Choose Docker Containers When:
+- You want fast start-up times and low overhead
+- You're deploying microservices in Kubernetes or cloud environments
+- Your application runs on the same OS as your host
+- Resource efficiency is a priority
+
+### Choose Virtual Machines When:
+- You require full OS-level isolation (e.g., multi-tenant scenarios)
+- You need compatibility with different operating systems
+- You're hosting legacy applications needing specific OS support
+- Security and kernel-level separation are critical
+
+## Bottom Line
+
+**Docker containers** excel in performance, efficiency, and scalability — ideal for modern, container-native environments. **Virtual machines** offer stronger isolation and are better suited for scenarios where system-level independence or heterogeneous environments are required."
+qwen3.5:9b,1,eo4,eo,"Klarigante la fundamentan diferencon: **Virtuala maŝino (VM)** enhavas entute sian propran operacian sistemon (OS), dum **Docker-kontenero** uzas la kernon de la gasta operacia sistemo.
+
+Jen detala klarigo pri la ĉefaj diferencoj:
+
+### 1. Arĥitekturo kaj Izolado
+*   **Virtuala Maŝino (VM):**
+    *   La VM havas sian propra kernon de operacia sistemo (ekzemple, unu Linukso-maŝino sur alia Linukso-maŝino).
+    *   Ĝi bezonas ""hipervizoron"" (hardware-ajmo) por paroli direkte kun hardvaro.
+    *   Ĉiu VM havas sian propran kernon, propra memoro kaj procesoro-alo.
+*   **Docker Kontenero:**
+    *   Ne portas sian propra operacian sistemon. Ĝi dividas la OS-kernon de la gastiga maŝino (host).
+    *   Ĝi uzas ""nomojn"" kaj ""grupojn"" por krei iluzion de izolo (procezoj ŝajnas havi proprajn spacojn, sed la kerno estas komun).
+    *   Rezulte, la kontenero pli proksime al la aplikadprogramiĝo ĉirkaŭas.
+
+### 2. Resursa Efiko kaj Memoruĝoj
+*   **VM:** Pli peza. Ĉiu VM ŝargas sian propra OS (nukleo, utilaĵoj, bibliotekoj). Se vi havas 8 GB de RAM sur unu maŝino, la VM kostoj ĉirkaŭ 2-4 GB por OS kaj via apliko restas.
+*   **Kontenero:** Malpeza. La kontenero nur ŝargas la programaron, ne la tutean operacian sistemon. Vi povas havi pli da konteneroj sur unu maŝino (ekzemple 20+ konteneroj por 8 GB RAM) ol VMs (ekzemple 1-3 VMs).
+
+### 3. Rapideco de Startiĝo
+*   **VM:** Ŝlosa tempo. La startiĝo povas preni kelkajn minutojn pro kiel ĉiu parto de OS estas inicialigita.
+*   **Kontenero:** Sekundoj aŭ milisekundoj. Ĉar la OS jam staras, kontenero komencas tuj post ""docker run"" ordono.
+
+### 4. Portablo
+*   **VM:** Necesas kopio de hardvaro kaj diskoj. Ĝi malrapide transiras inter maŝinoj.
+*   **Kontenero:** Bildoj (Docker Image) estas malgrandaj kaj povas esti facile transportitaj per reto.
+
+### 5. Sekureco
+*   **VM:** Plej sekura. Se vi uzas unu VM, eble vici aliaj programoj aŭ atako, la kern-maĉo restos izolita propra maŝino.
+*   **Kontenero:** Iom pli riskaj por sekuro. Ĉar ili partumas kernon de host-maŝino, se kerno estas atakita, povas esti eble perdi la tutan sistemon (se ne uzataj specialaj ""kern-protektaj"" teknologioj). Tamen, en la majoritato de kazoj, kontenero pli sekura ol VM pro malpli da surfaco por atako.
+
+### 6. Uzo
+*   **VM:** Ido por sistemoj, kie vi bezonas izolitan OS (ekzemple Windows sur Linukso), aŭ grandaj montriĝoj de apliko.
+*   **Kontenero:** Ido por mikro-servoj, modernaj aplikad-komputiloj, kaj rapidaj disvolvigo-cikloj.
+
+---
+
+### Rapiida Tabelo
+
+| Ejo | Virtuala Maŝino (VM) | Docker Kontenero |
+| :--- | :--- | :--- |
+| **OS** | Propren OS por ĉiu VM | Komunumita OS kerno |
+| **Gravito** | Peza | Malpeza |
+| **Startiĝo** | Minutoj (Kelkaj sekundoj) | Sekundoj |
+| **Sekureco** | Alta Izolo | Mez-izolo |
+| **Uzo** | Sistemoj, VMs, Windows sur Linukso | Mikro-servoj, modernaj retoj |
+
+---
+
+### Simila analogio:
+*   **Virtuala Maŝino:** Kios estas kiel loĝantoj en apartament-homo kun siaj propraj muroj kaj utiligo (elektriĵo) de la sama loĝdomo, sed ili havas separatan ĉambro. Ili ne partumas elektra cirkvitoj.
+*   **Kontenero:** Kios estas kiel ĉambroj en la sama loĝejo (apartamentoj). Ili ŝatas sian propran spaco, sed uzas la saman ""kernan"" sistemon de la konstruaĵo por vivi.
+
+**En rezumo:** Uzu VM se vi bezonas kompletan izolitan operacian sistemon aŭ sekuran entran. Uzu Docker-konteneron se vi deziras rapidajn disvolvigo-komputilojn kaj ekonomiajn resursojn."
+qwen3.5:9b,1,ru5,ru,"Теперь товар стоит **275,55 рублей**.
+
+Вот пошаговое объяснение решения:
+
+**1. Изначальная цена:**
+Товар стоил 500 рублей.
+
+**2. Первая трансформация (подорожание):**
+Товар подорожал на 67%. Это повышение рассчитывается от текущей цены (500 руб).
+*   Сумма повышения: $500 \times 0,67 = 335$ рублей.
+*   Новая цена после подорожания: $500 + 335 = 835$ рублей.
+
+**3. Вторая трансформация (подешевление):**
+Теперь товар подешевел на 67%, но важно запомнить, что этот процент берется от **новой цены** (835 руб), а не от старой.
+*   Сумма скидки: $835 \times 0,67 = 559,45$ рублей.
+*   Итоговая цена: $835 - 559,45 = 275,55$ рублей.
+
+**Почему цена не вернулась к исходной?**
+Когда вы повышаете цену на процент $X$, база увеличивается. Когда затем снижается цену на тот же процент $X$, он снимается с уже более высокой базы. Поэтому потеря в цене всегда будет больше первоначальной прибыли (если процент не равен 0).
+
+**Итог:** Изначальные 500 рублей превратились в **275,55 рублей**."
+qwen3.5:9b,1,en5,en,
+qwen3.5:9b,1,eo5,eo,
+qwen3.5:9b,1,ru6,ru,"Вот решение на Python с подробными комментариями:
+
+```python
+def is_palindrome(s):
+    """"""
+    Проверяет, является ли переданная строка pалиндромом.
+    
+    Игнорируется регистр символов и любые пробелы/знаки препинания.
+    Возвращает True, если палиндром, иначе False.
+    """"""
+    
+    # 1. Приводим строку к нижнему регистру, чтобы 'A' считалось равным 'a'.
+    s = s.lower()
+    
+    # 2. Очищаем строку от всех символов, кроме букв (A-Z) и цифр (0-9).
+    # Метод isalnum() возвращает True только для алфаномерических символов.
+    # Это автоматически удаляет пробелы, запятые, точки, кавычки и т.д.
+    clean_s = ''.join(char for char in s if char.isalnum())
+    
+    # 3. Создаем ""перевёрнутую"" версию очищенной строки.
+    # Синтаксис [::-1] возвращает строку (или список), обратную по порядку символов.
+    reversed_s = clean_s[::-1]
+    
+    # 4. Сравниваем очищенную строку с её перевёрнутой версией.
+    return clean_s == reversed_s
+
+
+# --- Примеры использования ---
+
+if __name__ == ""__main__"":
+    print(is_palindrome(""racecar""))        # True (просто)
+    print(is_palindrome(""Race Car!""))      # True (регистр и пробел игнорируются)
+    print(is_palindrome(""A man, a plan, a canal: Panama"")) # True (знаки препинания игнорируются)
+    print(is_palindrome(""Hello World""))    # False
+    print(is_palindrome(""""))               # True (пустая строка считается палиндромом по логике кода)
+```
+
+### Как это работает:
+1.  **`s.lower()`**: Переводит всё в маленькие буквы, чтобы ""Abba"" и ""abba"" считались одинаковыми.
+2.  **Фильтрация**: Строка проходит через генератор списков `for char in s`. Мы берем только те символы, где `isalnum()` вернул `True` (это буквы латинского алфавита и цифры). Все остальное удаляется.
+3.  **Сравнение**: Срез с шагом `-1` (`[::-1]`) делает строку зеркальной. Если она совпадает с оригиналом, то палиндром."
+qwen3.5:9b,1,en6,en,"```python
+def is_palindrome(s):
+    """"""
+    Check whether a string is a palindrome, ignoring case and spaces.
+
+    Args:
+        s (str): The input string to check.
+
+    Returns:
+        bool: True if the string is a palindrome after normalization, False otherwise.
+    
+    Examples:
+        >>> is_palindrome(""A man a plan a canal Panama"")
+        True
+        >>> is_palindrome(""race car"")
+        True
+        >>> is_palindrome(""Hello World"")
+        False
+    """"""
+    # Normalize the string by converting to lowercase and removing spaces
+    normalized = ''.join(char for char in s.lower() if char != ' ')
+    
+    # A string is a palindrome if it reads the same forwards and backwards
+    return normalized == normalized[::-1]
+
+
+# Alternative implementation using list comprehension (more Pythonic)
+def is_palindrome(s):
+    """"""
+    Check whether a string is a palindrome, ignoring case and spaces.
+    
+    Args:
+        s (str): The input string to check.
+        
+    Returns:
+        bool: True if the string is a palindrome after normalization.
+    """"""
+    # Normalize: convert to lowercase and remove all spaces
+    normalized = ''.join(char for char in s.lower() if char not in ' \t\n\r')
+
+    # Check if the normalized string equals its reverse
+    return normalized == normalized[::-1]
+
+
+# Test cases to verify correctness
+if __name__ == ""__main__"":
+    test_cases = [
+        (""A man a plan a canal Panama"", True),
+        (""race car"", True),
+        (""Hello World"", False),
+        (""No 'x' in Nixon"", True),
+        (""Madam, I'm Adam"", True),
+        (""Was it a car or a cat I saw?"", True),
+        (""hello world"", False),
+        (""12321"", True),
+        (""123 321"", True),
+    ]
+    
+    for text, expected in test_cases:
+        result = is_palindrome(text)
+        status = ""✓"" if result == expected else ""✗""
+        print(f""{status} '{text}' -> {result} (expected {expected})"")
+```"
+qwen3.5:9b,1,eo6,eo,"Jen Python-kodo por la funkcio `is_palindrome(s)`. Mi ĉirkaŭdonis ĝin per klarigaj komentoj en Esperanto.
+
+```python
+def is_palindrome(s):
+    """"""
+    Funkcio por kontroli, ĉu signoĉeno estas palindromo.
+    
+    Parametroj:
+        s (str): La signoĉeno por analizi.
+    
+    Returnas:
+        True se signoĉeno estas palindromo, alie False.
+    """"""
+    # 1. Normaligu la signoĉenon por komparo.
+    #    - .lower() konvertas ĉiujn literojn al minusklaj (malgrandaj).
+    #    - .isalnum() selektas nur literojn kaj ciferojn (forigas spacojn, 
+    #      punktojn, kometojn kaj aliajn simbolojn).
+    #    - """".join(...) kombinas la filtritajn karakterojn novan signoĉenon.
+    normalita_signo = """".join(c.lower() for c in s if c.isalnum())
+    
+    # 2. Uzu la ""slicing"" operatoron por krei inversitan kopion de la signoĉeno.
+    #    [::-1] signifikas: komencu ĉe la fino kaj iru al la komenco, kun ŝtupo -1.
+    inversita_signo = normalita_signo[::-1]
+    
+    # 3. Komparu la originalan (sed normaligitan) signoĉenon kun sia inverso.
+    #    Se ili estas identaj, ĝi estas palindromo.
+    return normalita_signo == inversita_signo
+
+
+# Ekzemploj de uzado:
+print(is_palindrome(""A man, a plan, a canal: Panama""))  # True
+print(is_palindrome(""Racecar""))                           # True
+print(is_palindrome(""Hello World""))                        # False
+print(is_palindrome(""No 'x' in Nixon""))                    # True
+```
+
+### Kial ni uzas tiun ĉian metodon?
+1. **`c.lower()`**: Tio solvas la problemon pri majuskleco (""A"" kaj ""a"" iĝas ""a"").
+2. **`if c.isalnum()`**: Ankaŭ forigas spacojn kaj interpunkcion (komoj, punktoj). Tio estas ofta praktiko ĉe palindromo-detaligoj, sed se vi volus *nur* forigi spacojn kaj ne interpunkcion, vi povos anstataŭe uzi `.replace("" "", """")`.
+3. **`[::-1]`**: Ĉi tio estas la simpla Python-mudo (slice) por inversigi signoĉenon sen bezoni ekstraajn ciklojn."
+qwen3.5:9b,1,ru7,ru,"В 1887 году варшавский врач Людвик Заменгоф выпустил первый учебник эсперанто и закрепил за собой псевдоним, ставший названием языка. В 1905 году во французском городе Булонь-сюр-Мэр состоялся первый всемирный конгресс эсперантистов. Там же был принят фундаментальный свод основных правил языка, известный как Fundamento de Esperanto."
+qwen3.5:9b,1,en7,en,
+qwen3.5:9b,1,eo7,eo,"La varsovia kuracisto Ludoviko Zamenhof eldonis la unuan lernolibron en 1887 sub pseŭdonimo Doktoro Esperanto. Tiu nomo, kiu signifas ""doktoro, kiu esperas"", poste fariĝis oficiala nomo de la lingvo. En 1905 okazis la unua Universala Kongreso en Boulogne-sur-Mer, kie oni akceptis la Fundamenton de Esperanto."
+qwen3.5:9b,1,ru8,ru,"**Исторического события под названием «Стеклянная война 1342 года» не существует.**
+
+Это название не встречается в достоверных исторических источниках, хрониках или научных работах по истории Средневековья. Скорее всего, это либо опечатка, либо намеренное смешение понятий, либо выдумка из художественного произведения (книги, фильма, игры), которая ошибочно воспринимается за реальный факт.
+
+Вот несколько причин, почему такого конфликта в реальности не было:
+
+1.  **Ценность стекла:** В XIV веке стекло было предметом роскоши и ремесленного производства (особенно в Венеции, Фландрии или некоторых регионах Ближнего Востока). Оно не являлось стратегическим ресурсом, ради которого велись крупные военные кампании между государствами. Войны того времени обычно велась за земли, торговые пути (шерсть, меха, соль), дань и вероисповедание.
+2.  **Геополитика 1342 года:** В Европе в это время происходили конфликты в рамках Ганзейского союза, войны между Данией и Швецией, а также давление Монгольской Орды на Русь. Но ни один из этих конфликтов не назывался «Стеклянной войной».
+3.  **Возможная путаница:** Иногда такие названия придумывают в интернете как шутки, метафоры или элементы ролевых игр (например, игры серии *Mount & Blade*, *Crusader Kings* или исторические викторины), где игроки могут называть локальные конфликты своими именами. Также это может быть искажением названия «Холодная война» или «Война за соль».
+
+**Реальные события около 1342 года:**
+*   **Конец Монгольского владычества на Руси:** В этот период русские княжества (Владимирское, Тверское) вели дипломатическую игру между Золотой Ордой и Великим княжеством Литовским.
+*   **Восточная Пруссия и Тевтонский орден:** Там уже укрепляли свое положение после крестовых войн.
+*   **Битва при Шлезвиге (1341–1342):** Были конфликты между датскими королями, но ничего общего со стеклом они не имели.
+
+Если вы встретили это название в конкретном фильме, игре или книге — скорее всего, это вымышленный элемент вселенного этого произведения, а не исторический факт."
+qwen3.5:9b,1,en8,en,"There is no historical record of an event known as the **""Glass War of 1342.""**
+
+It appears this may be a confusion with actual historical events from that period, or potentially a reference to fiction, folklore, or a misremembered title. Here is some context regarding what actually happened in Europe during that year:
+
+**Historical Context of 1342:**
+*   **The Hundred Years' War:** By 1342, the Hundred Years' War (1337–1453) was ongoing between England and France. The major conflict phase known as the ""Hundred Days"" occurred later in the war (1346), but tensions were high.
+*   **The Black Death:** The bubonic plague began to spread across Europe around this time, reaching Italy by 1347 and spreading widely thereafter. While it did not peak until 1347–1348, the conditions for its arrival were being established in the early-to-mid 1340s.
+*   **Politics:** In Scotland, King David II was still dealing with conflicts regarding his succession and control of the realm, though major battles involving glass do not exist.
+
+**Possible Confusions:**
+*   **""Wars of the Roses"":** Sometimes names get mixed up in pop culture, but that war occurred much later (starting 1455).
+*   **Battle of Sluys (1340):** A famous naval battle during the Hundred Years' War.
+*   **Glassmaking:** 1342 was a time when glass production was expanding, particularly in Italy and Venice, but there was no ""war"" over it called by that name.
+*   **Fictional References:** It is possible you are thinking of a work of fiction (a novel, video game, or movie) titled *The Glass War* set in an alternate history of the 14th century, though no widely known major work exists by this specific title and date combination.
+
+If you have a specific book, game, or piece of media in mind that mentions this, please provide more details, and I can try to help identify what you are looking for. Otherwise, it is important to know that ""The Glass War of 1342"" is not part of established history."
+qwen3.5:9b,1,eo8,eo,"Dum mi serĉas en mia bazo de historiaj scioj, mi devas honeste diri al vi: **En la ĉefaj historietoj kaj dokumentoj ne ekzistas gravaj bataloj kun la nomo ""Vitra"" en la jaro 1342.**
+
+Eble estas iu eraro en la datumi aŭ la nomo, aŭ eble vi aludas al fikcia rakonto (el libroj, filmoj aŭ ludoj) kiu prezentas sin kiel historia.
+
+Tamen, por helpi vin, jen ĉio pri tiu tempo en Eŭropo, kio povus esti konfuzita:
+
+1.  **La Milcenta Milito (Hundred Years' War):** En 1342, la Milito de Cent Jaroj (inter Francio kaj Anglujo) jam komenciĝis (1337), sed ĝi ne estis eĉ komence intensa en tiu jaro.
+2.  **Vitra vs. Vitry:** Eble vi pensas pri la urbo ""Vitry"" (en Francio, ekz. Vitry-le-François), kie okazis diversaj eventoj dum mezepoko, sed neniu famulo batalo en 1342 kun tiu nomo.
+3.  **Batalo de Viterbo:** En Italujo ofte okazi politikaj konfliktoj, sed la plej konata batalo pri ""Viterbo"" estas pli frua (ĉirkaŭ 1257 aŭ 1306).
+4.  **Batalo de Vítkov:** Se vi pensas pri bohemia historio, la fama Batalo de Vítkov okazis en 1420 kun Jan Žižka (cent jarojn pli malfrue).
+
+Se vi havas informon el specifa verko, ludo aŭ fikcia universo kie tiu batalo okazas, bonvolu sciigi min. Tiam mi povos rakonti pri la *fikcia* historio de tiu evento.
+
+Por nun, se vi interesas pri reala historio de 1342:
+La jaro estis markata de malferma komencoj de la konfliktoj inter la Reĝlando Francio (Reĝo Karolo VI) kaj Anglujo (Reĝo Eduardo III). La ekonomio en Venezio kaj Italujo estis floro, sed en Centro-Eŭropo multaj duklandoj (Bavario, Prago) disputis pri potenco.
+
+Ĉu vi volas ke mi rakontu pri **alibatoj el tiu epoko**, aŭ ĉu vi volas krei fikcian rakonton pri la ""Vitra Milito""?"
+qwen3.5:9b,1,tp1,tp,"Правильный вариант: **б) Ребёнок ест красный фрукт**
+
+*Разбор слов:*
+*   *jan lili* — маленький человек (ребёнок).
+*   *li moku* — есть/пьет.
+*   *e kili loje* — красный фрукт (яблоко, клубника и т.д.)."
