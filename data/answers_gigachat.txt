@@ -1,0 +1,441 @@
+### ru1
+Мелкий муравей из рода Strumigenys (семейство муравьи, подсемейство Myrmicinae, триба Dacetini/Attini) — специализированный охотник на коллембол.
+
+Размер: рабочие особи 1,5–1,9 мм; семьи малочисленные — одна матка и от 14 до 42 рабочих.
+Распространение: родом из Австралийского региона, но стал пантропическим — завезён человеческой торговлей почти на все материки (кроме Европы и Антарктиды): Австралия и Океания, Южная и Юго-Восточная Азия, Африка, Мадагаскар, Южная и Центральная Америка, юг США (Флорида); в Европе попадается случайно в оранжереях (Великобритания, Польша).
+Образ жизни: как и другие виды рода, охотится на мелких почвенных членистоногих, прежде всего коллембол; жвалы вытянутые, с двумя апикальными зубцами; гнёзда в почве.
+Систематика: описан в 1890 году итальянским энтомологом Карлом Эмери как Epitritus emmae и назван в честь Эммы Форель (жены Огюста Фореля); позже относился к родам Quadristruma (по признаку 4-члениковых антенн) и Smithistruma, с 1999 года (ревизия Болтона) — в составе Strumigenys; входит в видовую группу emmae (вместе с S. bibis, S. anchis, S. miniteras, S. pnyxia, S. sutrix).3 источника
+1
+
+### ru2
+История больших языковых моделей начинается с трансформера: в 2017 году статья "Attention Is All You Need" заменила последовательные рекуррентные сети механизмом внимания, обрабатывающим весь текст параллельно. Это сделало обучение на огромных корпусах практичным и открыло дорогу масштабированию.
+
+Первый этап, 2018–2020. GPT-1 со 117 млн параметров закрепила рецепт "предобучение плюс тонкая настройка", BERT показала силу двунаправленного внимания, а GPT-2 (1,5 млрд, 2019) — настолько связную генерацию, что полную версию побоялись выпускать. Рубежом стала GPT-3 (175 млрд, 2020): она решала новые задачи по нескольким примерам в промпте, без обновления весов. Этот феномен, in-context learning, и превратил языковую модель из инструмента для узких задач в универсальный продукт, а степенные законы масштабирования дали предсказуемый рецепт роста: больше параметров, данных и вычислений — выше качество.
+
+Второй этап — выравнивание и открытость. InstructGPT с RLHF (2022) научил модели следовать инструкциям и избегать вредных ответов, а запуск ChatGPT в ноябре 2022-го сделал LLM массовым явлением. Открытые веса LLaMA (2023), Mistral 7B и Mixtral вместе с приёмом LoRA (2021) удешевили локальный запуск и настройку под задачу силами сообщества.
+
+Третий этап — зрелость. GPT-4 (март 2023) добавила мультимодальность и более глубокие рассуждения; за ней пришли Gemini и Claude, в России — GigaChat и YandexGPT. Chinchilla (2022) уточнила пропорции: при фиксированном бюджете лучше меньшая модель на большем числе токенов, чем гигант на малом корпусе. Окна контекста выросли с 4 тысяч до сотен тысяч токенов, появились смеси экспертов и рассуждающие модели с длинными цепочками мыслей. Так за семь лет поле прошло путь от 117 млн параметров до систем, читающих текст, изображения и код.
+
+### ru3
+Китайская письменность устроена не как алфавит, где знак отвечает за звук, а как система знаков, каждый из которых передаёт значимую единицу — слог-слово или часть его смысла. Знак (её часто называют иероглифом) в большинстве случаев не "рисунок предмета", а комбинация стандартных черт, собранных по устойчивым правилам.
+
+Из чего состоит знак
+
+Базовые единицы — черты: линия, точка, горизонталь, вертикаль, откидная, крючок. Их ограниченный набор (несколько десятков видов) повторяется во всех знаках. Черты не несут самостоятельного смысла — они только материал, из которого собран знак, как штрихи в буквах.
+
+Второй уровень — компоненты (ключи и фонетики). Большинство знаков распадается на две части:
+
+смысловой компонент (ключ) — подсказывает тематику: знак из "группы воды" связан с жидкостью, из "группы дерева" — с растением или предметом из дерева;
+звуковой компонент (фонетик) — подсказывает примерное чтение: знак с тем же фонетиком читается похоже, часто совпадает с ним по звучанию.
+
+Так знак одновременно намекает и на значение, и на произношение. Это не точная инструкция: подсказка приблизительная, и чтение каждого конкретного знака приходится заучивать.
+
+Как знаки соотносятся со звучанием
+
+Один знак, как правило, равен одному слогу. В путунхуа слог — это согласная (или ноль согласной) плюс гласная с тоном. Письменность не записывает ни тоны, ни большинство различий между одинаково звучащими слогами: один и тот же знак читается одинаково, а разные знаки могут звучать совершенно одинаково — их различает только письменная форма.
+
+Произношение со временем меняется, а знак остаётся прежним, поэтому связь "знак — звук" непрозрачна: по знаку нельзя надёжно восстановить, как он звучит, если не знаешь его заранее. Зато связь "знак — значение" устойчива: читатель, не знающий устного языка данной местности, может понять текст, потому что смысл зашит в компоненте, а не в звучании.
+
+Как строится смысл
+
+Значения знаков не суммируются механически из черт. Смысл есть у знака целиком; у компонентов — только намёк. Многие знаки прошли путь от наглядного рисунка (человек, гора, вода) к стилизованной форме, где исходное изображение уже не читается. Другие знаки изначально составные: смысловой компонент + фонетик, и их значение не выводится из частей — его надо знать.
+
+Есть знаки, которые сами по себе не употребляются как слово, а служат только "звуковой оболочкой" в составе других. Есть знаки, чьё значение определяется только в паре с другим знаком: вместе они образуют слово из двух слогов, и смысл лежит в сочетании, а не в каждом знаке по отдельности. Односложные слова в современном тексте — меньшинство; большинство слов — из двух и более знаков.
+
+Порядок и направление
+
+Черты пишутся в строгом порядке: сначала горизонтальные, потом вертикальные, сначала левые, потом правые, сначала внешние, потом внутренние, и закрывающий элемент последним. Порядок черт — не украшение, а то, что делает почерк читаемым и позволяет писать быстро; по нему же знаки упорядочивают в словарях.
+
+Направление текста исторически — сверху вниз, столбцы справа налево; в современном употреблении — горизонтально слева направо, как в европейских языках. Оба варианта встречаются в одном пространстве (вывески, заголовки), и система знаков от направления не меняется.
+
+Как упорядочивают и ищут знаки
+
+Поскольку алфавита нет, для порядка используют ключи: каждому знаку приписан один смысловой компонент, и знаки группируют по нему. Внутри группы с одним ключом порядок идёт по числу черт. Второй распространённый способ — искать по произношению в латинской записи (пиньинь), где слог пишут буквами, а знак подставляют по его чтению. Это уже опора на звук, а не на форму.
+
+Что важно понимать
+Знак не "кодирует звук" и не "кодирует картинку" — он привязан к значимой единице языка, а чтение и наглядность вторичны и приблизительны.
+Один слог — один знак, но одно слово — чаще два знака и больше, поэтому письменность компактнее, чем кажется по числу знаков.
+Непрозрачность чтения — следствие того, что письменность старше современного произношения: знак "заморозил" древнее звучание, а устная речь ушла вперёд.
+Компонентная структура (смысл + звук) — то, что делает систему выучиваемой: полный набор знаков десятки тысяч, но повторяющихся компонентов — сотни, и их знание позволяет незнакомый знак хотя бы отнести к теме и примерному звучанию.
+
+Если нужно без латиницы и без любых знаков — скажите, обойдусь одними словами.
+
+### ru4
+Главное отличие — уровень, на котором строится изоляция. Виртуальная машина эмулирует целый компьютер: гипервизор раздаёт виртуальное железо, и каждая VM грузит собственную гостевую ОС со своим ядром. Docker-контейнер — это изолированный процесс (набор процессов), который работает на ядре хост-системы напрямую и своё ядро не несёт.3 источника
+
+Архитектура: два разных стека
+Виртуальная машина: железо → гипервизор (KVM, VMware ESXi, Hyper-V, VirtualBox) → гостевая ОС + её ядро → библиотеки → приложение. Каждая VM — полноценная копия ОС со своими системными службами, кешами и драйверами.3 источника
+Контейнер: железо → ОС хоста → контейнерный рантайм (Docker Engine) → контейнер. Изоляция делается механизмами ядра — namespaces (свои процессы, сеть, файловая система, пользователи) и cgroups (жёсткие лимиты CPU и памяти). Ни эмуляции железа, ни загрузки гостевой ОС нет.2 источника
+
+Из этого одного факта вырастают все остальные различия.
+
+Сравнение по параметрам
+Параметр	Виртуальная машина	Docker-контейнер
+Что изолирует	целую ОС со своим ядром	процессы; ядро общее с хостом
+Уровень	аппаратная виртуализация (гипервизор)	виртуализация на уровне ОС (namespaces + cgroups)
+Размер образа	гигабайты (полная гостевая ОС)	десятки–сотни мегабайт (только приложение и его зависимости)
+Время запуска	десятки секунд – минуты (загрузка ОС)	0,1–1 с, иногда миллисекунды3 источника
+Потребление памяти	от сотен МБ до десятков ГБ на экземпляр	от единиц до сотен МБ
+Накладные расходы	заметные (полная копия ОС, 10–15 % при высокой плотности)	почти нет — процесс работает в ядре хоста
+Изоляция и безопасность	сильная: компрометация одной VM не затрагивает соседей2 источника	слабее: общее ядро — уязвимость в ядре или побег из контейнера затрагивает хост2 источника
+Совместимость ОС	любая: Windows на Linux-хосте и наоборот2 источника	только то, что работает под ядром хоста: Linux-контейнер на Linux-хосте
+Плотность на одном хосте	десятки VM	сотни контейнеров
+Сеть	выделенное виртуальное железо, файрволл на уровне VM	свои сетевые интерфейсы и IP через namespaces, но настройка сложнее2 источника
+Что это даёт на практике
+
+Скорость и плотность. Контейнер не грузит ОС — он стартует процесс из образа поверх уже работающего ядра. Поэтому запуск за доли секунды и на одном хосте помещается в разы больше экземпляров. Это ключевое для CI/CD, авто-масштабирования под нагрузкой и микросервисов, где инстансы должны появляться и исчезать за секунды.2 источника
+
+Размер и переносимость. Образ контейнера — это только слои файловой системы с приложением и зависимостями (по Dockerfile, слои создают FROM, RUN, COPY, ADD), без копии ОС. Образ VM тащит полноценную систему с драйверами и привязан к типу гипервизора. Контейнер по стандарту OCI переносится между любыми средами с контейнерным рантаймом — с ноутбука разработчика в облачный кластер — и даёт одинаковое окружение везде ("у меня работает" перестаёт быть проблемой).3 источника
+
+Цена лёгкости — изоляция. Общее ядро означает, что контейнер не защищает так же, как VM: побег из контейнера или уязвимость в ядре хоста бьёт по всей машине. VM изолирует на уровне железа — сломанная гостевая ОС не трогает соседей. Ядро хоста при этом остаётся единой точкой отказа для всех контейнеров на нём.3 источника
+
+Совместимость. Контейнер не эмулирует железо, поэтому Windows-контейнер на Linux-хосте не запустится — только то, что совместимо с ядром хоста. VM запускает любую гостевую ОС. Отдельный практический момент: на Windows и macOS сам Docker работает внутри виртуальной машины с Linux — нативно контейнеры живут только на Linux-хосте.2 источника
+
+Когда что выбирать
+Контейнеры — упаковка отдельных приложений и микросервисов, одинаковое окружение от разработки до продакшена, быстрое горизонтальное масштабирование, высокая плотность на хосте, CI/CD и оркестрация (Kubernetes). Когда не нужна другая ОС и не запускается недоверенный код.3 источника
+Виртуальные машины — нужна другая ОС или ядро (Windows-сервис на Linux-сервере), жёсткая изоляция между арендаторами, запуск недоверенного кода, специфические драйверы и проброс устройств (GPU passthrough), legacy-системы, полная эмуляция аппаратной среды.3 источника
+
+На практике их не выбирают "вместо", а комбинируют: узлы Kubernetes — это виртуальные машины, внутри которых работают контейнеры. Для случаев, когда нужна лёгкость контейнера, но изоляция ближе к VM, существуют контейнеры с усиленной изоляцией — gVisor и Kata Containers (каждый контейнер в своей лёгкой VM).
+
+Один нюанс, который часто упускают: контейнер не даёт "свою ОС" — он делит ядро хоста, поэтому версия ядра и доступные системные вызовы у всех контейнеров одинаковые. Если приложению нужно другое ядро или модуль, который не загрузить в контейнер, — это задача для VM, а не для Docker.
+
+### ru5
+275,55 ₽.
+
+После подорожания на 67% цена стала 500 × 1,67 = 835 ₽ — процент берётся от исходных 500. Затем удешевление на 67% берётся уже от новой базы: 835 × 0,33 = 275,55 ₽. Итог не равен исходной цене, потому что "подешевел на 67%" снимает 67% от 835 (≈559,45 ₽), а не 67% от 500 — базы у двух процентов разные, и они не компенсируют друг друга.
+
+### ru6
+python
+Копировать
+def is_palindrome(s: str) -> bool:
+    """Проверяет, является ли строка палиндромом без учёта регистра и пробелов."""
+    # Приводим к нижнему регистру и убираем все пробельные символы
+    # (split() разбивает по любым пробелам: пробел, таб, перевод строки),
+    # затем склеиваем обратно в одну строку без них.
+    cleaned = ''.join(s.lower().split())
+
+    # Сравниваем строку с её обратной версией.
+    # Если они совпадают — читается одинаково в обе стороны.
+    return cleaned == cleaned[::-1]
+
+Пример: is_palindrome("А роза упала на лапу Азора") вернёт True — после приведения к регистру и удаления пробелов строка читается одинаково слева направо и справа налево. Пустая строка и строка из одних пробелов тоже считаются палиндромом (пустая строка равна своей обратной); если нужно иначе — добавьте проверку if not cleaned: return False.
+
+### ru7
+В 1887 году варшавский врач Людвик Заменгоф издал первый учебник эсперанто — Unua Libro — и подписался псевдонимом Doktoro Esperanto ("надеющийся доктор"), от которого язык позже и получил своё имя. В 1905 году во французском Булонь-сюр-Мер прошёл первый всемирный конгресс эсперантистов. На этом конгрессе приняли Fundamento de Esperanto — свод основных правил языка.
+
+### ru8
+Такого исторического события нет: ни "Стеклянной войны", ни войны 1342 года с таким названием в источниках не существует. Поиск по русскоязычным и переведённым энциклопедиям даёт только реальные конфликты 1342 года и вымышленные "стеклянные войны" из художественной литературы.
+
+Что реально происходило в 1342 году (и что, скорее всего, спутано с запросом):
+
+Война за бретонское наследство (1341–1364) — составная часть Столетней войны между домами Блуа и Монфора за герцогство Бретань. В 1342 году: осада Энбона (май–июнь), битва при Бресте (18 августа), битва при Морле (30 сентября), осады Ванна.3 источника
+1
+Калуннборгская война — в 1342 году шведы захватили Копенгагенский замок, 26 июня битва при Блидебро, в декабре попытки переговоров с Ганзой.
+Осада Альхесираса (1342–1344) — осада Гранадского эмирата кастильским королём Альфонсо XI; снята арагонским флотом в сентябре 1342 года.
+Гражданская война в Византии (1341–1347) — летом 1342 года Кантакузин осаждал Фессалонику, затем ушёл в Сербию.
+
+Откуда могло взяться слово "стеклянная":
+
+"Война Стеклянной фиалки" — вымышленный конфликт 1550 года по арагальдскому календарю из корейской новеллы "Мирная жизнь горничной, скрывающей свою силу"; к реальной истории отношения не имеет.
+"Стеклянные нити войны" — современная статья об оптоволоконных дронах, "Война в стеклянном доме" — статья МК 2005 года. Совпадения по слову, не по сути.
+
+Если вы встретили "Стеклянную войну 1342 года" в книге, игре или фильме — назовите произведение, и я подскажу, какой реальный конфликт за этим стоит или откуда взято название.
+
+### en1
+Strumigenys emmae is a species of ant — a tiny predatory soil ant in the subfamily Myrmicinae (tribe Attini, formerly Dacetini).2 источника
+1
+
+Key facts:
+
+Size and облик: workers are only 1.5–1.9 mm long, with elongated mandibles ending in two apical teeth, a two-segmented waist (petiole + postpetiole), a developed sting, and naked pupae (no cocoon).
+Diet: a specialised hunter of minute soil arthropods, above all springtails (Collembola).
+Origin and spread: native to the Australian region, it has become pantropical — spread by human trade to almost every continent except Europe and Antarctica. It lives in Australia/Oceania, Asia, Africa, Madagascar, South and Central America, and Florida; it has been accidentally introduced into European greenhouses (e.g. the UK and Poland).3 источника
+1
+Colonies: small, with one queen and roughly 14–42 workers.2 источника
+1
+History: described by Carlo Emery in 1890 (originally in the genus Epitritus), later moved to Quadristruma (Brown, 1949) and finally to Strumigenys (Bolton, 1999). The name honours Emma Forel.2 источника
+
+In short: not a pest of concern to people — being so small and slow-moving, it usually goes unnoticed — but a widely dispersed "tramp ant" that spread around the world through commerce.
+
+### en2
+Language models began as statistics. In the 1990s and 2000s, n-gram and Markov systems estimated a word's probability from its neighbours, powering speech recognition and translation but choking on long context and sparse data.
+
+The neural turn came in the 2010s. Word2vec (2013) mapped words to dense vectors; LSTMs and seq2seq nets learned longer dependencies; attention (2014-15) let a model look back at the inputs that mattered instead of compressing everything into one fixed state. The 2017 transformer, from Google's "Attention Is All You Need", dropped recurrence for self-attention, processing all tokens at once and training in parallel. That parallelism made scale possible.
+
+Scale then became the story. GPT-1 (2018, 117 million parameters) showed a decoder-only transformer pretrained on raw text could be fine-tuned for many tasks. BERT proved bidirectional encoders excel at understanding. GPT-2 (2019, 1.5 billion) generated eerily coherent text; GPT-3 (2020, 175 billion) revealed emergence — few-shot and in-context learning, where a task described in the prompt is solved without updating weights. One model stopped being a specialist tool and became a general interface.
+
+The next leap was alignment. InstructGPT (2022) added supervised fine-tuning on demonstrations, a reward model trained on human rankings, and reinforcement learning (RLHF): a 1.3-billion-parameter aligned model was preferred over a raw 175-billion one. ChatGPT (November 2022) wrapped this in a chat box and made LLMs a mass product. GPT-4 and peers added multimodality and longer context; open-weight models (Llama, Mistral) and small efficient models put capability on phones; reasoning models that think before answering pushed the frontier.
+
+Three forces drove the arc: architecture (attention), data (the web, then curated corpora), and compute, where scaling laws predicted quality from parameters, tokens, and FLOPs. Each jump came from combining scale with a training signal that rewarded general competence.
+
+### en3
+The Chinese writing system is logographic: each character stands for a chunk of meaning (a morpheme) paired with one syllable of sound, rather than for a single consonant or vowel the way an alphabet does. A literate reader knows several thousand of these units; a printed text is a sequence of them arranged left to right in rows, with no spaces between words.
+
+What a character is made of
+
+Most characters are not arbitrary pictures. They are built from reusable parts:
+
+Semantic component (often called a radical). This part carries a broad meaning hint. A character meaning "mother" will typically contain the component meaning "woman"; a character having to do with speech will contain the component for "words." There are a couple of hundred such components, and they double as the lookup keys in dictionaries.
+Phonetic component. This part hints at how the character is pronounced, by matching the sound of another, simpler character. It is a rough guide, not a rule: over centuries the pronunciations drifted, so a phonetic component now often points only approximately at the modern sound, and sometimes not at all.
+
+A smaller set of characters are pictographs drawn as simplified outlines of objects (sun, tree, horse) or simple ideographs expressing an idea directly (one, two, above, below). These are the oldest layer; the combined semantic-plus-phonetic type is the majority of everyday characters.
+
+How reading works
+
+Because the system records meaning units rather than sounds, the same written text can be read aloud in Mandarin, Cantonese, or any other Sinitic variety, even though the spoken syllables differ completely. Written Chinese functions across dialects the way numerals do: "3" is read differently in different languages but means the same thing.
+
+Two consequences follow:
+
+Homophones are a real problem. Mandarin has very few distinct syllables (roughly four hundred before tones), so many different characters share one pronunciation. Spoken language disambiguates by context and by compound words; writing disambiguates because each homophone has its own character. This is a main reason the script resists alphabetization.
+Words are usually compounds. A single character often cannot stand alone as a modern word; two or three characters combine into a compound whose meaning is not the sum of its parts. Readers parse the string of characters into these compounds, which is why word boundaries are not marked with spaces.
+Tones
+
+In Mandarin every syllable carries one of four tones (a few syllables are toneless), and the tone is part of the word. The writing system does not mark tone in the character itself; the reader supplies it from knowing the spoken word. Romanization systems (the standard one is called pinyin) write the syllable in Latin letters plus a tone mark, e.g. a syllable written ma with a flat, rising, dipping, or falling accent — four different words.
+
+How characters are written, in order
+
+Each character fits into an invisible square and is assembled from a fixed set of brush or pen strokes (horizontal lines, vertical lines, dots, hooks, and a few diagonals). Stroke order is not decorative: it is standardized, and it is what makes handwriting fast and what makes printed characters recognizable when handwritten. Dictionaries and lookup tools count the strokes and group by the radical, so "find the radical, then count the remaining strokes" is the classic way to look up an unknown character.
+
+Learning cost and the two standards
+
+The cost of the system is front-loaded: reading requires memorizing roughly three to four thousand characters for everyday literacy, and there is no way to sound out an unknown character reliably — you either know it or you look it up by its components. The payoff is the dialect-independence described above and very compact text.
+
+Two shapes of the same characters are in use:
+
+Simplified forms are the standard in mainland China: a mid-20th-century reform reduced the stroke count of the most common characters to make learning and writing faster.
+Traditional forms keep the older, more complex shapes and remain the standard in Taiwan, Hong Kong, and in much overseas and historical printing.
+
+The two are the same system with the same logic; only the shapes of many (not all) characters differ. A reader of one can usually puzzle out the other for simple text but not fluently.
+
+Romanization
+
+Because the characters do not encode pronunciation directly, a separate Latin-script system is used to write the sounds: pinyin, the standard for Mandarin. It spells each syllable with familiar letters plus a tone mark and is what you type on a keyboard. Input on phones and computers works by typing the pinyin and picking the right character from the homophone list the software offers — which is itself a demonstration of why the script needs the meaning-bearing units: the same keystrokes could produce several different characters, and the writer chooses the one that means the right thing.
+
+### en4
+A Docker container and a virtual machine both isolate workloads, but at different layers: a container shares the host kernel and virtualizes only the user space; a VM virtualizes the whole machine, running a separate guest OS on a hypervisor.
+
+Where the isolation sits
+Container — a process (or group of processes) on the host, wrapped in namespaces (pid, network, mount, user) and cgroups. It calls the host kernel directly; there is no guest kernel and no boot sequence.
+Virtual machine — a full emulated computer. A hypervisor (KVM, VMware ESXi, Hyper-V) allocates real CPU, memory and devices to a guest OS that boots, runs its own kernel and manages its own drivers.
+Practical consequences
+Parameter	Docker container	Virtual machine
+Kernel	Shared with the host; one kernel for all containers	Separate guest kernel per VM
+Image size	MBs — userland only (e.g. Alpine ~5 MB)	GBs — full OS plus packages
+Start time	~100 ms–1 s, fork of a process	Seconds to minutes — full OS boot
+Disk overhead	Layered FS (OverlayFS), shared layers	Full copy of guest block device per VM
+Density	Hundreds per host	Tens per host (memory/CPU bound)
+Isolation strength	Namespaces + seccomp + AppArmor — good, but kernel shared	Hardware-level — a guest crash or kernel panic cannot touch the host
+Portability	Image runs anywhere Docker does, byte-identical	Needs VM format conversion, hypervisor compatibility
+Hardware access	Mediated by host kernel; no direct driver use	Near-native; can pass through PCI devices, run its own drivers
+What this means in practice
+Containers are about packaging and density: ship the app and its userland once, run many copies, no OS per instance. This is why they suit microservices and CI pipelines — the unit of deployment is the image, not a machine.
+VMs are about isolation and ownership: each tenant gets its own kernel, so untrusted or kernel-heavy workloads (a different OS, a driver, a licensed appliance) belong in a VM. A container escape is a kernel exploit away; a VM escape is a hypervisor exploit away — a meaningfully higher bar.
+They stack, not compete: the common production layout is VMs as the trust boundary (one per tenant/node) with containers as the workload unit inside. Docker on a VM is normal, not a contradiction.
+
+One-line version for a decision: if you need reproducible, fast, dense application deployment and trust the host kernel — container. If you need a different OS, kernel-level isolation, or to hand a machine to someone you don't trust — VM.
+
+### en5
+275.55 rubles.
+
+The two percentages don't cancel out, because each one is taken from a different base:
+
+Up 67%: 500 × 1.67 = 835 rubles. The increase (175 rubles) is 67% of the original 500.
+Down 67%: 835 × 0.33 = 275.55 rubles. The decrease (559.45 rubles) is 67% of the new, larger 835 — a much bigger absolute cut than the earlier rise.
+
+As a single multiplier: 1.67 × 0.33 = 0.5511, so the final price is 500 × 0.5511 = 275.55 rubles — about 55% of the starting price, not 100%. A rise and a fall of the same percentage never return to the original value unless both are 0%, since the fall is applied to a larger base.
+
+### en6
+python
+Копировать
+def is_palindrome(s: str) -> bool:
+    """Check whether `s` is a palindrome, ignoring case and spaces."""
+    # 1. Normalise: lowercase everything and strip spaces.
+    cleaned = "".join(ch for ch in s.lower() if not ch.isspace())
+    # 2. Compare the cleaned string with its reverse.
+    #    [::-1] creates the reversed copy; equality means palindrome.
+    return cleaned == cleaned[::-1]
+
+Example: is_palindrome("А роза упала на лапу Азора") → True — after lowercasing and removing spaces the string reads the same backwards.
+
+If you also want to ignore punctuation (commas, quotes, etc.), replace the isspace filter with ch.isalnum(), which keeps only letters and digits.
+
+### en7
+In 1887, the Warsaw doctor Ludwik Zamenhof published the first Esperanto textbook, Unua Libro, signing it "Doktoro Esperanto" — "a doctor who hopes" — and that word went on to name the language itself. The first World Esperanto Congress was held in 1905 in Boulogne-sur-Mer, France. At that congress the Fundamento de Esperanto, a collection of the language's basic rules, was adopted.
+
+### en8
+There is no historical record of a "Glass War of 1342" — no such conflict appears in any chronicle, encyclopedia, or modern reference I can find. The name doesn't correspond to a real event, and it reads like a conflation or a fiction title.
+
+What was actually fought in and around 1342:7 источников
+1
+
+War of the Breton Succession (1341–1364), part of the Hundred Years' War — the events of 1342 specifically: the siege of Hennebont (May–June), the battle of Brest (18 August), the battle of Morlaix (30 September), and the four sieges of Vannes, with Edward III landing at Brest in October 1342. A "glass window" depiction of the battle of Auray exists, but that's 1364, not a "Glass War."
+Byzantine civil war (1341–1347) — the Zealot revolt in Thessalonica and Kantakouzenos's retreat to Serbia in 1342.
+Thuringian Counts' War — began 1342–1346 (first peace signed 14 December 1342).
+Kalundborg War (1341–1343), Rügen succession war (1340–1351), Trebizond civil war (1340–1349).
+
+Two other things the name might be pointing at, neither of them a 1342 war:
+
+"Стеклянная война" ("glass war") is the name of a modern Russian fictional novella, История одной войны by Tatyana Koroleva — a surreal story about a city that develops a phobia of glass and quietly "wars" against it. It's fiction, not medieval history.
+"Glass" is a material tier in the Elder Scrolls games (glass swords, axes, etc.) — one item entry happens to show the number 1342 as a damage/weight value, which is coincidence, not a war.2 источника
+
+If you encountered "Glass War of 1342" in a specific book, game, or video, tell me the context and I can identify what it's referring to.
+
+### eo1
+Strumigenys emmae estas specio de tre malgranda formiko el la genro Strumigenys (subfamilio Myrmicinae, tribo Attini — antaŭe en Dacetini).3 источника
+1
+
+Ĉefaj faktoj:
+
+Grando kaj aspekto: korpo 1,5–1,9 mm longa, flavece bruna; 4-segmentaj antenoj, malgrandaj okuloj, haroj sur kapo kaj korpo plejparte skvam- aŭ orbikloformaj.3 источника
+1
+Nutrado: specialiĝinta ĉasisto de malgrandaj grundaj artropodoj, unuavice de kolemboloj.2 источника
+1
+Nestoj: malgrandaj kolonioj — unu reĝino kaj 14–42 laboristinoj; nestumas en putriĝanta ligno, sub arboŝelo aŭ rekte en la grundo.2 источника
+1
+Disvastiĝo: devenas el la Aŭstralia regiono, fariĝis pantropika; kun homa komerco disvastiĝis preskaŭ sur ĉiuj kontinentoj (krom Eŭropo kaj Antarkto) — Aŭstralio kaj Oceanio, Azio, Afriko, Madagaskaro, Sud- kaj Centr-Ameriko, Usono (Florido); hazarde alportita ankaŭ en eŭropajn forcejojn (Britio, Pollando).3 источника
+1
+Historio: priskribita en 1890 de la itala entomologo Carlo Emery kaj nomita laŭ Emma Forel (Steinheil), edzino de la entomologo Auguste Forel; origine en la genro Epitritus, poste tra Quadristruma (Brown, 1949) ĝi estis movita en Strumigenys de Bolton (1999).2 источника
+1
+
+Do: ne "insekto" ĝenerale, sed specifa, tre eta kaj kaŝema mirmikina formiko, unu el la plej larĝe disvastiĝintaj specioj de la tribo Dacetini (preskaŭ mil specioj), malgraŭ sia malgrandeco.
+
+### eo2
+LLMs grew from a chain of ideas, each unlocking the next. Words first became vectors (word2vec, 2013), but context stayed narrow; recurrent networks learned sequences yet trained slowly and forgot distant words.
+
+The turning point was 2017: the Transformer replaced recurrence with self-attention, letting every token weigh every other directly, and the whole computation ran in parallel — so models could train on GPU clusters over internet-scale corpora.2 источника The 2018 recipe: pre-train a Transformer to predict masked or next tokens, then fine-tune. GPT-1 and BERT proved it; GPT-2 (2019) showed scale alone produced coherent long-form text.2 источника
+
+GPT-3 (2020), with 175 billion parameters, turned scale into capability: few-shot learning solved new tasks from a few prompt examples, no fine-tuning. Scaling laws (Kaplan et al., 2020) made this predictable — loss falls as a power law in model size, data and compute — turning a lucky observation into an engineering plan. Chinchilla (2022) corrected the recipe: smaller models on far more data often beat larger ones, shifting the field from a parameter race to data-rich training.2 источника
+
+The last step was alignment. Instruction tuning and reinforcement learning from human feedback (InstructGPT, then ChatGPT, November 2022) turned raw next-token predictors into assistants that follow instructions, refuse harm and hold a conversation — the moment LLMs reached a hundred million users. GPT-4 (2023) extended the pattern to multimodal input; open-weight models (LLaMA, Mistral) put strong models on laptops; reasoning models that think before answering (o1, 2024) moved progress from size to test-time compute.
+
+The arc runs from counting words to predicting tokens to following intentions — each stage a bet that more computation, better data and cleaner feedback would buy generality.
+
+### eo3
+The Chinese writing system is logographic: each written character stands for a unit of meaning (a morpheme) and, in almost every case, one spoken syllable at the same time. It is not an alphabet — no symbol stands for an individual consonant or vowel sound, so the script cannot spell a word it has never seen the way a letter-based script can.
+
+Characters are built from components, not letters
+
+A character is not a random picture. It is assembled from a small inventory of recurring building blocks, and two of them do most of the work:3 источника
+
+Radical (semantic component). One element of the character hints at its meaning category. A fixed set of these indexing components (roughly 214 in the traditional dictionary index, about 227 in modern lists) is used to look characters up in a dictionary, and the radical often is the meaning-bearing part.3 источника
+1
+ For example, characters for "river" and "sea" share the water radical (three dots on the left side), and characters for "forest" and "pine" share the tree radical.
+Phonetic component. The other element hints at how the character is pronounced. More than 90% of Chinese characters are phono-semantic compounds: one part supplies a rough sound, the other part supplies the meaning category. The sound hint is approximate — centuries of sound shifts mean the modern pronunciation often drifted away from the component's own reading, so the link is a clue, not a rule.2 источника
+
+Some characters are simpler: a few hundred are stylized pictures (a tree, a person, the sun) or direct ideograms. But the compound structure is the dominant mechanism, and it was already in use on the earliest oracle-bone inscriptions of the Shang dynasty.
+
+Meaning and sound are held separately
+
+A character is a sign with two faces — a meaning side and a sound side — and for a modern user the connection between them is often poorly motivated or not motivated at all.2 источника Two consequences follow:
+
+The script is largely independent of pronunciation. The same character is read with completely different sounds in Mandarin, Cantonese, and other varieties, and the same character set is borrowed into Japanese and Korean with native readings. The meaning travels; the sound does not.2 источника
+Homophones are everywhere. One spoken syllable can map to many different characters depending on meaning, and one character can carry several meanings, sometimes with different readings. Because a syllable is a coarse unit, spoken Chinese leans heavily on context and on two-character compounds — most words in modern Chinese are written with two or more characters.
+
+Pronunciation is not written inside the character. Learners and dictionaries use a separate Latin-script transcription (pinyin) with tone marks, because tone is part of the syllable: the same consonant-vowel sequence with a different tone is a different word. The syllable itself has a strict shape — an initial consonant (or nothing) plus a final, and only a few hundred distinct syllables exist before tones are counted.2 источника
+
+How a character is written
+
+The smallest unit of writing is the stroke — a single continuous line: horizontal, vertical, diagonal, dot, hook. There are over 30 distinct stroke types, and every character is a fixed arrangement of them.2 источника Characters are written in a set stroke order — generally top to bottom and left to right, horizontal strokes before vertical ones, the enclosing frame last — and the order is taught and drilled because it is what makes handwriting fast and the character recognizable.3 источника There is no cursive shortcut around it: the sequence of strokes is part of knowing the character.
+
+Scale and the two modern forms
+
+The system is large but finite. The biggest dictionaries list about 56,000 characters, most of them archaic or rare variants; knowing roughly 3,000 characters lets you read about 99% of the characters in newspapers and magazines, and literature or technical writing needs familiarity with around 6,000.2 источника
+
+There are two written standards in use:2 источника
+
+Traditional characters — the older forms, still standard in Hong Kong and Taiwan; more strokes, more complex structure.
+Simplified characters — introduced in the 1950s–1960s by the government of the People's Republic of China to raise literacy; most complex traditional forms were reduced to fewer strokes, often by simplifying the shared radical or component (the speech radical, for instance, collapses to a simpler left-hand form across many characters at once).3 источника
+
+The two systems are the same writing system: the same radicals and components, the same dictionary indexing, the same stroke-order logic. A reader who learns one can transfer the rules to the other, because the simplification was applied systematically to shared components, not to each character arbitrarily.2 источника
+
+One thing to keep in mind: because meaning, not sound, is what the character encodes, reading Chinese is not sounding out letters — it is recognizing a component structure (which radical, which phonetic hint, which stroke pattern) and matching it to a spoken syllable you already know. That is also why the script works across mutually unintelligible spoken varieties: it was never a record of one pronunciation in the first place.2 источника
+
+### eo4
+Docker-kontenero kaj virtuala maŝino (VM) ambaŭ izolas aplikaĵojn, sed ili faras tion sur malsamaj niveloj — kaj de tie venas ĉiuj praktikaj diferencoj.
+
+Arkitekturo: kie okazas la izolado
+Virtuala maŝino — la hipervizoro (VirtualBox, VMware, KVM) simulas tutan komputilon: propra kerno (kernel), propra operaciumo, propraj peliloj, virtuala aparataro. Sur unu gastiga maŝino rul'gas pluraj plenaj OS-instancoj.
+Kontenero — ne havas propran kernon. Ĝi kunhavas la kernon de la gastiga Linuxo kaj izolas nur la uzantospacon: procezojn, dosierujojn, reton, uzantojn (per cgroups kaj namespaces). Nur la aplikaĵo kaj ĝiaj bibliotekoj estas ene.
+
+Sekvo: kontenero estas procezo (aŭ aro da procezoj) en la gastiga sistemo, ne maŝino.
+
+Grando kaj starta tempo
+Eco	Kontenero	Virtuala maŝino
+Bildogrando	MB-oj (apliko + ĝiaj bibliotekoj)	GB-oj (tuta OS)
+Starto	sekundoj (lanĉi procezon)	minutoj (ŝargo de OS)
+Memoro	deko da MB ĝis kelkcent MB	GB-oj por propra kerno + OS
+Disko	tavoligita (overlay), koncernas nur ŝanĝojn	plena kopio de disko
+Izolado kaj sekureco
+VM: forta izolado — propra kerno; paneo aŭ atako ene de VM malfacile atingas la gastiganton aŭ aliajn VM-ojn. Tio estas ĝia ĉefa avantaĝo.
+Kontenero: malpli forta — ĉiuj konteneroj vokas la saman kernon. BREĈO en la kerno aŭ en la izolaj tavoloj (ekz. CVE en runc) povas atingi la gastiganton. Por publikaj servoj oni ofte metas kontenerojn en VM-on aŭ uzas gvidliniojn kiel --security-opt=no-new-privileges, senrajtan uzanton, read-only dosierosistemo.
+Portateco kaj konsekvenco
+Kontenero: la sama bildo rul'gas idente sur evoluilo, testilo kaj produkto — la OS de la gastiganto ne gravas (nur la kerno). Jen la praktika kaŭzo, kial oni elektas Docker-on.
+VM: portas sian propran OS, do "ĝi funkcias sur mia maŝino" malpli ofte okazas, sed la medio estas pli antaŭvidebla (plena OS ene).
+Kiam uzi kiun
+Kontenero: mikservoj, aplikaĵoj kun multaj rul'gaj kopioj, CI/CD, kiam oni bezonas rapide skali kaj la apliko ne bezonas propran kernon. Pli da denseco (pli da aplikaĵoj sur la sama feraĵo).
+VM: bezono de plena OS (ekz. rul'gigi Windows-on sur Linuxo, malnovaj distribuoj), strikta sekureca izolado inter ŝarĝoj, aŭ kiam la apliko bezonas kernan modulon aŭ specialan aparataron.
+
+Mallonge: VM izolas komputilojn (propran kernon); kontenero izolas aplikaĵojn (kunhavitan kernon). Pro tio kontenero estas pli malpeza kaj rapida, sed malpli forte izolita.
+
+Se vi havas konkretan kazon (ekz. "ĉu meti Postgres-on en konteneron aŭ VM-on?"), diru la detalojn — mi povas rekomendi laŭ la bezonoj.
+
+### eo5
+Nun ĝi kostas 275,55 rublojn.
+
+Kalkulo:
+
+Post la altigo je 67%: 500 × 1,67 = 835 rubloj (la bazo nun estas 835).
+Post la malaltigo je 67%: 835 × (1 − 0,67) = 835 × 0,33 = 275,55 rubloj.
+
+La rezulto ne revenas al 500, ĉar la du procentoj estas kalkulitaj de malsamaj bazoj: la unua 67% aldoniĝas de 500, la dua 67% forpreniĝas de la pli alta sumo 835. Tial la fina prezo estas malpli alta ol la komenca.
+
+### eo6
+python
+Копировать
+def is_palindrome(s: str) -> bool:
+    # Konverti al minuskloj por ignori majusklecon
+    s = s.lower()
+    # Forigi spacetojn el la signoĉeno
+    s = s.replace(" ", "")
+    # Kompari la ĉenon kun ĝia inversa formo
+    return s == s[::-1]
+
+La funkcio redonas True por palindromoj kiel "AbBa", "neven" aŭ "salas", kaj False por aliaj signoĉenoj. Se vi volas ignori ankaŭ interpunkcion (ekz. "Раз витязь, а зовёт — тёт зов"), anstataŭ replace uzu regularan esprimon: re.sub(r"[^a-z0-9]", "", s.lower()).
+
+### eo7
+En 1887 la varsovia kuracisto Ludoviko Zamenhof eldonis la unuan lernolibron de Esperanto (la Unua Libro) kaj subskribis ĝin per la pseŭdonimo Doktoro Esperanto — "doktoro, kiu esperas", kaj tiu vorto fariĝis la nomo de la lingvo. En 1905 en la franca urbo Boulogne-sur-Mer okazis la unua Universala Kongreso de Esperanto. Tie oni akceptis la Fundamenton de Esperanto, la kolekton de la bazaj reguloj de la lingvo.
+
+### eo8
+Mi ne trovas fidindan historian eventon nomatan **“Vitra Milito de 1342”**. En la kutima historia registro de 1342 ne ekzistas milito kun tiu nomo; temas probable pri fikcia, alternativa-historia aŭ loka/legendeca termino.
+
+Se vi celas fikcian universon (romanon, ludon, rolludon ktp.), bonvolu precizigi la fonton aŭ universon — tiam mi povas rakonti ĝin laŭ tiu kadro. Se vi celas realan 1342, la plej konataj eventoj estas ekzemple la Batalo de Morlaix en la Centjara Milito kaj la bizanca enlanda milito, sed neniu el ili estas nomata “Vitra Milito”.
+
+### tp1
+б) Ребёнок ест красный фрукт
+
+Разбор: jan lili — "маленький человек", т.е. ребёнок; li — разделитель подлежащего и сказуемого; moku e — "ест (что-то)"; kili — фрукт/овощ; loje — красный. Итого: ребёнок ест красный фрукт.
+
+### tp2
+а) Мой кот (зверь) спит на мебели
+
+Разбор: soweli mi — "мой зверь" (в токи пона нет отдельного слова "кот", поэтому зверь/животное), li — разделитель подлежащего и сказуемого, lape — "спит", lon — "на/в", supa — "мебель, стол, поверхность".
+
+### tp3
+в) Вчера я ходил в школу
+
+Разбор: tenpo suno pini — "прошлый день", т.е. вчера; la отделяет обстоятельство от предложения; mi tawa — "я шёл/ехал"; tomo sona — "дом знаний", т.е. школа. Остальные варианты не совпадают: в них другое время (завтра, сегодня, ночью) или другое место (дом, лес, книга).
+
+### tp4
+telo li lete.
+
+telo — вода (и любая жидкость), lete — холодный; частица li отделяет подлежащее от сказуемого, когда подлежащее не mi и не sina.
+
+### tp5
+mi olin e soweli mi.
+
+### tp6
+mi mute wile moku e pan.
+
+Разбор: mi mute — мы (множественное; в обычной речи хватает и просто mi), wile — хотеть/нуждаться, moku — есть/кушать (и еда вообще), e — маркер прямого дополнения, pan — хлеб (а также выпечка и зерновые продукты). Порядок слов строго SVO: подлежащее — wile moku (модальный глагол + смысловой глагол) — дополнение.
+
+Если контекст явно про "мы все / несколько человек", держи mi mute; в разговоре один на один чаще скажут просто mi wile moku e pan — "я/мы хотим хлеба", число по умолчанию не различается.

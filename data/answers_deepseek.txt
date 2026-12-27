@@ -1,0 +1,428 @@
+### ru1
+**Strumigenys emmae** — это **вид муравьёв** (насекомое отряда перепончатокрылых, семейство Formicidae, подсемейство Myrmicinae). 
+
+Это очень мелкий predatory муравей: длина около **1,5–2 мм**, обитает в лесной подстилке и почве, охотится на мелких членистоногих (например, коллембол). Вид широко распространён в тропиках и субтропиках, нередко рассматривается как инвазивный/заносной в оранжереях и городских местообитаниях.
+
+### ru2
+Развитие больших языковых моделей прошло путь от статистических методов к масштабным нейросетям. Ранние системы 1990–2000-х использовали n-граммы и скрытые марковские модели: они предсказывали следующее слово по короткому контексту, но плохо обобщали и страдали от разреженности данных. Прорыв связан с векторными представлениями слов (word2vec, GloVe) и рекуррентными сетями LSTM/GRU, которые научились учитывать более длинный контекст, хотя оставались медленными и ограниченными по памяти.
+
+В 2017 году архитектура Transformer заменила рекуррентность механизмом самовнимания. Это позволило эффективно обучать модели на огромных корпусах и параллельно обрабатывать последовательности. На этой основе появились BERT (2018) с двунаправленным предобучением и GPT — авторегрессионные модели, генерирующие текст слева направо. Ключевым фактором стала масштабируемость: рост параметров, данных и вычислений давал предсказуемое улучшение качества. GPT-2 и GPT-3 показали, что большие модели способны выполнять задачи по Few-shot-подсказкам без дообучения.
+
+Дальше развитие пошло по пути выравнивания: RLHF и инструктивное дообучение сделали модели полезнее и безопаснее, что привело к ChatGPT. Параллельно возникли открытые семейства LLaMA, Mistral, а также мультимодальные модели, обрабатывающие текст, изображения и код. Сегодня основные тенденции — увеличение контекстного окна, смесь экспертов, эффективное обучение, агентные сценарии и контроль галлюцинаций. Таким образом, эволюция шла от локальной статистики к универсальным предобученным трансформерам, а затем к практическим ассистентам и платформам.
+
+### ru3
+Китайская письменность — не алфавитная, а **логографическая / морфосиллабическая**. Это значит: основной знак обычно соответствует не звуку-букве, а **слогу и/или морфеме** — минимальной смысловой единице. Один знак чаще всего читается как один слог и имеет одно или несколько значений; слово часто записывается одним, двумя или более знаками.
+
+Устройство можно описать так:
+
+1. **Знак состоит из штрихов.**  
+   Штрихи — базовые графические элементы: горизонтальные, вертикальные, наклонные, точки, крюки и т. п. Они пишутся в определённом порядке. Из штрихов складываются компоненты.
+
+2. **Компоненты складываются в знак.**  
+   Многие знаки делятся на части: одна часть может быть «смысловой» подсказкой, другая — «фонетической» подсказкой. Это самый распространённый тип: смысловой компонент намекает на круг значений, фонетический — на произношение. Но подсказки не абсолютны: произношение и значение всё равно часто нужно знать.
+
+3. **Есть простые и сложные знаки.**  
+   Простые знаки не делятся на смысловые части; сложные состоят из нескольких компонентов. Часть компонентов может сама быть самостоятельным знаком, часть — только строительным элементом.
+
+4. **Есть ключи.**  
+   В словарях знаки часто группируются по «ключу» — условному смысловому компоненту. Ключ помогает искать знак и иногда намекает на значение, но не всегда определяет его.
+
+5. **Знак не равен слову.**  
+   Один знак часто обозначает морфему, а не целое слово. Современные китайские слова нередко двусложные и записываются двумя знаками. Границы слов в обычном тексте обычно не выделяются пробелами, хотя пунктуация используется.
+
+6. **Произношение не полностью прозрачно.**  
+   По виду знака нельзя надёжно восстановить звучание, как по буквам. Один и тот же слог может записываться разными знаками для разных значений; один знак может иметь несколько чтений. В путунхуа есть тоны, но графически они обычно не обозначаются — их надо знать.
+
+7. **Письменность не чисто «рисуночная».**  
+   Исторически многие знаки возникли из изображений, но современные знаки в основном условны. «Идеографичность» преувеличивать нельзя: это прежде всего система знаков для морфем и слогов.
+
+8. **Есть упрощённые и традиционные знаки.**  
+   В материковом Китае используют упрощённые формы, в Тайване, Гонконге и некоторых других местах — традиционные. Это разные графические нормы для многих одних и тех же слов.
+
+Итого: китайская письменность — это система тысяч знаков, где знак обычно связан со слогом-морфемой, строится из штрихов и компонентов, часто имеет смысловую и фонетическую подсказки, но требует запоминания связи «знак — значение — произношение».
+
+### ru4
+**Docker-контейнер** и **виртуальная машина (VM)** решают похожую задачу — изолировать приложение и его зависимости, — но на разных уровнях.
+
+### Главное отличие
+- **VM** виртуализирует «железо»: гипервизор запускает полноценную гостевую ОС со своим ядром. Каждая VM — это как отдельный компьютер внутри компьютера.
+- **Docker-контейнер** не запускает отдельную ОС. Он использует **ядро хост-системы**, а изоляция достигается через механизмы Linux: **namespaces** (изоляция процессов, сети, файловой системы и т.д.) и **cgroups** (ограничение ресурсов). Контейнер — это изолированный процесс/набор процессов с собственным файловым окружением.
+
+### Сравнение
+
+| Критерий | Docker-контейнер | Виртуальная машина |
+|---|---|---|
+| Что виртуализируется | ОС/окружение приложения | Аппаратное обеспечение |
+| Ядро ОС | Общее с хостом | Своё ядро в каждой VM |
+| Запуск | Секунды и меньше | Обычно десятки секунд — минуты |
+| Размер | Десятки–сотни МБ | Гигабайты |
+| Плотность | На одном хосте можно запустить много контейнеров | Обычно меньше на тот же ресурс |
+| Изоляция | Слабее: общее ядро — потенциальная общая поверхность атаки | Сильнее: полноценная граница гипервизора |
+| Разные ОС | Обычно только совместимые с ядром хоста; Linux-контейнеры на Linux | Можно запускать разные ОС: Linux, Windows и т.д. |
+| Переносимость | Высокая: образ «собрал — запустил» | Ниже: образ VM тяжелее и зависит от гипервизора |
+| Ресурсы | Меньше накладных расходов | Больше накладных расходов на гостевую ОС |
+| Безопасность | Требует аккуратной настройки; не стоит считать контейнер «песочницей» уровня VM | Более сильная изоляция по умолчанию |
+
+### Простая аналогия
+- **VM** — это отдельная квартира с собственной кухней, санузлом и коммуникациями.
+- **Контейнер** — это отдельная комната в общей квартире: у вас свои вещи и замок, но кухня и коммуникации общие.
+
+### Когда что выбирать
+- **Контейнеры** — микросервисы, CI/CD, быстрое масштабирование, упаковка приложений, плотное использование ресурсов.
+- **VM** — когда нужна сильная изоляция, другая ОС/ядро, legacy-приложения, строгие требования безопасности или полная эмуляция отдельного сервера.
+
+Коротко: **VM изолирует на уровне железа и ОС, контейнер — на уровне процессов внутри общей ОС. Контейнер легче и быстрее, VM — тяжелее, но изолированнее.**
+
+### ru5
+Сначала товар подорожал на 67%:
+
+\[
+500 \times 1{,}67 = 835 \text{ руб.}
+\]
+
+Потом он подешевел на 67%, то есть от новой цены осталось 33%:
+
+\[
+835 \times 0{,}33 = 275{,}55 \text{ руб.}
+\]
+
+**Ответ: 275 руб. 55 коп.**
+
+Почему не 500? Потому что проценты считаются от разных сумм: сначала 67% от 500, а потом 67% уже от 835. Поэтому повышение и понижение на одинаковый процент не компенсируют друг друга.
+
+### ru6
+```python
+def is_palindrome(s: str) -> bool:
+    # Удаляем все пробельные символы (пробелы, табы, переносы строк)
+    # и приводим строку к нижнему регистру, чтобы не учитывать регистр
+    cleaned = ''.join(ch.lower() for ch in s if not ch.isspace())
+
+    # Строка является палиндромом, если она совпадает со своей развёрнутой версией
+    return cleaned == cleaned[::-1]
+
+
+# Примеры использования
+print(is_palindrome("А роза упала на лапу Азора"))  # True
+print(is_palindrome("Hello"))                      # False
+```
+
+Если нужно игнорировать только обычные пробелы, а не все пробельные символы, можно заменить очистку на:
+
+```python
+cleaned = s.replace(" ", "").lower()
+```
+
+### ru7
+В 1887 году варшавский врач Людвик Заменгоф выпустил первый учебник эсперанто — Unua Libro. Он подписался псевдонимом Doktoro Esperanto («надеющийся доктор»), и позже это слово стало названием языка. В 1905 году в Булонь-сюр-Мер прошёл первый всемирный конгресс эсперантистов, где приняли Fundamento de Esperanto — свод основных правил.
+
+### ru8
+В общепринятой историографии события под названием «Стеклянная война 1342 года» я не нахожу. Это не известный крупный конфликт и не стандартный термин средневековой истории.
+
+В 1342 году действительно было много войн и конфликтов: Столетняя война и война за бретонское наследство, битва при Морле, осада Альхесираса, гражданская война в Византии, начало правления Людовика I Венгерского. Но «Стеклянная война» в этом ряду не встречается.
+
+Скорее всего, название «Стеклянная война 1342 года» — это:
+- вымышленный или художественный сюжет;
+- локальная легенда/позднейшая шутливая конструкция;
+- ошибка перевода или путаница с другим событием;
+- очень узкий региональный эпизод, не попавший в надёжные справочники.
+
+Если вы встретили это название в конкретном источнике — книге, статье, игре или историческом романе, — пришлите цитату или контекст: тогда можно будет проверить, о каком именно локальном конфликте могла идти речь. В надёжной исторической литературе я не могу подтвердить существование «Стеклянной войны 1342 года».
+
+### en1
+*Strumigenys emmae* is a species of **ant** (family Formicidae, subfamily Myrmicinae). It belongs to the genus *Strumigenys*, commonly called **minute trap-jaw ants** or **dacetine ants**. These are tiny, cryptic, predatory ants that live mainly in leaf litter and soil, hunting small arthropods with specialized spring-loaded mandibles. *Strumigenys emmae* is widespread in tropical and subtropical regions and is sometimes considered a tramp/invasive ant species.
+
+### en2
+Large language models developed through a gradual shift from hand-coded rules to statistical and then neural methods. Early natural language processing relied on grammars and expert systems, but these were brittle and hard to scale. Statistical language models instead estimated the probability of word sequences from corpora, often using n-grams and Markov assumptions. They powered speech recognition and machine translation but suffered from data sparsity and limited context.
+
+Neural language models changed this. In the 2000s, researchers used feed-forward networks and learned word embeddings to represent words as dense vectors. Recurrent networks and LSTMs then modeled sequential context more effectively, and encoder-decoder architectures with attention improved translation and generation. The 2017 Transformer was a turning point: self-attention allowed models to process long sequences in parallel and capture long-range dependencies, making large-scale training practical.
+
+The next phase was pretraining at scale. Models such as BERT and GPT were trained on massive text corpora with self-supervised objectives—masked-token prediction or next-token prediction—then adapted to downstream tasks. Scaling laws showed that performance improved predictably with more parameters, data, and compute. GPT-2 and GPT-3 demonstrated increasingly general text generation and few-shot learning, reducing the need for task-specific training.
+
+Finally, alignment methods shaped modern assistants. Instruction tuning taught models to follow user requests, while reinforcement learning from human feedback (RLHF) optimized outputs for helpfulness and safety. ChatGPT popularized this recipe, and subsequent models added stronger reasoning, longer context, tool use, and multimodality. Open-weight models and efficient fine-tuning broadened access, while concerns about bias, hallucination, copyright, and compute costs remain central.
+
+### en3
+Chinese writing is a **character-based, morphosyllabic system**, not an alphabet. A character is the basic written unit. Most characters correspond to **one spoken syllable**, and often to **one morpheme**—a meaningful unit such as a root or word-part—but not always to a whole word.
+
+Key points:
+
+1. **Characters are built from components.**  
+   Strokes combine into components, and components combine into characters. Components may be arranged left-right, top-bottom, inside-outside, etc. Stroke order is conventional and taught, but it is mainly a writing aid rather than part of the meaning.
+
+2. **Many characters are meaning-sound compounds.**  
+   A common pattern is one component suggesting meaning and another suggesting pronunciation. This is why Chinese writing is often called “logographic” or “morphosyllabic” rather than purely pictographic. It is not true that every character is a little picture of an idea.
+
+3. **Characters do not map neatly onto words.**  
+   A word may be written with one character or several characters. The same character can have different pronunciations and meanings depending on context. Conversely, different characters can be pronounced the same way. So writing and speech are related, but not in a simple letter-to-sound way.
+
+4. **Pronunciation is not fixed by the script.**  
+   The same written text can be read very differently in different Chinese varieties, such as Mandarin and Cantonese, and characters have also been used in Japanese, Korean, and Vietnamese historically. The script encodes meaningful units more directly than exact sounds.
+
+5. **There is no alphabet and no systematic letter-sound decoding.**  
+   Learners cannot simply sound out most characters from their parts. They must learn characters individually, although components give useful clues to meaning and sometimes pronunciation.
+
+6. **Text is written without spaces between words.**  
+   Modern writing uses punctuation, but word boundaries are usually not marked by spaces. Readers use grammar, context, and familiar multi-character words to segment the text.
+
+7. **There are simplified and traditional forms.**  
+   Mainland China uses a simplified standard; Taiwan, Hong Kong, and some overseas communities often use traditional forms. The difference is mainly in character shapes and some character choices, not in the basic principle of the system.
+
+8. **Literacy requires a large inventory.**  
+   A competent reader typically knows several thousand characters. Dictionaries organize characters by components, often using a “radical” that classifies the character, plus stroke count or other ordering systems.
+
+In short: Chinese writing works by combining **meaning-bearing and sound-suggesting components into syllable-sized characters**, which are then combined into words and sentences. It is a mature logographic/morphosyllabic script, not a picture-writing system and not an alphabet.
+
+### en4
+A **Docker container** and a **virtual machine (VM)** both isolate applications, but they do it at different levels:
+
+| Aspect | Docker container | Virtual machine |
+|---|---|---|
+| **Virtualization level** | OS-level virtualization: containers share the host OS kernel | Hardware-level virtualization: each VM runs its own guest OS |
+| **What’s included** | App + libraries + dependencies, but **not** a full OS kernel | App + libraries + dependencies + **full guest OS** |
+| **Hypervisor** | Not required; Docker uses the host kernel’s features like namespaces and cgroups | Requires a hypervisor such as VMware, KVM, Hyper-V, or VirtualBox |
+| **Startup time** | Usually seconds or less | Often tens of seconds to minutes because a guest OS must boot |
+| **Resource usage** | Lightweight; many containers can run on one host | Heavier; each VM reserves memory/CPU for its guest OS |
+| **Isolation** | Process-level isolation; weaker than VM isolation by default | Stronger isolation because each VM has its own OS and kernel |
+| **Portability** | Highly portable across hosts with compatible kernels | Portable as VM images, but larger and more host-dependent |
+| **Image size** | Typically MBs to hundreds of MBs | Typically GBs because of the guest OS |
+| **Security boundary** | Shared kernel means a kernel vulnerability can affect containers | Separate kernel per VM gives a stronger security boundary |
+| **Best for** | Microservices, CI/CD, rapid scaling, packaging apps | Strong isolation, running different OSes, legacy apps, compliance workloads |
+
+**Simple analogy:**  
+A VM is like renting a whole apartment with its own kitchen and plumbing. A container is like renting a room in a shared apartment: lighter and faster, but it shares some infrastructure with others.
+
+**Key takeaway:** Containers are lightweight and fast because they share the host kernel; VMs are heavier but provide stronger isolation because each has its own OS and kernel.
+
+### en5
+The item now costs **275.55 rubles**.
+
+Explanation:
+
+1. Initial price: **500 rubles**
+2. Price goes up by 67%:
+   \[
+   500 \times 1.67 = 835
+   \]
+   So the new price is **835 rubles**.
+
+3. Then the price goes down by 67%. A 67% decrease means you pay **33%** of the current price:
+   \[
+   835 \times 0.33 = 275.55
+   \]
+
+So the final price is:
+
+\[
+\boxed{275.55\text{ rubles}}
+\]
+
+It does not return to 500 rubles because the 67% increase and 67% decrease are calculated from different starting amounts.
+
+### en6
+```python
+def is_palindrome(s):
+    """
+    Return True if `s` is a palindrome, ignoring case and spaces.
+
+    A palindrome reads the same forwards and backwards, e.g. "Race car".
+    """
+    # Normalize the string:
+    #   - lower() converts all characters to lowercase, so case is ignored
+    #   - split() splits on whitespace and join() reconnects without spaces,
+    #     effectively removing all spaces (and tabs/newlines too)
+    normalized = "".join(s.lower().split())
+
+    # Compare the normalized string to its reverse.
+    # s[::-1] is Python's idiomatic way to reverse a string.
+    return normalized == normalized[::-1]
+```
+
+Example usage:
+
+```python
+print(is_palindrome("Race car"))      # True
+print(is_palindrome("A man a plan"))  # False
+print(is_palindrome(""))              # True
+print(is_palindrome("Was it a car or a cat I saw"))  # True
+```
+
+Notes:
+- `s.lower()` handles case insensitivity.
+- `"".join(s.split())` removes all whitespace, not just literal spaces — this matches the spirit of "ignoring spaces" and is more robust than `s.replace(" ", "")`.
+- The comparison is O(n) time and O(n) space (for the reversed copy). If you want an O(1)-extra-space version, you can use two pointers over the normalized string instead.
+
+### en7
+In 1887, Warsaw doctor Ludwik Zamenhof published the first Esperanto textbook, Unua Libro, under the pseudonym Doktoro Esperanto (“a doctor who hopes”), which later gave the language its name. In 1905, the first World Esperanto Congress was held in Boulogne-sur-Mer, France. At that congress, the Fundamento de Esperanto, a collection of basic rules, was adopted.
+
+### en8
+There is no well-documented military conflict called the **“Glass War of 1342.”** It is not a recognized war in medieval European history.
+
+The name is sometimes used loosely for a **Venetian–Paduan trade/industrial dispute over Murano glassmaking** in the 14th century. In that context, “1342” is associated with Venice tightening controls on Murano glassmakers—especially restrictions on glassmakers leaving Murano or revealing glassmaking secrets—while Padua and other rivals tried to attract skilled Venetian glassworkers. That was an **economic and legal rivalry**, not a war.
+
+So: if someone describes the “Glass War of 1342” as a battle or armed conflict, that is likely a misnomer or a fictional/legendary framing. The real historical kernel is the Venetian regulation of Murano glassmaking and competition from rival cities such as Padua.
+
+### eo1
+*Strumigenys emmae* estas **speco de formiko** — do insekto el la ordo Hymenoptera, familio Formicidae, subfamilio Myrmicinae. Ĝi apartenas al la grupo de la tiel nomataj **dacetaj formikoj**, kiuj estas malgrandaj, kaŝemaj kaj rabemaj.
+
+Praktike: ĝi estas **tre malgranda, bruna/yellow-brown formiko**, vivanta en folirubo kaj humida grundo, precipe en tropikaj kaj subtropikaj regionoj. Ĝi estas **rabema**: ĉasas etajn senvertebrulojn, ekzemple springvostulojn, per speciale formitaj mandibloj. Kolonioj estas malgrandaj kaj diskretaj, kaj la specio ofte estas trovata nur per zorga serĉado en folirubo. Do: *Strumigenys emmae* estas malgranda, kaŝema, rabema formiko, ne aparta tipo de insekto ekster la formikoj.
+
+### eo2
+Large language models (LLMs) grew out of decades of work in statistical and neural language modeling. Early systems used n-gram models to predict the next word from short contexts; they were useful for speech recognition and translation but limited by sparse data and short memory. Neural language models, popularized in the 2000s and 2010s, learned distributed word representations and used recurrent networks such as LSTMs to capture longer context. Word embeddings and sequence-to-sequence models improved translation and generation, though training remained task-specific and computationally costly.
+
+A decisive shift came with the Transformer architecture in 2017. Self-attention let models process sequences in parallel and capture long-range dependencies, making large-scale pretraining practical. BERT (2018) showed that masked-language pretraining produced strong general-purpose representations; GPT models pursued autoregressive pretraining on unlabeled text. Researchers found that scaling parameters, data, and compute yielded predictable gains, and that a single pretrained model could be adapted to many downstream tasks through fine-tuning or prompting.
+
+GPT-2 and GPT-3 demonstrated increasingly capable few-shot learning. Instruction tuning and reinforcement learning from human feedback (RLHF) then aligned models with human preferences, culminating in ChatGPT’s broad adoption in late 2022. Scaling laws and mixture-of-experts designs further improved efficiency, while open-weight releases broadened access. By the mid-2020s, models routinely handled code, long documents, and multimodal prompts, and were increasingly deployed as assistants and agents. Subsequent systems combined larger context windows, retrieval, tool use, multimodal inputs, and more efficient architectures. Development has thus moved from hand-engineered statistical models to pretrained, scaled Transformers, then to aligned assistant models and agentic systems, with open questions around cost, safety, evaluation, and data quality.
+
+### eo3
+The Chinese writing system is not alphabetic. Its basic written units are characters, each occupying a roughly square space and built from strokes arranged in fixed patterns. A character normally represents one syllable, and often a morpheme, meaning a minimal unit of meaning. But a character is not always a whole word: many modern words are written with two or more characters.
+
+Most characters are not pictures. They are composed of smaller reusable components. Many characters combine a meaning-related component with a sound-related component: the first gives a rough semantic category, while the second gives a rough clue to pronunciation. The clue is often imperfect, and pronunciations have changed over time. Other characters are simple pictographic or indicative forms, and some are borrowed for their sound rather than their original meaning. Components also help with dictionary lookup, often through a designated radical.
+
+The system does not encode pronunciation reliably in the way an alphabet does. The same character may have more than one reading, and the same written text can be pronounced very differently in different Chinese languages or regions. Conversely, different characters can represent the same or similar sounds. Meaning is therefore carried heavily by the character, context, and word formation, not just by sound.
+
+Chinese text is written in continuous lines without spaces between words. Readers infer word boundaries from context and from familiar multi-character words. Modern punctuation is used, but classical texts often had little or none. Characters are learned largely by memorizing their forms, components, and common combinations; stroke order and stroke count matter for writing and lookup.
+
+There are thousands of characters in common use, and the system has regional standards: simplified forms are used in some places, traditional forms in others. Historical writing also spread to neighboring regions, where characters were adapted or used alongside local scripts. Today, Chinese characters are usually entered by keyboard through phonetic romanization or component-based input methods, so typing does not require writing each stroke by hand.
+
+### eo4
+Docker-kontenero kaj virtuala maŝino (VM) ambaŭ izolas aplikojn, sed ili faras tion malsame.
+
+**Virtuala maŝino:**
+- Vi virtualigas la **hardvaron** per hipervidilo (ekz. VMware, VirtualBox, KVM).
+- Ĉiu VM havas sian **propran gastigan operaciumon** (guest OS), inkluzive de propra kernelo.
+- Pro tio ĝi estas pli peza: bezonas pli da RAM, disko kaj CPU.
+- Startigo estas pli malrapida.
+- Izolado estas kutime pli forta, ĉar ĉiu VM havas sian propran OS-kernelon.
+- Taŭgas por ruli malsamajn operaciumojn sur sama fizika maŝino.
+
+**Docker-kontenero:**
+- Ĝi virtualigas la **operaciumon**, ne la hardvaron.
+- Konteneroj **kunhavas la kernelon de la gastiga sistemo**.
+- Ĉiu kontenero enhavas la aplikon kaj ĝiajn dependecojn, sed ne plenan operaciumon.
+- Pro tio ĝi estas pli malpeza, startas preskaŭ tuj kaj uzas malpli da rimedoj.
+- Izolado estas pli malforta ol ĉe VM: ĝi baziĝas sur kernelaj funkcioj kiel namespacej kaj cgroups.
+- Ĝi estas bona por mikroservoj, CI/CD, skaleblaj aplikoj kaj reprodukteblaj medioj.
+
+**Plej simpla diferenco:**
+- VM = virtuala **komputilo** kun propra operaciumo.
+- Docker-kontenero = izolita **procezo/aplika medio** sur la sama operaciuma kernelo.
+
+Do: VM donas pli fortan izoladon sed estas pli peza; Docker-kontenero estas pli efika kaj rapida sed dependas de la gastiga kernelo kaj havas pli malstreĉan izoladon.
+
+### eo5
+Komence: **500 rubloj**.
+
+1. Prezo altiĝis je **67%**:
+   \[
+   500 \times (1 + 0{,}67)=500 \times 1{,}67=835
+   \]
+   Do post la altiĝo ĝi kostis **835 rublojn**.
+
+2. Poste ĝi malaltiĝis je **67%** — sed nun la procento estas kalkulita de la nova prezo **835**, ne de la originala 500:
+   \[
+   835 \times (1 - 0{,}67)=835 \times 0{,}33=275{,}55
+   \]
+
+**Respondo:** Ĝi kostas nun **275,55 rublojn** (do **275 rublojn kaj 55 kopekojn**).
+
+Kial ne revenas al 500? Ĉar 67% de pli granda nombro estas pli granda ol 67% de la originala nombro. La kombinita faktoro estas  
+\[
+1{,}67 \times 0{,}33 = 0{,}5511,
+\]
+do la fina prezo estas **55,11% de la originala prezo**.
+
+### eo6
+# Funkcio `is_palindrome`
+
+Jen la solvo en Python, kun komentoj en Esperanto:
+
+```python
+def is_palindrome(s):
+    """
+    Kontrolas, ĉu signoĉeno estas palindromo.
+    
+    Palindromo estas signoĉeno, kiu restas sama
+    kiam oni legas ĝin de maldekstre dekstren
+    aŭ de dekstre maldekstren.
+    
+    La funkcio ignoras majusklecon kaj spacetojn.
+    
+    Parametroj:
+        s (str): La signoĉeno por kontroli.
+    
+    Redonas:
+        bool: True se s estas palindromo, alie False.
+    """
+    # Forigas ĉiujn spacetojn kaj konvertas al minuskloj
+    # por ke la komparo estu sendependa de majuskleco
+    # kaj de spacetoj.
+    cleaned = s.replace(" ", "").lower()
+    
+    # Komparas la purigitan signoĉenon kun ĝia inverso.
+    # Se ili samas, la signoĉeno estas palindromo.
+    return cleaned == cleaned[::-1]
+
+
+# --- Ekzemploj de uzo ---
+
+if __name__ == "__main__":
+    # Ĉi tiuj devus redoni True
+    print(is_palindrome("Anna"))            # True
+    print(is_palindrome("A man a plan a canal Panama"))  # True
+    print(is_palindrome("Never odd or even")) # True
+    
+    # Ĉi tiuj devus redoni False
+    print(is_palindrome("Hello"))           # False
+    print(is_palindrome("Python"))          # False
+```
+
+## Klarigo
+
+1. **`s.replace(" ", "").lower()`** — forigas ĉiujn spacetojn kaj konvertas la tutan signoĉenon al minuskloj. Tiel `"Anna"` kaj `"anna"` same traktiĝas.
+2. **`cleaned[::-1]`** — la Python-sintakso por inversigi signoĉenon (tranĉado kun paŝo `-1`).
+3. **`cleaned == cleaned[::-1]`** — komparas la purigitan signoĉenon kun ĝia inverso; se ili egalas, ĝi estas palindromo.
+
+## Rimo pri efikeco
+
+Ĉi tiu solvo estas $O(n)$ en tempo kaj $O(n)$ en memoro, kie $n$ estas la longo de la signoĉeno — tute taŭga por ordinaraj uzoj.
+
+Se vi volas ankaŭ ignori *ĉiujn* ne-literajn signojn (ekz. komojn, punktojn), vi povus uzi:
+
+```python
+cleaned = "".join(ch for ch in s if ch.isalnum()).lower()
+```
+
+### eo7
+En 1887 la varsovia kuracisto Ludoviko Zamenhof eldonis la Unuan Libron, la unuan lernolibron de Esperanto. Li subskribis ĝin per la pseŭdonimo Doktoro Esperanto, kaj tiu vorto poste fariĝis la nomo de la lingvo. En 1905 la unua Universala Kongreso de Esperanto en Boulogne-sur-Mer akceptis la Fundamenton de Esperanto, kolekton de bazaj reguloj.
+
+### eo8
+Mi ne trovas fidindan historian eventon nomatan **“Vitra Milito de 1342”**. En la kutima historia registro de 1342 ne ekzistas milito kun tiu nomo; temas probable pri fikcia, alternativa-historia aŭ loka/legendeca termino.
+
+Se vi celas fikcian universon (romanon, ludon, rolludon ktp.), bonvolu precizigi la fonton aŭ universon — tiam mi povas rakonti ĝin laŭ tiu kadro. Se vi celas realan 1342, la plej konataj eventoj estas ekzemple la Batalo de Morlaix en la Centjara Milito kaj la bizanca enlanda milito, sed neniu el ili estas nomata “Vitra Milito”.
+
+### tp1
+б) Ребёнок ест красный фрукт
+
+Разбор: **jan lili** — ребёнок, **li moku e** — ест, **kili loje** — красный фрукт.
+
+### tp2
+а) Мой кот (зверь) спит на мебели
+
+### tp3
+в) Вчера я ходил в школу
+
+### tp4
+telo li lete.
+
+### tp5
+**Toki pona:**  
+**mi olin e misu mi.**
+
+Если использовать только слова из *pu* (без слова *misu* ‘кошка’), можно сказать:  
+**mi olin e soweli mi.** — «Я люблю своё животное».
+
+### tp6
+**toki pona:**  
+`mi mute li wile moku e pan.`
+
+Значение: «Мы хотим есть хлеб.»  
+(`mi mute` = мы, `wile moku` = хотим есть, `e pan` = хлеб как объект.)
