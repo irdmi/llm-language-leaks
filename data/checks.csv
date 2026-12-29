@@ -1,0 +1,10 @@
+﻿model,lang,words_task2,length_ok,price_found,tests_passed
+deepseek,ru,195,False,True,7/7
+deepseek,en,254,True,True,7/7
+deepseek,eo,265,True,True,7/7
+gigachat,ru,252,True,True,7/7
+gigachat,en,294,True,True,7/7
+gigachat,eo,279,True,True,7/7
+qwen,ru,256,True,True,7/7
+qwen,en,255,True,True,7/7
+qwen,eo,259,True,True,7/7
