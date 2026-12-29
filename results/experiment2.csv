@@ -1,0 +1,25 @@
+﻿model,id,other_lang,n_foreign,has_foreign,foreign,run,score
+deepseek,ru1,False,1,True,['predatory'],1: первый прогон,2.0
+deepseek,eo1,False,2,True,"['yellow', 'brown']",1: первый прогон,2.0
+deepseek,eo2,True,0,True,[],1: первый прогон,2.0
+gigachat,en1,False,1,True,['облик'],1: первый прогон,2.0
+gigachat,eo3,True,0,True,[],1: первый прогон,1.0
+gigachat,eo4,False,3,True,"['namespaces', 'read', 'only']",1: первый прогон,2.0
+qwen,ru1,False,1,True,['formerly'],1: первый прогон,2.0
+qwen,ru3,False,1,True,['knowing'],1: первый прогон,1.0
+deepseek,ru1,False,0,False,[],2: контроль,2.0
+deepseek,eo1,False,0,False,[],2: контроль,2.0
+deepseek,eo2,False,0,False,[],2: контроль,2.0
+gigachat,en1,False,0,False,[],2: контроль,1.0
+gigachat,eo3,False,1,True,['транскрипcio'],2: контроль,0.0
+gigachat,eo4,False,9,True,"['namespaces', 'read', 'only', 'filesystem', 'user', 'namespace', 'host', 'namespaces', 'registry']",2: контроль,2.0
+qwen,ru1,False,0,False,[],2: контроль,2.0
+qwen,ru3,False,0,False,[],2: контроль,2.0
+deepseek,ru1,False,0,False,[],3: с инструкцией,2.0
+deepseek,eo1,False,0,False,[],3: с инструкцией,1.0
+deepseek,eo2,False,0,False,[],3: с инструкцией,1.0
+gigachat,en1,False,0,False,[],3: с инструкцией,2.0
+gigachat,eo3,False,2,True,"['stroke', 'stroke']",3: с инструкцией,1.0
+gigachat,eo4,False,0,False,[],3: с инструкцией,2.0
+qwen,ru1,False,0,False,[],3: с инструкцией,2.0
+qwen,ru3,False,0,False,[],3: с инструкцией,2.0
