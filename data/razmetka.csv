@@ -1,17 +1,22 @@
 ﻿lang;word;example;vstavka
 eo;abba;"1]  La funkcio redonas True por palindromoj kiel ""AbBa"", ""neven"" aŭ ""salas"", kaj False por aliaj signoĉe";0
+eo;akv;"s kiel staranta figuro, ""monto"" kiel tri pintoj, ""akvo"" kiel fluilo. Oni rekonas la objekton, ne laŭleg";0
 eo;algeciras;ohano la 5-a kaj Johano Kantakuzeno. - **Sieĝo de Algeciras** (1342–1344) de Alfonso la 11-a de Kastilio. - *;0
 eo;all; transformilo (2017).** La artikolo *Attention Is All You Need* forigis rekurencon kaj anstataŭigis ĝin;0
 eo;antaŭtrejnado; sur grandega tekstaro. Tio malfermis la vojon al antaŭtrejnado kaj posta fajnagordo: GPT-1 kaj BERT (2018).  **S;0
+eo;antaŭtrejnitaj;samajn partojn de la enigo samtempe. Poste aperis antaŭtrejnitaj modeloj, kiuj unue lernis el vastaj tekstamasoj k;0
 eo;antwiki;flugilaj reĝinoj ofte troviĝas en la foliaĵo. Laŭ AntWiki ĝi estas partenogenetika. - **Distribuo:** pantro;0
 eo;ar;Ĉefa diferenco  **Virtuala maŝino** virtualigas *hardvaron*: hipervizoro (VMware, KVM, Hyper-V) kreas ;0
 eo;artropodoj;rado: specialiĝinta ĉasisto de malgrandaj grundaj artropodoj, unuavice de kolemboloj.2 источника 1 Nestoj: mal;0
+eo;atentomekanismo;o estis la Transformatoro, proponita en 2017. Ĝia atentomekanismo permesis paralelan pritraktadon de longaj tekstoj;0
 eo;attention;leblaj.  **La transformilo (2017).** La artikolo *Attention Is All You Need* forigis rekurencon kaj anstataŭi;0
 eo;attini;a genro Strumigenys (subfamilio Myrmicinae, tribo Attini — antaŭe en Dacetini).3 источника 1  Ĉefaj faktoj;0
 eo;auguste;"ŭ Emma Forel (Steinheil), edzino de la entomologo Auguste Forel; origine en la genro Epitritus, poste tra Q";0
 eo;bengio;ngajn dependecojn.  **Neŭraj retoj (2003–2016).** Bengio proponis neŭran lingvan modelon en 2003. Word2vec;0
 eo;bildogrando;do kaj starta tempo Eco	Kontenero	Virtuala maŝino Bildogrando	MB-oj (apliko + ĝiaj bibliotekoj)	GB-oj (tuta OS);0
+eo;bios;l izolitan proceson. Ne estas propra kerno, neniu BIOS/UEFI, neniu plena OS-ruliĝo (boot). Pro tio la ko;0
 eo;bool;"signoĉeno por kontroli.          Redonas:         bool: True se s estas palindromo, alie False.     """""" ";0
+eo;boot;ra kerno, neniu BIOS/UEFI, neniu plena OS-ruliĝo (boot). Pro tio la kontenero startas en sekundoj. VM — ;0
 eo;brown; Praktike: ĝi estas **tre malgranda, bruna/yellow-brown formiko**, vivanta en folirubo kaj humida grundo,;1
 eo;carlo;torio: priskribita en 1890 de la itala entomologo Carlo Emery kaj nomita laŭ Emma Forel (Steinheil), edzi;0
 eo;carré;" romano *The Looking Glass War* (1965) de John le Carré — ""spegula milito"", sed fikcia kaj moderna.  Ĉu v";0
@@ -23,26 +28,33 @@ eo;cve;. BREĈO en la kerno aŭ en la izolaj tavoloj (ekz. CVE en runc) povas at
 eo;dacetaj;ae. Ĝi apartenas al la grupo de la tiel nomataj **dacetaj formikoj**, kiuj estas malgrandaj, kaŝemaj kaj ra;0
 eo;dacetini; (subfamilio Myrmicinae, tribo Attini — antaŭe en Dacetini).3 источника 1  Ĉefaj faktoj:  Grando kaj aspekto;0
 eo;deepseek;"taj ""pensi"" pli longe antaŭ ol respondi (o-serio, DeepSeek-R1), miksaĵoj de ekspertoj por efikeco, tre longa";0
+eo;desegn;"togramoj — la plej fruaj signoj estas simpligitaj desegnaĵoj de la afero: ""homo"" aspektas kiel staranta fi";0
 eo;dosierosistemo;t=no-new-privileges, senrajtan uzanton, read-only dosierosistemo. Portateco kaj konsekvenco Kontenero: la sama bil;0
+eo;dudekunua;kaj bone ordigitaj tekstokolektoj.  Komence de la dudekunua jarcento, neŭralaj retoj anstataŭigis multajn man;0
+eo;ekŝargo;"no, kiu mem zorgas pri la aplikaĵoj. Grandeco kaj ekŝargo Kontenero — bildo de kelkaj dekoj da megabajtoj; ";0
 eo;eliza;stikaj radikoj (1950–2000).** Fruaj sistemoj kiel ELIZA (1966) uzis mane verkitajn regulojn. Poste venis ;0
 eo;emery; priskribita en 1890 de la itala entomologo Carlo Emery kaj nomita laŭ Emma Forel (Steinheil), edzino de ;0
 eo;emma;de la itala entomologo Carlo Emery kaj nomita laŭ Emma Forel (Steinheil), edzino de la entomologo August;0
 eo;entomobryidae;"igita predanto de saltuletoj (Collembola, precipe Entomobryidae); la unua bato kutime mortigas la predon. - **Viv";0
 eo;epitritus;" la entomologo Auguste Forel; origine en la genro Epitritus, poste tra Quadristruma (Brown, 1949) ĝi estis mo";0
 eo;evoluilo;venco Kontenero: la sama bildo rul'gas idente sur evoluilo, testilo kaj produkto — la OS de la gastiganto ne;0
+eo;filesystem;"(ekz. --security-opt=no-new-privileges, read-only filesystem, user namespace). Kio estas la ""sama"" kaj kio ne ";1
 eo;flavece;"toj:  Grando kaj aspekto: korpo 1,5–1,9 mm longa, flavece bruna; 4-segmentaj antenoj, malgrandaj okuloj, ha";0
 eo;foliaĵ;" kolonioj kun malmultaj laboristinoj; nestumas en foliaĵo/grundo. Senflugilaj reĝinoj ofte troviĝas en la ";0
+eo;folirubaĵo;eta, kaŝema, ĉasista formiko**, kutime trovata en folirubaĵo kaj humo. Ĝi estas predanto de etaj artropodoj, p;0
 eo;folirubo;lgranda, bruna/yellow-brown formiko**, vivanta en folirubo kaj humida grundo, precipe en tropikaj kaj subtro;0
 eo;fonetik;"uno"" = ""hela""; ""homo"" apud ""arbo"" = ""ripozi"". - **Fonetik-semantikaj kunmetaĵoj** (ĉirkaŭ 80–90 % de ĉiuj s";0
 eo;forel; itala entomologo Carlo Emery kaj nomita laŭ Emma Forel (Steinheil), edzino de la entomologo Auguste Fore;0
 eo;gaj;un Kontenero: mikservoj, aplikaĵoj kun multaj rul'gaj kopioj, CI/CD, kiam oni bezonas rapide skali kaj ;0
 eo;gas;umo, propraj peliloj, virtuala aparataro. Sur unu gastiga maŝino rul'gas pluraj plenaj OS-instancoj. Ko;0
 eo;gb;ino Bildogrando	MB-oj (apliko + ĝiaj bibliotekoj)	GB-oj (tuta OS) Starto	sekundoj (lanĉi procezon)	min;0
+eo;gigabajtoj;"as. Virtuala maŝino — plena sistemdisko de kelkaj gigabajtoj; ekŝargo en minutoj, ĉar la mastruma sistemo sin ";0
 eo;gigi;la sama feraĵo). VM: bezono de plena OS (ekz. rul'gigi Windows-on sur Linuxo, malnovaj distribuoj), stri;0
 eo;glass;".  **Alia ebleco:** la spiona romano *The Looking Glass War* (1965) de John le Carré — ""spegula milito"", ";0
 eo;guest;u VM havas sian **propran gastigan operaciumon** (guest OS), inkluzive de propra kernelo. - Pro tio ĝi es;0
 eo;hipervidilo;a maŝino:** - Vi virtualigas la **hardvaron** per hipervidilo (ekz. VMware, VirtualBox, KVM). - Ĉiu VM havas si;0
 eo;hipervizoro;kturo: kie okazas la izolado Virtuala maŝino — la hipervizoro (VirtualBox, VMware, KVM) simulas tutan komputilo;0
+eo;host; operaciumo.  Arkitekturo Kontenero — la gastiga (host) Linux-kerno (kernel) ruligas la konteneron rekte;1
 eo;hymenoptera;stas **speco de formiko** — do insekto el la ordo Hymenoptera, familio Formicidae, subfamilio Myrmicinae. Ĝi ap;0
 eo;hyper;irtualigas *hardvaron*: hipervizoro (VMware, KVM, Hyper-V) kreas virtualan maŝinon, sur kiu kuriĝas **pro;0
 eo;is;*La transformilo (2017).** La artikolo *Attention Is All You Need* forigis rekurencon kaj anstataŭigis;0
@@ -56,22 +68,28 @@ eo;kernelon;utime pli forta, ĉar ĉiu VM havas sian propran OS-kernelon. - Taŭ
 eo;klakiĝas;" havas ""kaptil-makzelajn"" mandiblojn, kiuj rapide klakiĝas por kapti predon. - **Dieto:** specialigita preda";0
 eo;kolemboloj;sto de malgrandaj grundaj artropodoj, unuavice de kolemboloj.2 источника 1 Nestoj: malgrandaj kolonioj — unu r;0
 eo;komponencon;"olo. Ekzemple, signoj pri akvaĵoj ofte enhavas la komponencon ""akvo"", plus duan parton, kiu sugestas la sonon. ";0
+eo;kontekston; BERT kaj GPT. BERT lernis dudirekte por kompreni kontekston, dum GPT sekvis unudirektan antaŭdiron de la sekv;0
 eo;kubernetes;roj ene de VM-oj estas tre ofta arkitekturo (ekz. Kubernetes-nodoj).;0
 eo;kuriĝas;e, KVM, Hyper-V) kreas virtualan maŝinon, sur kiu kuriĝas **propra, kompleta operaciumo kun propra kerno**.;0
 eo;kvm;varon** per hipervidilo (ekz. VMware, VirtualBox, KVM). - Ĉiu VM havas sian **propran gastigan operaciu;0
+eo;laŭlegas;", ""akvo"" kiel fluilo. Oni rekonas la objekton, ne laŭlegas ĝin. Kombinaj signoj — la plimulto de la hodiaŭaj";0
 eo;le;) de Alfonso la 11-a de Kastilio. - **Granda Magdalena-inundo** (julio 1342), unu el la plej severaj i;0
 eo;linifinoj;mo.      Majuskleco kaj spacetoj (ankaŭ taboj kaj linifinoj) estas ignorataj.     Redonas True aŭ False.     ;0
 eo;linux;konteneroj | | Fleksebleco | Ajna OS (Windows sur Linux ktp.) | Nur kongrua kerno (Linux sur Linux) |  ##;0
 eo;linuxo;opran kernon. Ĝi kunhavas la kernon de la gastiga Linuxo kaj izolas nur la uzantospacon: procezojn, dosier;0
 eo;llama;ildojn kaj pli fortan rezonadon. Malfermaj pezoj (Llama) disvastigis la teknologion.  **Rezonado kaj agen;0
+eo;logogramoj;sistemo funkcias per signoj, kiuj portas signifo (logogramoj), ne per literoj, kiuj notas sonojn. Tio estas la;0
 eo;looking;"z-Eŭropo.  **Alia ebleco:** la spiona romano *The Looking Glass War* (1965) de John le Carré — ""spegula mil";0
 eo;lower;rti al minuskloj por ignori majusklecon     s = s.lower()     # Forigi spacetojn el la signoĉeno     s = ;0
 eo;lstm;ovas esti vektoroj kun signifo. Rekurentaj retoj (LSTM) kaj la mekanismo de atento (2015) plibonigis tra;0
+eo;ma;"gnoj kunigas du partojn: sencomponento (la tiel nomata ""ŝlosilo"") montras la teman kampon. Ekzemple ĉi";0
 eo;macos; (Linux sur Linux) |  ## Praktikaj notoj  - Sur **macOS kaj Windows** Docker fakte funkciigas etan Linux-;0
 eo;magdalena;–1344) de Alfonso la 11-a de Kastilio. - **Granda Magdalena-inundo** (julio 1342), unu el la plej severaj inu;0
 eo;marboraj;n ĝenataj vivejoj — ĝardenoj, agrikulturaj areoj, marboraj randoj — kaj en seka ĝis mezhumida arbara foliaĵo;0
 eo;mb;a tempo Eco	Kontenero	Virtuala maŝino Bildogrando	MB-oj (apliko + ĝiaj bibliotekoj)	GB-oj (tuta OS) St;0
+eo;megabajtoj;" kaj ekŝargo Kontenero — bildo de kelkaj dekoj da megabajtoj; ekŝargo en sekundoj, ĉar neniu sistemo ekfunkcii";0
 eo;mematento;Need* forigis rekurencon kaj anstataŭigis ĝin per mematento, ebligante paralelan trejnadon sur grandega tekst;0
+eo;memorio;o en la sama kerno de la gastiganto. La izoladon (memorio, dosierujo, reto, uzantoj) efektivigas la kerno m;0
 eo;mez;* (julio 1342), unu el la plej severaj inundoj en Mez-Eŭropo.  **Alia ebleco:** la spiona romano *The L;0
 eo;mezhumida;kulturaj areoj, marboraj randoj — kaj en seka ĝis mezhumida arbara foliaĵo.  Ĝi estas malfacile rimarkebla es;0
 eo;mikro;" operaciumoj aŭ forta izolado; **konteneroj** por mikro-servoj, CI/CD kaj reprodukteblaj aplikaĵaj medioj";0
@@ -83,11 +101,13 @@ eo;mm;Strumigenys emmae estas specio de tre malgranda formiko el la gen;0
 eo;morfosilaba;La ĉina skribo ne estas alfabeto, sed **morfosilaba sistemo**: ĉiu signo reprezentas unu silabon kaj ;0
 eo;morlaix; plej konataj eventoj estas ekzemple la Batalo de Morlaix en la Centjara Milito kaj la bizanca enlanda mili;0
 eo;multluantaj;oj estas pli sekuraj por malfidindaj ŝarĝoj (ekz. multluantaj servoj). - Kutima uzmaniero: **VM-oj** por malsam;0
+eo;namespace;" pli malforta — ĝi baziĝas sur Linux- mekanismoj (namespaces: propra vido al procezoj, reto, dosierujoj; cgro";1
 eo;namespacej;a ol ĉe VM: ĝi baziĝas sur kernelaj funkcioj kiel namespacej kaj cgroups. - Ĝi estas bona por mikroservoj, CI/;1
 eo;namespaces;jn, dosierujojn, reton, uzantojn (per cgroups kaj namespaces). Nur la aplikaĵo kaj ĝiaj bibliotekoj estas ene.;1
 eo;need;rmilo (2017).** La artikolo *Attention Is All You Need* forigis rekurencon kaj anstataŭigis ĝin per mema;0
 eo;new; VM-on aŭ uzas gvidliniojn kiel --security-opt=no-new-privileges, senrajtan uzanton, read-only dosieros;0
 eo;neŭraj;ekvoj, sed ne povis kapti longajn dependecojn.  **Neŭraj retoj (2003–2016).** Bengio proponis neŭran lingv;0
+eo;neŭralaj;ekstokolektoj.  Komence de la dudekunua jarcento, neŭralaj retoj anstataŭigis multajn manfaritajn regulojn. ;0
 eo;neŭran;n.  **Neŭraj retoj (2003–2016).** Bengio proponis neŭran lingvan modelon en 2003. Word2vec (2013) montris,;0
 eo;no;Docker-kontenero kaj virtuala maŝino (VM) ambaŭ izolas aplikaĵojn, sed ili faras tion ;0
 eo;nomspacoj; gastiganto**. Izoladon donas kernaj mekanismoj — nomspacoj (namespaces), cgroups kaj union-dosiersistemoj.  ;0
@@ -100,13 +120,17 @@ eo;os;avas sian **propran gastigan operaciumon** (guest OS), inkluzive de propra
 eo;overlay; MB	GB-oj por propra kerno + OS Disko	tavoligita (overlay), koncernas nur ŝanĝojn	plena kopio de disko Izol;0
 eo;pantropika;"vastiĝo: devenas el la Aŭstralia regiono, fariĝis pantropika; kun homa komerco disvastiĝis preskaŭ sur ĉiuj ko";0
 eo;partenogenetika;"ofte troviĝas en la foliaĵo. Laŭ AntWiki ĝi estas partenogenetika. - **Distribuo:** pantropika ""tramp""-specio, verŝ";0
+eo;pinjino;gulo de la skribo. Por faciligi lernadon ekzistas pinjino — la sama sono skribita per latinaj literoj kun s;0
+eo;plurmodalaj; malfermitaj modeloj, pli efikaj arkitekturoj kaj plurmodalaj sistemoj, kiuj kunligas tekston, bildojn kaj sono;0
 eo;portateco;ges, senrajtan uzanton, read-only dosierosistemo. Portateco kaj konsekvenco Kontenero: la sama bildo rul'gas ;0
 eo;postgres;"lita.  Se vi havas konkretan kazon (ekz. ""ĉu meti Postgres-on en konteneron aŭ VM-on?""), diru la detalojn — ";0
 eo;privileges;on aŭ uzas gvidliniojn kiel --security-opt=no-new-privileges, senrajtan uzanton, read-only dosierosistemo. Por;0
+eo;procesor;ropra memorio por la kerno kaj la servoj, propraj procesor-cikloj eĉ kiam la aplikaĵo faras nenion. Izolado ;0
 eo;provspecimenoj; Ĝi estas malfacile rimarkebla escepte per foliaĵ-provspecimenoj aŭ enfalaj kaptiloj.;0
 eo;quadristruma;"e Forel; origine en la genro Epitritus, poste tra Quadristruma (Brown, 1949) ĝi estis movita en Strumigenys de B";0
 eo;ram;nelo. - Pro tio ĝi estas pli peza: bezonas pli da RAM, disko kaj CPU. - Startigo estas pli malrapida. -;0
 eo;read;ecurity-opt=no-new-privileges, senrajtan uzanton, read-only dosierosistemo. Portateco kaj konsekvenco Ko;1
+eo;registry;"lta	Malalta Portado	Samas kiel ""bildo"" (image) en registry	Tutaj virtualaj diskoj Praktika regulo Uzu konten";1
 eo;rekurencon;* La artikolo *Attention Is All You Need* forigis rekurencon kaj anstataŭigis ĝin per mematento, ebligante par;0
 eo;rekurentaj;ntris, ke vortoj povas esti vektoroj kun signifo. Rekurentaj retoj (LSTM) kaj la mekanismo de atento (2015) pl;0
 eo;replace;"     # Forigi spacetojn el la signoĉeno     s = s.replace("" "", """")     # Kompari la ĉenon kun ĝia inversa f";0
@@ -116,37 +140,56 @@ eo;rul;liloj, virtuala aparataro. Sur unu gastiga maŝino rul'gas pluraj plenaj 
 eo;runc; en la kerno aŭ en la izolaj tavoloj (ekz. CVE en runc) povas atingi la gastiganton. Por publikaj servoj;0
 eo;saltuletoj;"pti predon. - **Dieto:** specialigita predanto de saltuletoj (Collembola, precipe Entomobryidae); la unua bato";0
 eo;security;s kontenerojn en VM-on aŭ uzas gvidliniojn kiel --security-opt=no-new-privileges, senrajtan uzanton, read-on;0
+eo;sencomponento;"limulto de la hodiaŭaj signoj kunigas du partojn: sencomponento (la tiel nomata ""ŝlosilo"") montras la teman kampo";0
+eo;sencomponentojn;"o de signifo el du bildoj — iuj signoj kunigas du sencomponentojn. Ekzemple ""aŭdi"" kuniĝas el ""orelo"" kaj ""mondo"" (";0
 eo;senvertebrulojn;opikaj regionoj. Ĝi estas **rabema**: ĉasas etajn senvertebrulojn, ekzemple springvostulojn, per speciale formitaj ;0
 eo;signifkampo;ŭ 80–90 % de ĉiuj signoj): unu parto aludas al la signifkampo, la alia proksimume al la elparolo. Ekzemple, sig;0
 eo;signifkunmetaĵoj;"tas simple unu, du, tri horizontalaj strekoj. - **Signifkunmetaĵoj**: ""suno"" + ""luno"" = ""hela""; ""homo"" apud ""arbo"" =";0
+eo;sistemdisko;"niu sistemo ekfunkciigas. Virtuala maŝino — plena sistemdisko de kelkaj gigabajtoj; ekŝargo en minutoj, ĉar la ";0
+eo;skaligi;regulo Uzu konteneron, kiam vi volas dissendi kaj skaligi aplikaĵon rapide, kun multaj samtempaj instancoj ;0
 eo;skvam;randaj okuloj, haroj sur kapo kaj korpo plejparte skvam- aŭ orbikloformaj.3 источника 1 Nutrado: speciali;0
 eo;skvamecaj;"nga, flavbruna; 4-segmentaj antenoj, etaj okuloj, skvamecaj haroj sur kapo, torako kaj petiolo. Kiel aliaj *S";0
+eo;sonindiko;iero.  Kunekzistas do tri niveloj: bildo (senco), sonindiko (rebusa helpilo) kaj tonalo vorto (la parolo mem);0
+eo;sonkomponento;"oni divenas, ke vorto kun ""akv-"" rilatas al akvo. sonkomponento notas la elparolon — ne precize, sed kiel indikon";0
+eo;springvostuloj; Ĝi estas predanto de etaj artropodoj, precipe de springvostuloj (Collembola). *S. emmae* estas konsiderata **pant;0
 eo;springvostulojn;**rabema**: ĉasas etajn senvertebrulojn, ekzemple springvostulojn, per speciale formitaj mandibloj. Kolonioj estas ;0
 eo;steinheil;"entomologo Carlo Emery kaj nomita laŭ Emma Forel (Steinheil), edzino de la entomologo Auguste Forel; origine ";0
 eo;str;, kiu restas sama     kiam oni legas ĝin de maldekstre dekstren     aŭ de dekstre maldekstren.         ;0
+eo;stroke;n: la sama signo ĉiam estas desegnata sammaniere, stroke post stroke. Tiu ordo faras la skribon rapida kaj;1
 eo;sud;"Aŭstralio kaj Oceanio, Azio, Afriko, Madagaskaro, Sud- kaj Centr-Ameriko, Usono (Florido); hazarde alpo";0
 eo;sukceda;ojn:  **Realaj eventoj ĉirkaŭ 1342:** - **Bretona Sukceda Milito** (1341–1364), kun la batalo de Morlaix en;0
+eo;tekstamasoj;ntaŭtrejnitaj modeloj, kiuj unue lernis el vastaj tekstamasoj kaj poste estis delikate agorditaj por taskoj. La;0
+eo;tekstokolektoj;sekvan vorton per oftaj vortosinsekvoj en grandaj tekstokolektoj. Tiuj sistemoj estis malgrandaj, sed ili montris,;0
 eo;testilo;enero: la sama bildo rul'gas idente sur evoluilo, testilo kaj produkto — la OS de la gastiganto ne gravas (;0
 eo;the;"n Mez-Eŭropo.  **Alia ebleco:** la spiona romano *The Looking Glass War* (1965) de John le Carré — ""spe";0
+eo;tonalto;ribita per latinaj literoj kun supersignoj por la tonalto (ekzemple ma kun kvar malsamaj tonoj donas kvar m;0
 eo;tonmarkoj;. - **Pinjino** estas latinlitera transskribo kun tonmarkoj, uzata por lernado, vortaroj kaj komputila enigo ;0
 eo;tramp;"tas partenogenetika. - **Distribuo:** pantropika ""tramp""-specio, verŝajne devenanta el Aŭstralio, disvast";0
 eo;tribuso;ubfamilio Myrmicinae, genro *Strumigenys* (antaŭe tribuso Dacetini, nun Attini).  Ĉefaj trajtoj:  - **Aspek;0
+eo;uefi;litan proceson. Ne estas propra kerno, neniu BIOS/UEFI, neniu plena OS-ruliĝo (boot). Pro tio la kontene;0
+eo;user;"rity-opt=no-new-privileges, read-only filesystem, user namespace). Kio estas la ""sama"" kaj kio ne Eco	Do";1
 eo;uzantospacon; la kernon de la gastiga Linuxo kaj izolas nur la uzantospacon: procezojn, dosierujojn, reton, uzantojn (per cgr;0
 eo;vec;gio proponis neŭran lingvan modelon en 2003. Word2vec (2013) montris, ke vortoj povas esti vektoroj kun;0
 eo;virtualbox;as la **hardvaron** per hipervidilo (ekz. VMware, VirtualBox, KVM). - Ĉiu VM havas sian **propran gastigan ope;0
 eo;vm;Docker-kontenero kaj virtuala maŝino (VM) ambaŭ izolas aplikojn, sed ili faras tion malsam;0
 eo;vmware;irtualigas la **hardvaron** per hipervidilo (ekz. VMware, VirtualBox, KVM). - Ĉiu VM havas sian **propran ;0
+eo;vokilo;"po ""ligno"", la grupo ""homo"". La radikalo do estas vokilo por la senco, ne por la sono. sona parto — ĝi ril";0
+eo;vortosinsekvoj;elojn, kiuj antaŭdiris la sekvan vorton per oftaj vortosinsekvoj en grandaj tekstokolektoj. Tiuj sistemoj estis ma;0
+eo;vortprezentoj;cesis ĉe longaj dependecoj.  Poste venis neŭralaj vortprezentoj, kiel enkodigoj, kiuj mapis vortojn al densaj vek;0
 eo;vortsekvoj;etodoj: n-gramaj modeloj taksis la verŝajnecon de vortsekvoj, sed ne povis kapti longajn dependecojn.  **Neŭra;0
+eo;vortvektoroj; retoj anstataŭigis multajn manfaritajn regulojn. Vortvektoroj ebligis reprezenti signifojn per nombraj spacoj, ;0
 eo;war;"lia ebleco:** la spiona romano *The Looking Glass War* (1965) de John le Carré — ""spegula milito"", sed ";0
 eo;windows;ma feraĵo). VM: bezono de plena OS (ekz. rul'gigi Windows-on sur Linuxo, malnovaj distribuoj), strikta seku;0
 eo;word;* Bengio proponis neŭran lingvan modelon en 2003. Word2vec (2013) montris, ke vortoj povas esti vektoroj;0
 eo;yellow;bemaj.  Praktike: ĝi estas **tre malgranda, bruna/yellow-brown formiko**, vivanta en folirubo kaj humida g;1
 eo;you;nsformilo (2017).** La artikolo *Attention Is All You Need* forigis rekurencon kaj anstataŭigis ĝin per;0
+eo;транскрипcio;ino, kasko, ĉevalo, insulti). Pinjino estas helpa транскрипcio, ne parto de la skribsistemo mem. La signaro ne e;1
 ru;abba;"wer()`**: Переводит всё в маленькие буквы, чтобы ""Abba"" и ""abba"" считались одинаковыми. 2.  **Фильтрация";0
 ru;add;ями (по Dockerfile, слои создают FROM, RUN, COPY, ADD), без копии ОС. Образ VM тащит полноценную систем;0
 ru;all;" с трансформера: в 2017 году статья ""Attention Is All You Need"" заменила последовательные рекуррентные ";0
 ru;alpaca;лись модели с контролируемым обучением (например, Alpaca, LLaMA), а также специализированные задачи: перев;0
 ru;anchis;дит в видовую группу emmae (вместе с S. bibis, S. anchis, S. miniteras, S. pnyxia, S. sutrix).3 источника ;0
+ru;ant;" Dacetini). Английское название — Emma's dacetine ant; вид назван в честь Эммы Форель, жены мирмеколога";0
 ru;apparmor;ень системы. Однако современные решения (seccomp, AppArmor) помогают минимизировать эти риски.  ---  ### Ана;0
 ru;args;оверяет, является ли строка палиндромом.          Args:         s (str): Входная строка для проверки.   ;0
 ru;attention;"ей начинается с трансформера: в 2017 году статья ""Attention Is All You Need"" заменила последовательные рекурр";0
@@ -169,12 +212,13 @@ ru;copy;симостями (по Dockerfile, слои создают FROM, RUN, 
 ru;cpu; система, пользователи) и cgroups (жёсткие лимиты CPU и памяти). Ни эмуляции железа, ни загрузки гостев;0
 ru;cron;"оцесс, а не «мини-компьютер». Внутри нет systemd, cron и т.д. по умолчанию; один контейнер = один процес";0
 ru;crusader;левых игр (например, игры серии *Mount & Blade*, *Crusader Kings* или исторические викторины), где игроки мо;0
+ru;dacetine;"ni (ранее Dacetini). Английское название — Emma's dacetine ant; вид назван в честь Эммы Форель, жены мирмеко";0
 ru;dacetini;семейство муравьи, подсемейство Myrmicinae, триба Dacetini/Attini) — специализированный охотник на коллембол;0
 ru;deepseek; росла открытая экосистема: LLaMA, Mistral, Qwen, DeepSeek доказали, что сильные модели можно обучать заметн;0
 ru;dockerfile;айловой системы с приложением и зависимостями (по Dockerfile, слои создают FROM, RUN, COPY, ADD), без копии ОС;0
 ru;elmo; как Н-gram, в 1990-х, затем — нейросети, включая ELMo и BERT (2018), предоставившие глубокое контекстно;0
 ru;emery;**Strumigenys emmae** (Emery, 1890) — это **муравей**, а не отдельный «тип нас;0
-ru;emma;оллектора или исследователя, в данном случае это *Emma* — вероятно, отсылка к Эмме Брэдди, жене одного и;0
+ru;emma;"ба Attini (ранее Dacetini). Английское название — Emma's dacetine ant; вид назван в честь Эммы Форель, ж";0
 ru;engine; железо → ОС хоста → контейнерный рантайм (Docker Engine) → контейнер. Изоляция делается механизмами ядра ;0
 ru;entomobryidae;нный хищник на ногохвостках (Collembola, особенно Entomobryidae). - **Распространение:** пантропический инвазивны;0
 ru;epitritus;890 году итальянским энтомологом Карлом Эмери как Epitritus emmae и назван в честь Эммы Форель (жены Огюста Ф;0
@@ -268,6 +312,7 @@ ru;split; регистру и убираем все пробельные сим�
 ru;str; ли строка палиндромом.          Args:         s (str): Входная строка для проверки.              Retur;0
 ru;sutrix; S. bibis, S. anchis, S. miniteras, S. pnyxia, S. sutrix).3 источника 1;0
 ru;systemd;"ванный процесс, а не «мини-компьютер». Внутри нет systemd, cron и т.д. по умолчанию; один контейнер = один ";0
+ru;tramp;- **Распространение:** пантропический «бродячий» (tramp) вид, расселяется с грузами человека — Флорида и ;0
 ru;true;"t(is_palindrome(""А роза упала на лапу Азора""))  # True print(is_palindrome(""Hello""))                    ";0
 ru;vec;ыв связан с векторными представлениями слов (word2vec, GloVe) и рекуррентными сетями LSTM/GRU, которые ;0
 ru;vi;"ражданская война в Византии** (1341–1347) — Иоанн VI Кантакузин против регентства при Иоанне V; в 1342";0

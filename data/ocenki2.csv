@@ -1,0 +1,17 @@
+﻿model;id;run;score
+deepseek;ru1;control;2
+deepseek;ru1;instr;2
+deepseek;eo1;control;2
+deepseek;eo1;instr;1
+deepseek;eo2;control;2
+deepseek;eo2;instr;1
+qwen;ru1;control;2
+qwen;ru1;instr;2
+qwen;ru3;control;2
+qwen;ru3;instr;2
+gigachat;en1;control;1
+gigachat;en1;instr;2
+gigachat;eo3;control;0
+gigachat;eo3;instr;1
+gigachat;eo4;control;2
+gigachat;eo4;instr;2
