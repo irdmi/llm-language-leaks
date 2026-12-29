@@ -1,0 +1,23 @@
+### ru1
+**Strumigenys emmae** — это вид **мелких муравьёв** (насекомое отряда перепончатокрылых, семейство Formicidae, подсемейство Myrmicinae). 
+
+Это крошечный хищный муравей из группы так называемых **дацетиновых муравьёв**; он широко распространён в тропиках и субтропиках и считается «бродячим» видом, расселившимся за пределы исходного ареала. Русского общеупотребительного названия, как правило, нет — используют латинское название.
+
+### eo1
+*Strumigenys emmae* estas **specio de formiko** — do insekto el la ordo Hymenoptera, familio Formicidae, genro *Strumigenys* (subfamilio Myrmicinae; tradicie en tribo Dacetini, nun ofte en Attini).
+
+Pli konkrete: ĝi estas **tre eta, kaŝema, ĉasista formiko**, kutime trovata en folirubaĵo kaj humo. Ĝi estas predanto de etaj artropodoj, precipe de springvostuloj (Collembola). *S. emmae* estas konsiderata **pantropika, disvastiĝinta specio** — ofte transportata de homoj, do trovebla en multaj tropikaj kaj subtropikaj regionoj.
+
+Do: **ne ĝenerala “insekto”, sed malgranda formiko de la genro *Strumigenys*.**
+
+### eo2
+La evoluo de grandaj lingvaj modeloj komenciĝis per pli modestaj statistikaj metodoj. Unue oni uzis n-gramojn kaj vortajn frekvencojn por antaŭdiri la sekvan vorton. Tiuj sistemoj estis rapidaj, sed ili komprenis nur lokajn ŝablonojn kaj malsukcesis ĉe longaj dependecoj.
+
+Poste venis neŭralaj vortprezentoj, kiel enkodigoj, kiuj mapis vortojn al densaj vektoroj. Rekurentaj retoj kaj LSTM-oj ebligis pritrakti sinsekvojn, sed ilia trejnado estis malrapida kaj ilia memoro limigita. La granda turnopunkto estis la Transformatoro, proponita en 2017. Ĝia atentomekanismo permesis paralelan pritraktadon de longaj tekstoj kaj pli efikan lernadon.
+
+Surbaze de tiu arkitekturo aperis modeloj kiel BERT kaj GPT. BERT lernis dudirekte por kompreni kontekston, dum GPT sekvis unudirektan antaŭdiron de la sekva ĵetono. Oni malkovris, ke pli grandaj modeloj, pli multe da datumoj kaj pli da komputa potenco donas antaŭvideblajn plibonigojn. Tiel naskiĝis GPT-3, kiu kapablis plenumi novajn taskojn per malmultaj ekzemploj. Tiu kapablo ŝajnis kvazaŭ ĝenerala inteligento, kvankam ĝi restis statistika antaŭdiro de lingvaj ŝablonoj.
+
+Poste la fokuso transiris de kruda skalado al ĝustigita trejnado. Instruado per homaj ekzemploj kaj rekompenco-bazita lernado (RLHF) igis modelojn pli helpemaj, sekvaj kaj sekuraj. Tio kondukis al ChatGPT kaj al vasta publika uzo. Samtempe aperis malfermitaj modeloj, pli efikaj arkitekturoj kaj plurmodalaj sistemoj, kiuj kunligas tekston, bildojn kaj sonon.
+
+Hodiaŭ grandaj lingvaj modeloj estas instrumentoj por skribado, programado, esplorado kaj edukado. Tamen restas demandoj pri fidindeco, antaŭjuĝoj, privateco, energikonsumo kaj vera kompreno. La historio montras klaran tendencon: de simplaj statistikoj al skalaj neŭralaj retoj, kaj de skalado al pli zorge trejnita, utila kaj respondeca artefakto.
+

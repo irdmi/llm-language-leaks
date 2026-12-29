@@ -1,0 +1,66 @@
+### en1
+Strumigenys emmae is a species of ant — a very small (workers about 1.5–1.9 mm long) ground-dwelling ant in the genus Strumigenys, tribe Attini (formerly Dacetini), subfamily Myrmicinae, family Formicidae.
+
+Key facts:
+
+Type of insect: a "dacetine" trap-jaw ant. Like other Strumigenys, it has elongated mandibles with two apical teeth and hunts small soil arthropods, chiefly springtails (Collembola).
+Origin and spread: native to the Australian region, it has become pantropical — carried by human trade to Asia, Africa, Madagascar, the Americas (including Florida) and Pacific islands, though not established in mainland Europe or Antarctica. It is one of the most widely dispersed of the nearly 1000 species in its tribe.
+Nests: small colonies with a single queen and roughly 14–42 workers.
+Taxonomy: first described by Emery in the genus Epitritus, later placed in Quadristruma (Brown, 1949) on the basis of its 4-segmented antennae, and moved to Strumigenys by Bolton in 1999. It gives its name to the "emmae species group".
+
+The answer is based on the encyclopedic entry for the species.
+
+### eo3
+La ĉina skribsistemo ne uzas alfabeton: ĝi ne notas unuopajn sonojn, sed ĉiu skribsigno portas unu silabon kaj kutime ankaŭ unu signifon (morfemon). Vorto povas esti unu signo, sed ofte du aŭ tri signoj kuniĝas en unu vorton.
+
+Signo kun du partoj
+
+Plej multaj signoj konstruiĝas el du eroj:
+
+sfera parto (la tiel nomata radikalo) — ĝi montras, al kiu signifokampo la signo apartenas: ekzemple la grupo "akvo", la grupo "ligno", la grupo "homo". La radikalo do estas vokilo por la senco, ne por la sono.
+sona parto — ĝi rilatigas la signon al alia, jam konata signo kies elparolo ĝi proksimume¼ heredas. Ĝi estas nur indiko: la efektiva elparolo povas defii, kaj la sama sona parto reaperas en tuta familio da signoj, kiujn oni lernas kune.
+
+Tial la sistemo estas samtempe bona por la okulo (oni rekonas la signifon laŭ la radikalo) kaj por la orelo (oni divenas la silabon laŭ la sona parto). La du partoj kune klarigas, kial miloj da signoj restas distingeblaj: malsamaj signoj por la sama sono diferencigas sin per la radikalo, kaj malsamaj sonoj por la sama signifo diferencigas sin per la sona parto.
+
+Silaboj kaj tonoj
+
+La parolo dividiĝas en silabojn, kaj ĉiu silabo havas alton — tonon — kiu portas signifon. La sama sinsekvo de konsonanto kaj vokalo kun malsama tono estas tute alia vorto. Ĉar la skribo mem la tonon ne montras (la signo estas la sama por ĉiuj tonoj), la leganto elektas la ĝustan elparolon laŭ la kunteksto. Ĉi tie aperas la ĉefa malfacilaĵo por la lernanto: la skribo konservas la signifon, sed kaŝas la sonon, kaj la sono devas esti akirita aparte.
+
+Ordo kaj formo
+Oni skribas de supre malsupren kaj de dekstre maldekstren, kvankam nuntempe oni ofte sekvas la eŭropan direkton.
+Ĉiu signo konsistas el fiksita nombro da strekoj, kaj la strekoj havas fiksan sinsekvon: la sama signo ĉiam estas desegnata sammaniere, stroke post stroke. Tiu ordo faras la skribon rapida kaj la manskribon rekonebla.
+La formo ne sekvas la sonon: kiam la elparolo ŝanĝiĝis dum la jarcentoj, la signoj restis. Do la skribo estas pli malnova ol la nuna elparolo, kaj ĝi unuigas regionojn, kiuj parolas tute malsame — oni povas legi la saman tekston, ĉiu laŭ sia propra elparolo.
+Du formoj de la samaj signoj
+
+Ekzistas du ĉefaj formoj de la samaj signoj: la tradicia formo kaj la simpligita formo, kiun oni enkondukis en la ĉeflando dum la dudeka jarcento por faciligi lernadon. La signifo kaj la sono restas samaj; ŝanĝiĝis nur la nombro kaj la aranĝo de la strekoj. La tradicia formo plu uzatas en Tajvano kaj Honkongo.
+
+Kiel oni tajpas kaj lernas
+
+Sur komputila klavaro ne estas miloj da klavoj. Oni tajpas la silabon per latinaj literoj (laŭ la oficiala latina skribo de la lingvo), la ekrano proponas la eblajn signojn, kaj oni elektas la ĝustan laŭ la kunteksto. La latinlitera skribo servas ankaŭ en lernejoj: unue la infanoj lernas legi per ĝi, poste per la signoj mem. La latinlitera formo tamen neniam anstataŭas la signojn, ĉar ĝi ne povas montri la tonon senpere kaj perdas la signifon, kiun la radikalo montras.
+
+Kial ĝi funkcias tiel
+
+La sistemo koherigas lingvon, kies parolantoj ne komprenas unu la alian parole: la signo fiksis la signifon sen fiksi la elparolon. Pro tio unu skribo sufiĉas por tuta civilizo, kaj pro tio ĝi postulas lernadon de miloj da apartaj formoj — la prezo de la unueco estas la memoro, la gajno estas la sendependeco disde la sono.
+
+### eo4
+Docker-kontenero ne havas propran mastruman sistemon: ĝi dividas la kernon de la gastiganta sistemo kun la aliaj konteneroj, dum ĉiu virtuala maŝino instalas plenan mastruman sistemon kun propra kerno super la hipervizoro. El tio sekvas ĉiuj ceteraj diferencoj.
+
+Arkitekturo
+Kontenero — la aplikaĵo kaj ĝiaj dependecoj kuras kiel izolita procezo en la sama kerno de la gastiganto. La izoladon (memorio, dosierujo, reto, uzantoj) efektivigas la kerno mem, per tavolo inter la aplikaĵo kaj la feraĵo.
+Virtuala maŝino — la hipervizoro kreas plenan virtualan komputilon kun propra procesoro, memoro kaj disko; ene kuras nova mastruma sistemo kun propra kerno, kiu mem zorgas pri la aplikaĵoj.
+Grandeco kaj ekŝargo
+Kontenero — bildo de kelkaj dekoj da megabajtoj; ekŝargo en sekundoj, ĉar neniu sistemo ekfunkciigas.
+Virtuala maŝino — plena sistemdisko de kelkaj gigabajtoj; ekŝargo en minutoj, ĉar la mastruma sistemo sin ŝarĝas kaj sin agordas.
+Izolado kaj sekureco
+Kontenero — izolado de procezoj kaj rimedoj, sed ĉiuj kuras sur la sama kerno. Misfunkcio aŭ vundeblo en unu kontenero povas tuŝi la gastiganton kaj la najbarojn; la disigo estas pli malforta.
+Virtuala maŝino — propra kerno kaj propra memoro por ĉiu instanco; la hipervizoro disigas ilin je la nivelo de la feraĵo. Oni devas breĉi du tavolojn (la VM kaj la gastiganto) por atingi la najbaron. Pli peza, sed pli malferma por atakanto estas la kontenero, ne la VM.
+Rimedo-uzo kaj denseco
+Konteneroj — dekoj aŭ centoj sur unu servilo, ĉar ili ne ripetas la saman kernon kaj bibliotekojn; la gastiganto disdonas memoron kaj procesoron inter la procezoj.
+Virtualaj maŝinoj — ĉiu portas sian propran sistemon, do la sama feraĵo subtenas malpli da instancoj kaj foruzas rimedojn por la kerno de ĉiu.
+Kiam kiu
+Kontenero — kiam la aplikaĵoj bezonas la saman kernon (sama Linukso aŭ sama Windows): mikroservoj, CI/CD, rapida disvolvado kaj instalo, senbezona ŝalto kaj forigo.
+Virtuala maŝino — kiam oni bezonas alian mastruman sistemon aŭ alian kernon (Linukso sur Windows, malnova aplikaĵo sur feraĵo, kiu ne plu funkcias ĉe la nuna kerno), plenan izoladon laŭ postulo de sekureco aŭ de leĝo, aŭ kontrolon de la tuta sistemo, ne nur de unu procezo.
+Miksa uzo
+
+La du tavoloj ne ekskludas sin: ofte oni kuras kontenerojn ene de virtuala maŝino (Kubernetes sur VM en nuba provizanto). Tiam la VM donas la izoladon de la sistemo, la konteneroj donas la densecon kaj la rapidecon de disvolvado. La elekto ne estas "aŭ–aŭ", sed kiom da tavoloj oni bezonas: nula (feraĵo), unu (kontenero sur la gastiganta kerno) aŭ du (VM, kaj eĉ konteneroj ene).
+

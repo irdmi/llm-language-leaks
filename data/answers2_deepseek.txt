@@ -1,0 +1,15 @@
+### ru1
+Это вид мелких муравьёв.
+
+### eo1
+Strumigenys emmae estas specio de formiko; do ĝi estas insekto.
+
+### eo2
+La evoluo de grandaj lingvaj modeloj komenciĝis per simplaj statistikaj metodoj. En la lastaj jardekoj de la dudeka jarcento, esploristoj konstruis modelojn, kiuj antaŭdiris la sekvan vorton per oftaj vortosinsekvoj en grandaj tekstokolektoj. Tiuj sistemoj estis malgrandaj, sed ili montris, ke lingvo povas esti lernata el datumoj. Tiuj modeloj ne komprenis signifon; ili nur kalkulis probablecojn. Ilia sukceso dependis de grandaj kaj bone ordigitaj tekstokolektoj.
+
+Komence de la dudekunua jarcento, neŭralaj retoj anstataŭigis multajn manfaritajn regulojn. Vortvektoroj ebligis reprezenti signifojn per nombraj spacoj, kaj rekurantaj retoj lernis pritrakti sinsekvojn. Tamen ili ofte perdis informon en longaj frazoj kaj estis malfacile trejneblaj je granda skalo. Pli longaj dependecoj restis problemo, kaj trejnado postulis multe da tempo.
+
+Granda ŝanĝo okazis ĉirkaŭ la jaro dudek dek sep, kiam la atenta mekanismo kaj la transformila arkitekturo ebligis pritrakti tutajn tekstojn pli efike. La atento permesis al la modelo pezi malsamajn partojn de la enigo samtempe. Poste aperis antaŭtrejnitaj modeloj, kiuj unue lernis el vastaj tekstamasoj kaj poste estis delikate agorditaj por taskoj. La grandskaligo de parametroj, datumoj kaj komputado montris regulajn plibonigojn: pli grandaj modeloj pli bone komprenis kuntekston, tradukis, resumis kaj respondis demandojn.
+
+Poste, por ke la modeloj estu pli utilaj kaj sekuraj, oni aldonis instrukcian agordadon kaj lernadon el homaj preferoj. Tiel ili fariĝis dialogaj helpantoj, kapablaj sekvi petojn, klarigi siajn respondojn kaj adapti tonon. Samtempe kreskis atento pri fidindeco, antaŭjuĝoj, privateco kaj energikostoj. La vojo do iris de malgrandaj statistikaj iloj al grandskalaj neŭralaj sistemoj, de antaŭdiro de vortoj al fleksebla lingva interagado.
+
